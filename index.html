@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#14243a"><meta name="description" content="台股 AI 智慧投資儀表板 V1.9.15.2 手機與桌面雙介面｜GitHub 雲端更新、上市股票 TOP 10">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+  <title>台股 AI 智慧投資｜V1.9.15.2 美股更新修正版</title>
+</head>
+<body>
+<header class="topbar"><div><div class="eyebrow">PERSONAL STOCK WORKSTATION</div><h1>台股 AI 智慧投資</h1><p id="subtitle">V1.9.15.2 美股更新修正版｜TOP 10・自選評估・個人追蹤</p></div><button id="installBtn" class="ghost hidden">安裝</button></header>
+<section class="status-strip"><span id="dataStatus">本機資料庫尚未建立</span><span id="todayLabel"></span></section>
+<nav class="tabs" id="tabs">
+ <button class="tab active" data-view="home">總覽</button><button class="tab" data-view="market">全市場</button><button class="tab" data-view="entry">進場決策</button><button class="tab" data-view="chart">K線工作台</button><button class="tab" data-view="watchlist">我的追蹤</button><button class="tab" data-view="backtest">三年回測</button><button class="tab" data-view="more">其他分析</button><button class="tab" data-view="global">美股／產業輪動</button><button class="tab" data-view="settings">設定</button>
+</nav>
+<main>
+<section class="view active" id="view-home">
+ <div class="hero"><div><span class="pill">V1.9.15 · FULL MARKET ASSESSMENT</span><h2>AI 起漲型 TOP 10</h2><p>只追蹤 TWSE 上市股票｜短線 5–20 個交易日｜手機與電腦共用同一套評分</p></div><div class="hero-icon">📈</div></div>
+ <div class="card market-status-card" id="marketStatusCard">
+  <div class="section-head"><h3>行情資料狀態</h3><button class="small-btn" id="marketStatusRefresh">檢查／同步更新</button></div>
+  <div class="market-status-head"><strong id="marketStatusHeadline">正在檢查最新行情…</strong><span class="tag blue" id="marketStatusBadge">檢查中</span></div>
+  <div class="market-status-grid">
+   <div><small>最新交易日</small><b id="marketStatusTradeDate">讀取中…</b></div>
+   <div><small>最後發布時間</small><b id="marketStatusUpdatedAt">讀取中…</b></div>
+   <div><small>上市股票筆數</small><b id="marketStatusCount">—</b></div>
+   <div><small>資料來源</small><b id="marketStatusSource">TWSE 官方</b></div>
+  </div>
+  <p class="muted small" id="marketStatusNote">此處顯示每日收盤行情，不是盤中即時報價。週末及休市日以最近一個交易日為準。</p>
+ </div>
+ <div class="grid metrics"><article class="metric"><label>已保存股票</label><strong id="mStocks">0</strong></article><article class="metric"><label>已保存日K</label><strong id="mBars">0</strong></article><article class="metric"><label>短線候選</label><strong id="mShort">0</strong></article><article class="metric"><label>TOP 10 名額</label><strong id="mSwing">10</strong></article></div>
+ <div class="card" id="fullMarketAssessmentCard"><div class="section-head"><h3>全市場環境評估</h3><span id="marketRegimeBadge" class="tag blue">資料載入中</span></div><div id="marketAssessmentGrid" class="global-grid"><div class="empty">載入全上市市場廣度、趨勢與成交金額評估…</div></div><div id="marketAssessmentNote" class="muted small"></div></div>
+ <div class="card"><div class="section-head"><h3>選股操作</h3><span class="muted">僅上市股票</span></div><div class="action-grid"><button class="primary" data-goto="market">查看起漲型 TOP 10</button><button data-goto="settings">同步上市行情</button></div></div>
+ <div class="card"><div class="section-head"><h3>評分最高的十檔上市股票</h3><span class="muted">依短線評分排序</span></div><div id="homeAlerts" class="empty">同步行情並具備至少65根日K後，這裡會顯示評分前十名。</div></div>
+ <div class="card"><h3>資料保存提醒</h3><p class="muted">資料只存在目前手機、目前瀏覽器的 IndexedDB。清除瀏覽資料、移除網站資料或更換手機可能造成資料遺失。請定期使用「匯出完整備份」。</p></div>
+</section>
+<section class="view" id="view-market">
+ <div class="page-title"><span class="pill">SCREENER</span><h2>起漲型短線 TOP 10</h2><p>只分析 TWSE 上市股票；依短線綜合評分顯示前十名。</p></div>
+ <div class="grid metrics"><article class="metric"><label>有效分析</label><strong id="sAnalyzed">0</strong></article><article class="metric"><label>低流動性</label><strong id="sLow">0</strong></article><article class="metric"><label>突破觀察</label><strong id="sBreak">0</strong></article><article class="metric"><label>追高警示</label><strong id="sHot">0</strong></article></div>
+ <div class="card"><div class="form-grid"><label>選股模式<input value="起漲型短線 TOP 10" disabled></label><label>流動性門檻<input value="20日均成交金額至少 3,000 萬元" disabled></label></div><button class="primary wide" id="scanBtn">使用本機已同步資料重新掃描</button><div id="scanMsg" class="muted small">掃描不會呼叫 API，只分析目前裝置已同步的上市行情與日 K；不同裝置資料覆蓋不同時，分析數與排名可能不同。</div></div>
+ <div class="card"><div class="section-head"><h3 id="rankHeading">短線優先觀察 TOP 10</h3><div class="row-actions"><button class="small-btn" id="rankQuoteRefresh" type="button">更新行情</button><button class="small-btn" id="exportRank">匯出 CSV</button></div></div><div class="rank-mode-tabs" role="group" aria-label="排名模式"><button type="button" class="rank-mode active" data-rank-mode="short">短線型 TOP 10</button><button type="button" class="rank-mode" data-rank-mode="breakout">突破型 TOP 10</button><button type="button" class="rank-mode" data-rank-mode="strong">強勢型 TOP 10</button></div><div id="rankTable" class="table-wrap"><div class="empty">目前沒有可分析的日K。請先匯入 CSV 或更新行情。</div></div></div>
+ <div class="card"><h3>TOP 10 風險提醒</h3><div id="riskTable" class="table-wrap"><div class="empty">掃描後顯示風險明細。</div></div></div>
+</section>
+<section class="view" id="view-entry">
+ <div class="page-title"><span class="pill">ENTRY PLAN</span><h2>個股進場決策</h2><p>以短線 5–20 個交易日為主；僅可評估上市股票。</p></div>
+ <div class="card"><label>選擇股票代號／名稱<input id="entrySearch" list="stockOptions" placeholder="例如 2383 或台光電"><datalist id="stockOptions"></datalist></label><button class="primary wide" id="evaluateBtn">評估選定股票</button></div>
+ <div id="entryResult" class="empty">請選擇已保存至少 65 根有效日K的股票。</div>
+</section>
+<section class="view" id="view-chart">
+ <div class="page-title"><span class="pill">K-LINE WORKBENCH</span><h2>K 線工作台</h2><p>MA5／20／60、KD、MACD、ATR、型態及缺口候選。</p></div>
+ <div class="card"><label>選擇股票（TOP 10／個人追蹤）<select id="chartStockSelect"><option value="">請先同步行情或產生 TOP 10 排名</option></select></label><div class="form-grid"><label>分析週期<select id="chartHorizon"><option>短線</option><option>波段</option></select></label><label>顯示期間<select id="chartRange"><option value="120">近120根</option><option value="240" selected>近240根</option><option value="750">近三年</option></select></label></div><button class="primary wide" id="drawChartBtn">重新繪製 K 線與指標</button><h3 class="chart-panel-title">價格與均線 MA5／MA20／MA60</h3><canvas id="klineCanvas" height="320"></canvas></div>
+ <div class="card chart-indicators-card" id="chartIndicatorsCard"><h3>技術指標分析</h3><h3 class="chart-panel-title">成交量與 5 日均量</h3><canvas id="volumeCanvas" class="indicator-canvas" height="140" aria-label="成交量與五日均量圖"></canvas><h3 class="chart-panel-title">MACD（DIF／訊號線／柱狀體）</h3><canvas id="macdCanvas" class="indicator-canvas" height="140" aria-label="MACD 技術指標圖"></canvas><h3 class="chart-panel-title">KD（K／D）</h3><canvas id="kdCanvas" class="indicator-canvas" height="140" aria-label="KD 技術指標圖"></canvas><div id="chartIndicatorValues" class="indicator-values" aria-live="polite"><div class="empty">繪製 K 線後顯示最新成交量、MACD 與 KD 數值。</div></div><div id="chartSummary" class="muted"></div></div>
+ <div class="card"><h3>型態候選辨識</h3><div id="patterns" class="empty">繪製圖表後顯示十字線、錘子線、流星線、跳空缺口等候選。</div></div>
+</section>
+<section class="view" id="view-watchlist">
+ <div class="page-title"><span class="pill">MY WATCHLIST</span><h2>自選個股與追蹤清單</h2><p>可輸入上市股票代號進行評估，並保存個人追蹤清單。從追蹤清單按「評估」或「K線」，會直接載入該股票。雲端共用需完成 Supabase 設定。</p></div>
+ <div class="card"><h3>自選個股評估</h3><div class="form-grid"><label>上市股票代號／名稱<input id="customStockInput" list="stockOptions" placeholder="例如 2383 或台光電"></label><label>分析週期<select id="customHorizon"><option>短線</option><option>波段</option></select></label></div><button class="primary wide" id="customEvaluateBtn">評估這檔股票</button><div id="customEvalResult" class="muted small">輸入上市股票代號，使用本機已保存日 K 進行分析。</div></div>
+ <div class="card"><h3>新增個人追蹤股票</h3><div class="form-grid"><label>股票代號<input id="watchStockInput" inputmode="numeric" placeholder="例如 2383"></label><label>分類<select id="watchCategory"><option>觀察</option><option>持有</option><option>重點追蹤</option></select></label></div><label>追蹤原因／備註<input id="watchNoteInput" placeholder="例如：等待回檔、觀察突破"></label><button class="primary wide" id="addWatchBtn">加入我的追蹤清單</button><div id="watchSyncStatus" class="muted small">本機保存模式；設定 Supabase 後可跨裝置同步。</div></div>
+ <div class="card"><div class="section-head"><h3>我的追蹤股票</h3><button class="small-btn" id="exportWatchBtn">匯出清單</button></div><div id="watchListRows" class="empty">尚未加入追蹤股票。</div></div>
+ <div class="card"><h3>跨裝置同步設定</h3><p class="muted small">請管理者先建立 Supabase 專案，設定網址與 anon key，並執行隨 ZIP 提供的 SQL。不要將 service_role key 放入網站。</p><div class="form-grid"><label>Supabase Project URL<input id="supabaseUrlInput" placeholder="https://xxxx.supabase.co"></label><label>Supabase anon key<input id="supabaseAnonInput" placeholder="公開 anon key"></label></div><div class="form-grid"><label>登入 Email<input id="supabaseEmail" type="email" placeholder="登入 Email"></label><label>密碼<input id="supabasePassword" type="password" placeholder="密碼"></label></div><div class="action-grid"><button id="supabaseSaveBtn">保存連線設定</button><button id="supabaseLoginBtn">登入並同步</button></div><button id="supabaseLogoutBtn" class="ghost wide">登出雲端帳號</button><div id="supabaseMsg" class="muted small">未設定雲端同步。追蹤清單目前只保存在本機。</div></div>
+</section>
+<section class="view" id="view-backtest">
+ <div class="page-title"><span class="pill">BACKTEST</span><h2>三年策略回測中心</h2><p>使用本機保存的歷史日K；不會為了回測自動下載資料。</p></div>
+ <div class="card"><div class="section-head"><h3>三年全市場產業歷史評估</h3><span class="muted small">歷史等權產業指數｜非策略獲利回測</span></div><div id="industry3YMeta" class="muted small">等待雲端三年歷史分析</div><div id="industry3YTable" class="table-wrap"><div class="empty">尚未產生三年產業歷史資料</div></div><div class="muted small">計算方式：依每日成分股報酬建立等權產業指數，統計累積報酬、年化報酬、最大回撤及正報酬月份比例。未納入股利，並存在存活者偏差及產業分類誤差；此結果不能當成策略回測績效。</div></div>
+ <div class="card"><div class="form-grid"><label>股票代號<input id="btStocks" placeholder="例如 2330,2383,2344"></label><label>策略<select id="btHorizon"><option>短線</option><option>波段</option><option>兩種都跑</option></select></label><label>初始資金<input id="btCapital" type="number" value="500000" step="50000"></label><label>回測期間<select id="btYears"><option value="3" selected>近3年</option><option value="2">近2年</option><option value="1">近1年</option></select></label><label>手續費率<input id="btFee" type="number" value="0.001425" step="0.0001"></label><label>證交稅率<input id="btTax" type="number" value="0.003" step="0.0001"></label><label>單邊滑價<input id="btSlip" type="number" value="0.001" step="0.0001"></label></div><button class="primary wide" id="runBacktest">執行規則策略回測</button><p class="muted small">注意：需先匯入或取得足夠的近三年日K。回測結果受資料完整性及歷史股票池影響。</p></div>
+ <div id="btResults" class="empty">尚未執行回測。</div>
+</section>
+<section class="view" id="view-more">
+ <div class="page-title"><span class="pill">RESEARCH</span><h2>其他分析模組</h2><p>保留 V1.6.4 功能入口；各模組依手機端可取得的資料計算。</p></div>
+ <div class="card"><h3>法人與融資融券籌碼</h3><label>股票<input id="chipSearch" list="stockOptions" placeholder="輸入股票代號"></label><button id="chipBtn">分析本機已匯入籌碼資料</button><div id="chipResult" class="muted">尚無籌碼資料。可由 FinMind 資料更新或匯入資料補齊。</div></div>
+ <div class="card"><h3>基本面分析</h3><label>股票<input id="fundSearch" list="stockOptions" placeholder="輸入股票代號"></label><button id="fundBtn">分析本機已匯入基本面資料</button><div id="fundResult" class="muted">尚無月營收／財報／PER 資料。</div></div>
+ <div class="card"><h3>KD 條件選股</h3><div class="form-grid"><label>條件<select id="kdCondition"><option value="golden">最新日黃金交叉</option><option value="death">最新日死亡交叉</option><option value="above">目前 K &gt; D</option><option value="all">全部</option></select></label><label>RSI 最低門檻<input id="kdRsi" type="number" value="0" min="0" max="100"></label></div><button id="kdScanBtn">掃描 KD 條件</button><div id="kdResult" class="table-wrap"></div></div>
+ <div class="card"><h3>KD 黃金交叉策略回測</h3><div class="form-grid"><label>股票<input id="kdBtStock" list="stockOptions" placeholder="例如 2330"></label><label>停損幅度（%）<input id="kdBtStop" type="number" value="8" min="2" max="20"></label></div><button id="kdBtBtn">執行 KD 策略回測</button><div id="kdBtResult" class="muted">使用已保存日K，下一交易日開盤模擬進場。</div></div>
+ <div class="card"><h3>規則式 AI 研究報告</h3><label>股票<input id="reportSearch" list="stockOptions" placeholder="輸入股票代號"></label><button id="reportBtn">產生規則式研究報告</button><div id="reportResult" class="empty">使用技術分數、趨勢、動能、流動性及風險條件產生可解釋報告。</div></div>
+</section>
+<section class="view" id="view-global">
+ <div class="page-title"><span class="pill">GLOBAL CAPITAL FLOW + INDUSTRY ALERT</span><h2>產業強度評分與個股雙層排名</h2><p>美股採免費 Yahoo Finance 非官方行情端點每日收盤資料；台股族群分析使用目前本機／雲端 TOP 10 與日K資料。資料日期以來源回傳為準。</p></div>
+ <div class="card"><div class="section-head"><h3>美股大盤風向</h3><button class="small-btn" id="usRefreshBtn">重新載入</button></div><div id="usMarketDate" class="muted small">讀取美股資料中…</div><div id="usIndices" class="global-grid"><div class="empty">等待 GitHub Actions 更新 data/us_market.json</div></div></div>
+ <div class="card"><h3>美股風險指標</h3><div id="usRisk" class="global-grid"><div class="empty">尚無風險指標資料</div></div></div>
+ <div class="card"><h3>美股產業 ETF 強弱</h3><div id="usSectors" class="table-wrap"><div class="empty">尚無產業 ETF 資料</div></div></div>
+ <div class="card"><div class="section-head"><h3>美股產業輪動排名</h3><span class="muted small">依 5／20 日動能與相對 S&P 強弱</span></div><div id="usRotation" class="table-wrap"><div class="empty">載入美股 ETF 後產生輪動排名</div></div></div>
+ <div class="card"><div class="section-head"><h3>市場風險燈號</h3><span id="riskLevel" class="pill">等待資料</span></div><div id="riskDashboard" class="global-grid"><div class="empty">等待美股風險指標</div></div><div id="riskExplanation" class="muted small"></div></div>
+ <div class="card"><div class="section-head"><h3>台股產業集中度與族群輪動</h3><span class="muted small">短線／波段分開觀察</span></div><p class="muted small">產業分類優先讀取股票資料內的產業欄位；若沒有，依名稱／代號關鍵字作暫定分類，無法判定者列為「未分類」。分類結果不是官方產業分類。</p><div id="twIndustrySummary" class="global-grid"><div class="empty">請先同步上市日K並產生 TOP 10 排名</div></div><div id="twIndustryTable" class="table-wrap"></div></div>
+ <div class="card"><div class="section-head"><h3>美股與台股產業連動觀察</h3><span class="muted small">關聯映射，不代表因果</span></div><div id="crossMarketLinks" class="table-wrap"><div class="empty">等待美股與台股資料</div></div></div>
+ <div class="card"><h3>台股產業資金集中度與歷史變化</h3><div id="twIndustryHistory" class="global-grid"><div class="empty">從本版部署後逐日累積</div></div></div>
+ <div class="card"><div class="section-head"><h3>台股全市場環境與資料品質</h3><span id="marketRegimeBadgeGlobal" class="tag blue">資料載入中</span></div><div id="marketAssessmentGridGlobal" class="global-grid"><div class="empty">等待全市場評估資料</div></div><div id="marketQualityNote" class="muted small"></div></div>
+ <div class="card"><div class="section-head"><h3>三年產業歷史績效比較</h3><span class="muted small">2023-2026 歷史日K｜等權指數</span></div><div id="industry3YTableGlobal" class="table-wrap"><div class="empty">等待三年歷史產業分析</div></div><div id="industry3YMethodGlobal" class="muted small"></div></div>
+ <div class="card"><div class="section-head"><h3>全上市市場產業強度排名</h3><span class="muted small">100分制｜全市場統計</span></div><div id="industryMarketMeta" class="muted small">等待每日產業模型更新</div><div id="industryStrengthTable" class="table-wrap"><div class="empty">尚未取得全市場產業強度資料</div></div></div>
+ <div class="card"><div class="section-head"><h3>產業加權個股 TOP 10</h3><span class="muted small">原始個股分數 ±5 分獨立排序</span></div><div class="segmented-control-placeholder muted small">分別顯示短線與波段排名；原始 TOP 10 及評分公式不變。</div><div id="industryAdjustedRanks" class="table-wrap"><div class="empty">等待每日產業模型更新</div></div></div>
+ <div class="card"><h3>美台市場觀察摘要</h3><div id="globalInsight" class="empty">載入資料後顯示規則式摘要；僅呈現市場關聯觀察，不代表因果或明日漲跌預測。</div></div>
+ <div class="card"><h3>資料來源與限制</h3><ul class="muted small"><li>美股：Yahoo Finance chart 非官方免費端點，可能限流、延遲或調整格式；GitHub Actions 更新失敗時保留上一份資料。</li><li>美股日線收盤資料，不是盤中即時報價；各市場交易日不同，請留意資料日期。</li><li>VIX、美元指數及美債殖利率是風險觀察指標，不是買賣訊號。</li><li>台股產業分類在缺少正式分類欄位時採關鍵字推估，請以公司正式產業分類核對。</li><li>三年產業歷史趨勢需逐日保存產業排名快照；本版先以現有歷史日K計算個股趨勢，並從本版上線日起累積每日族群快照。</li></ul></div>
+</section>
+<section class="view" id="view-settings">
+ <div class="page-title"><span class="pill">V1.9.15 FULL MARKET ASSESSMENT</span><h2>手機資料與設定</h2><p>GitHub Actions 每日產出上市行情與歷史資料；手機及電腦開啟時各自同步至瀏覽器資料庫，使用相同規則分析；請確認兩台裝置的行情與歷史資料完整度一致，排名才可一致。</p></div>
+ <div class="card"><h3>雲端每日更新與手機同步</h3><p class="muted">雲端排程於台灣交易日約 15:20 後抓取 TWSE 官方全市場日行情；手機或電腦開啟時立即檢查，前景期間每 10 分鐘檢查一次。</p><button class="primary wide" id="cloudSyncBtn">立即同步雲端最新行情</button><div id="cloudMsg" class="muted small">等待首次雲端同步…</div><p class="muted small">通知需先允許瀏覽器通知。手機完全關閉時的即時推播需另外設定 Web Push 服務，本版本會在手機開啟並同步時通知。</p></div><div class="card"><h3>歷史日 K 雲端建庫（V1.8.4）</h3><p class="muted">歷史資料改由 GitHub Actions 在雲端使用 FinMind API 下載，手機不再直接呼叫 FinMind，避免瀏覽器 CORS／HTML 回應造成 JSON 解析失敗。</p><p class="muted small">管理者需先在 GitHub Repository Settings → Secrets and variables → Actions 新增 FINMIND_TOKEN。每次執行一個批次（最多 350 檔），各批次至少間隔 60 分鐘以遵守 FinMind 每小時 600 次請求上限。</p><button class="primary wide" id="historySyncBtn">下載／同步已完成的歷史日 K</button><div class="progress history-progress"><div id="historyProgressBar"></div></div><div id="historyMsg" class="muted small">尚未同步歷史資料。請先完成 GitHub Actions 的歷史建庫批次。</div><div id="historyProgressDetail" class="muted small">同步會逐段解析與寫入；完成批次會記錄，下次同步自動略過。</div></div>
+ <div class="card"><h3>舊版手機直連更新（不建議使用）</h3><p class="muted small">V1.6.7 歷史資料請使用上方雲端建庫與同步；以下舊版 FinMind 瀏覽器直連功能可能受 CORS 限制。</p><div class="form-grid"><label>每輪最多股票數<select id="updateLimit"><option>10</option><option selected>30</option><option>50</option><option>100</option></select></label><label>回溯天數<select id="updateDays"><option value="7">重疊補抓7天</option><option value="365">近一年</option><option value="1100">近三年</option></select></label></div><button class="primary wide" id="updateUniverseBtn" disabled>舊版手機直連（已停用）</button><button class="primary wide" id="updatePricesBtn" disabled>請使用雲端歷史同步</button><button class="danger wide" id="stopUpdateBtn" disabled>手機直連更新已停用</button><div class="progress"><div id="updateProgress"></div></div><div id="updateMsg" class="muted small">每日收盤後更新；免費 API 額度保守限制 500 次／小時。首次全市場三年資料需多次分批完成。</div></div>
+ <div class="card"><h3>更新完成通知</h3><p class="muted">允許此手機在儀表板開啟並同步雲端資料時，收到每次新交易日行情同步完成通知。</p><button id="notifyBtn">啟用更新完成通知</button><div id="notifyMsg" class="muted small"></div></div>
+ <div class="card"><h3>資料匯入／匯出</h3><label>匯入 OHLCV CSV（可包含多檔股票）<input type="file" id="csvFile" accept=".csv,text/csv"></label><button id="importCsvBtn" class="wide">匯入 CSV 日K資料</button><label>匯入完整 JSON 備份<input type="file" id="backupFile" accept=".json,application/json"></label><button id="importBackupBtn" class="wide">還原 JSON 備份</button><div class="action-grid"><button id="exportBackupBtn">匯出完整備份</button><button id="exportCsvBtn">匯出全部日K CSV</button></div><div id="dataMsg" class="muted small"></div></div>
+ <div class="card"><h3>資料庫狀態</h3><div id="dbInfo" class="muted">讀取中…</div><button class="danger wide" id="clearDataBtn">清除本機全部資料</button></div>
+ <div class="card"><h3>重要限制</h3><ul class="muted"><li>資料僅存在目前手機與瀏覽器；請定期匯出備份。</li><li>瀏覽器可能因儲存空間壓力清理網站資料；重要資料需手動備份。</li><li>每日行情為日線資料，不是券商即時報價。</li><li>雲端排程會產生公開的 TWSE 日行情快照；FinMind Token 不會上傳 GitHub。</li><li>本版通知在手機開啟並同步時送出；App 完全關閉時的即時背景推播需額外 Web Push 服務。</li><li>FinMind 免費 API 有額度限制；首次全市場歷史建庫需要長時間分批執行。</li></ul></div>
+</section>
+</main>
+<footer>V1.9.15 Full Market Assessment · TWSE Listed Only · AI 起漲型 TOP 10<br><span>僅供個人研究參考，不構成投資建議或自動下單指令。</span></footer>
+<div id="toast" class="toast"></div>
+<script src="supabase-config.js"></script><script src="app.js?v=19153"></script>
+</body></html>

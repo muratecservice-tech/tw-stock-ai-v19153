@@ -1,0 +1,20 @@
+{
+  "version": "1.9.15",
+  "base": "1.9.14.1",
+  "scope": "full market assessment; integrated UI; three-year historical diagnostics",
+  "preserved": {
+    "canonical_stock_scorer": "build_ranking.py byte-identical to V1.9.14.1",
+    "history": "data/history preserved byte-for-byte",
+    "existing_tabs": true,
+    "existing_workflows": true,
+    "IndexedDB_and_local_storage": true
+  },
+  "new_outputs": [
+    "data/market_assessment.json",
+    "data/industry_history_3y.json"
+  ],
+  "market_regime": "descriptive 0-100 breadth/trend/turnover composite; not a trading signal",
+  "three_year_analysis": "equal-weighted industry historical performance; not a walk-forward strategy backtest; excludes dividends and costs; survivorship/classification biases may apply",
+  "industry_adjusted_rank": "existing separate ±5 auxiliary score preserved",
+  "live_api_tested": false
+}

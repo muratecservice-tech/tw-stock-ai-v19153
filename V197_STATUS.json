@@ -1,0 +1,22 @@
+{
+  "version": "1.9.7",
+  "name": "Manual quote refresh bypasses trading-session gate for diagnostics",
+  "preserved": {
+    "existing_scoring_formula": true,
+    "ranking_logic": true,
+    "daily_ohlc_history": true,
+    "supabase_watchlist": true,
+    "existing_short_breakout_strong_rankings": true
+  },
+  "features": {
+    "twse_primary": true,
+    "yahoo_chart_fallback": true,
+    "manual_refresh_attempts_outside_trading_session": true,
+    "automatic_refresh_seconds": 60,
+    "max_parallel_quotes": 3,
+    "quote_cache_seconds": 30,
+    "taiwan_local_date_validation": true,
+    "live_quote_writes_daily_ohlc": false
+  },
+  "limitations": "This update fixes the manual refresh gate only. Live quote availability still depends on TWSE/Yahoo endpoint availability and browser CORS. It does not add a server-side quote proxy or guarantee a live quote."
+}

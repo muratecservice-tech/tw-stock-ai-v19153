@@ -1,0 +1,18 @@
+{
+  "version": "1.9.14",
+  "base": "1.9.13",
+  "industry_scope": "TWSE listed common stocks with at least 61 daily bars",
+  "industry_score_weights": {
+    "up_breadth": 20,
+    "relative_market_strength": 20,
+    "turnover_growth": 20,
+    "short_top10_concentration": 15,
+    "consecutive_strength": 15,
+    "moving_average_trend": 10
+  },
+  "individual_industry_bonus_cap": 5,
+  "ranking_mode": "Dual layer; original score untouched; auxiliary adjusted ranks reorder original short and swing TOP10 candidate lists only",
+  "original_stock_scoring_formula_changed": false,
+  "history_streak": "Accumulates from deployment; no fabricated backfill",
+  "classification": "Provisional ticker/name keyword mapping; unclassified remains included in breadth"
+}

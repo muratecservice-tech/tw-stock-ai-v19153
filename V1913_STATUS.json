@@ -1,0 +1,15 @@
+{
+  "version": "1.9.13",
+  "base": "1.9.12",
+  "features": [
+    "US ETF rotation ranking",
+    "rule-based market risk light",
+    "US-Taiwan sector mapping",
+    "local Taiwan industry snapshot history summary",
+    "US trade date based on modal major-index date"
+  ],
+  "existing_stock_score_formula_changed": false,
+  "industry_history": "Local snapshots accumulate from deployment; no fabricated 3-year backfill",
+  "US_data_source": "Yahoo Finance chart endpoint (unofficial/free)",
+  "live_api_tested_in_build_environment": false
+}

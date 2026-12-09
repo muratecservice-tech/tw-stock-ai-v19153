@@ -1,0 +1,21 @@
+{
+  "version": "1.9.6",
+  "name": "Live quote fallback and manual/automatic refresh",
+  "preserved": {
+    "existing_scoring_formula": true,
+    "ranking_logic": true,
+    "daily_ohlc_history": true,
+    "supabase_watchlist": true,
+    "existing_short_breakout_strong_rankings": true
+  },
+  "features": {
+    "twse_primary": true,
+    "yahoo_chart_fallback": true,
+    "manual_refresh_button": true,
+    "automatic_refresh_seconds": 60,
+    "max_parallel_quotes": 3,
+    "quote_cache_seconds": 30,
+    "taiwan_local_date_validation": true
+  },
+  "not_yet_verified": "Live browser CORS/network availability on the user's GitHub Pages deployment"
+}

@@ -1,0 +1,16 @@
+{
+  "version": "1.9.10",
+  "base": "user-uploaded V1.9.9 date-consistency package",
+  "changes": [
+    "Added TWSE RWD MI_INDEX as an independent official after-market source",
+    "Requires matching trade dates and at least 98% OHLC match across at least 500 overlapping stocks before publishing",
+    "Retains last published snapshot if either source fails validation",
+    "Adds a third weekday GitHub Actions run at 16:30 Taiwan time"
+  ],
+  "preserved": [
+    "Existing short, breakout and strong ranking formulas",
+    "Historical daily bars and backtest data",
+    "Supabase, watchlist, PWA and IndexedDB schema"
+  ],
+  "live_validation": "Not performed in this environment; run the GitHub Actions workflow after deployment."
+}

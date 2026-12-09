@@ -1,0 +1,21 @@
+{
+  "version": "1.9.0-foundation",
+  "market": "TWSE",
+  "intraday": {
+    "enabled": false,
+    "target_interval_minutes": 20,
+    "reason": "Free licensed source not yet verified"
+  },
+  "official_close_sync": "Inherited from V1.8.5 GitHub Actions workflow",
+  "watchlist": {
+    "local_mode": true,
+    "supabase_sync_optional": true,
+    "schema": "supabase_v190_schema.sql"
+  },
+  "monitoring": {
+    "candidate_limit": 50,
+    "top10": 10,
+    "personal_watchlist": "user-defined",
+    "deduplicate_by_stock_id": true
+  }
+}

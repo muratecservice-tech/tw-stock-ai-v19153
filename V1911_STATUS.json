@@ -1,0 +1,18 @@
+{
+  "version": "1.9.11",
+  "base": "V1.9.10 dual-source package + actual GitHub Actions log diagnosis",
+  "root_cause": "The official TWSE OpenAPI STOCK_DAY_ALL returned 2026-12-03 while TWSE RWD MI_INDEX returned 2026-12-04. V1.9.10 incorrectly required identical dates and rejected the newer complete MI_INDEX snapshot.",
+  "changes": [
+    "When official endpoints agree on date, retain OHLC cross-source validation (>=98% match across >=500 overlapping stocks).",
+    "When official endpoint dates differ, select the newer complete official all-stock snapshot rather than rejecting it only due to stale peer endpoint.",
+    "Added timestamped progress logs for each API step and selected source.",
+    "Reduced retries to 3 with 60-second intervals and 12-second per-request timeout.",
+    "Preserves previous published files when validation fails."
+  ],
+  "preserved": [
+    "existing short/breakout/strong scoring formulas",
+    "historical daily bars and backtest data",
+    "Supabase, watchlist, PWA and IndexedDB schema"
+  ],
+  "live_validation": "Synthetic mismatch-path test performed; actual GitHub Actions/TWSE live validation remains to be run after deployment."
+}

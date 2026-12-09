@@ -1,0 +1,19 @@
+{
+  "version": "1.9.1-market-status",
+  "base": "1.9.0-watchlist-kline-fix3",
+  "market": "TWSE listed only",
+  "market_status_panel": true,
+  "source": "data/status.json with IndexedDB fallback",
+  "display": [
+    "trade_date",
+    "updated_at_taipei",
+    "count",
+    "source",
+    "freshness_state"
+  ],
+  "manual_refresh": true,
+  "daily_close_schedule": "Inherited unchanged: weekdays 15:20 Asia/Taipei",
+  "intraday_quotes": false,
+  "scoring_formula_changed": false,
+  "supabase_changed": false
+}

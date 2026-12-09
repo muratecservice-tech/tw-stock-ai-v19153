@@ -1,0 +1,16 @@
+{
+  "version": "1.9.12",
+  "base": "1.9.11",
+  "features": [
+    "US index daily snapshot",
+    "US risk indicators",
+    "US sector ETF relative strength",
+    "Taiwan TOP10 industry concentration",
+    "Taiwan industry strength score",
+    "local daily industry snapshots"
+  ],
+  "existing_stock_score_formula_changed": false,
+  "us_data_source": "Yahoo Finance chart endpoint (unofficial/free)",
+  "us_data_live_tested": false,
+  "three_year_industry_rank_history": "Not backfilled; snapshots accumulate from V1.9.12 deployment"
+}

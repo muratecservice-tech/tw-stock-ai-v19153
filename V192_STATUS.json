@@ -1,0 +1,20 @@
+{
+  "version": "1.9.2-dual-price-mode",
+  "base": "1.9.1-market-status",
+  "market": "TWSE listed only",
+  "intraday": "TWSE MIS quote for display; refresh on evaluation/manual refresh; fallback to latest official close",
+  "official_close": "Existing TWSE daily snapshot workflow unchanged",
+  "evaluation": "intraday quote used only for current-price status/distance; indicators and scores use latest complete daily OHLCV",
+  "scoring_formula_changed": false,
+  "historical_ohlcv_overwritten": false,
+  "supabase_changed": false,
+  "preserved": [
+    "TOP 10",
+    "personal watchlist",
+    "K-line workbench",
+    "historical backfill",
+    "backtests",
+    "Supabase sync",
+    "existing score formula"
+  ]
+}

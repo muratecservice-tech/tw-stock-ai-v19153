@@ -1,0 +1,19 @@
+{
+  "version": "1.9.9",
+  "base": "user-uploaded muratecservice-gmail.com-main(1).zip (V1.9.8)",
+  "changes": [
+    "Frontend validates latest snapshot trade_date against every valid daily row date before IndexedDB writes",
+    "Rejects cloud snapshots older than locally stored cloud_trade_date",
+    "Ranking generator excludes history rows later than latest snapshot and emits only rankings dated on latest snapshot date",
+    "Validates latest snapshot declared row count when provided",
+    "Bumps PWA and app cache version for same-origin update"
+  ],
+  "preserved": [
+    "Existing short/breakout/strong scoring formulas and ranking logic",
+    "Historical data shards and manifest",
+    "GitHub Actions workflows",
+    "Supabase configuration and watchlist code",
+    "IndexedDB data stores, K-line, indicators and backtest code"
+  ],
+  "caveat": "TWSE API publication timing remains external; the app keeps the latest successfully published official trading date when the source has not yet updated."
+}

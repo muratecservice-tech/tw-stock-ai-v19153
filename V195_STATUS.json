@@ -1,0 +1,14 @@
+{
+  "version": "1.9.5",
+  "name": "Live quote display for all TOP10 ranking modes",
+  "features": {
+    "intraday_quote_on_short_breakout_strong_top10": true,
+    "official_close_fallback": true,
+    "quote_timestamp": true,
+    "ranking_formula_changed": false,
+    "daily_ohlc_overwritten": false,
+    "quote_cache_seconds": 30,
+    "max_parallel_quotes": 3
+  },
+  "source": "TWSE MIS quote endpoint already used by the existing individual-stock evaluation flow"
+}

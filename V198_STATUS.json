@@ -1,0 +1,10 @@
+{
+  "version": "1.9.8",
+  "base": "user-uploaded muratecservice-gmail.com-main.zip",
+  "changes": [
+    "TOP10 update button now syncs official cloud daily snapshot before re-render",
+    "Intraday quote remains display-only during Taiwan trading session",
+    "No changes to scoring formulas, ranking logic, daily OHLC, Supabase or historical data"
+  ],
+  "caveat": "Requires GitHub Actions Daily TWSE close snapshot to publish current trading day's data."
+}

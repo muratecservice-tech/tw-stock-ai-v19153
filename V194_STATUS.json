@@ -1,0 +1,16 @@
+{
+  "version": "1.9.4-unified-market-data-three-rankings",
+  "base": "1.9.3-price-refresh-fix",
+  "market": "TWSE listed only",
+  "rankings": ["short_top10_existing_formula", "breakout_top10_new", "strong_top10_new"],
+  "ranking_date_validation": true,
+  "data_source": "TWSE official daily snapshot plus retained historical daily bars",
+  "breakout_filter": "close above prior 20-session high and volume ratio >= 1.2",
+  "strong_filter": "close > MA20 > MA60 and positive 20-session and 60-session returns",
+  "existing_short_score_formula_changed": false,
+  "existing_swing_score_formula_changed": false,
+  "historical_data_overwritten": false,
+  "supabase_changed": false,
+  "intraday_quote": "display-only; daily OHLC history remains official close based",
+  "validation": ["node --check app.js", "python compileall", "synthetic ranking build"]
+}

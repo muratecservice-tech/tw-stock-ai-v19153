@@ -1,0 +1,14 @@
+{
+  "version": "1.9.3-price-refresh-fix",
+  "base": "1.9.2-dual-price-mode",
+  "market": "TWSE listed only",
+  "intraday": "MIS browser quote attempt with same-day validation and explicit close fallback",
+  "official_close": "TWSE STOCK_DAY_ALL snapshot, scheduled 14:05 and 15:20 Asia/Taipei equivalent UTC crons",
+  "stale_snapshot_protection": true,
+  "custom_evaluation": "uses selected stock local daily bars",
+  "top10": "shows daily-bar date beside close price",
+  "scoring_formula_changed": false,
+  "historical_ohlcv_overwritten": false,
+  "supabase_changed": false,
+  "preserved": ["TOP 10", "personal watchlist", "K-line workbench", "historical backfill", "backtests", "Supabase sync", "existing score formula"]
+}
