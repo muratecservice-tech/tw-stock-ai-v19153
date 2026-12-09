@@ -1,0 +1,38 @@
+{
+  "version": "1.6.7",
+  "start_date": "2023-11-29",
+  "end_date": "2026-12-03",
+  "batch_size": 350,
+  "total_stocks": 1100,
+  "parts": [
+    {
+      "batch": 0,
+      "file": "part-000.jsonl.gz",
+      "stocks": 350,
+      "rows": 253650,
+      "updated_at": "2026-12-03T05:52:23.398554+00:00"
+    },
+    {
+      "batch": 1,
+      "file": "part-001.jsonl.gz",
+      "stocks": 350,
+      "rows": 253891,
+      "updated_at": "2026-12-03T08:16:34.186478+00:00"
+    },
+    {
+      "batch": 2,
+      "file": "part-002.jsonl.gz",
+      "stocks": 350,
+      "rows": 243483,
+      "updated_at": "2026-12-03T11:33:09.728529+00:00"
+    },
+    {
+      "batch": 3,
+      "file": "part-003.jsonl.gz",
+      "stocks": 50,
+      "rows": 36195,
+      "updated_at": "2026-12-03T14:22:55.324812+00:00"
+    }
+  ],
+  "updated_at": "2026-12-03T14:22:55.324842+00:00"
+}
