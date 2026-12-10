@@ -21,8 +21,10 @@ jobs:
           python-version: '3.12'
       - name: Fetch and validate newest official TWSE close snapshot
         run: python cloud_update.py
-      - name: Fetch official TWSE T86 institutional buy/sell (graceful fallback)
-        run: python cloud_update_institutional.py
+      - name: Fill history gaps from TWSE MI_INDEX (free) and keep the latest day
+        # A failure must not block publishing the snapshot; ranking.json reports any remaining gap in data_quality.
+        continue-on-error: true
+        run: python cloud_gap_fill.py
       - name: Build canonical TOP 10 ranking (existing scoring rules)
         run: python build_ranking.py
       - name: Build full-market industry strength and auxiliary rankings
@@ -59,10 +61,17 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/latest.json data/status.json data/ranking.json data/industry_strength.json
-          git add -f data/market_assessment.json data/industry_history_3y.json data/institutional.json
+          git add data/history/
+          git add -f data/market_assessment.json data/industry_history_3y.json
           if git diff --cached --quiet; then
             echo "No verified snapshot change to publish"
           else
             git commit -m "chore: publish TWSE rankings and V1.9.15 market assessment"
-            git push
+            # history-backfill pushes to the same branch; retry on a non-fast-forward rejection (generated files: keep ours)
+            for attempt in 1 2 3; do
+              git push && break
+              git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" || git rebase --abort
+              sleep 5
+            done
+            git push origin HEAD
           fi
