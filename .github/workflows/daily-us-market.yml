@@ -1,0 +1,48 @@
+name: Daily US market snapshot
+on:
+  schedule:
+    - cron: '30 22 * * 2-6' # 06:30 Taiwan time, after US close in both DST seasons
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: daily-us-market-snapshot
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch free daily US market indicators
+        run: python cloud_update_us.py
+      - name: Validate US market snapshot freshness
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path("data/us_market.json")
+          if not p.is_file() or p.stat().st_size == 0:
+              raise SystemExit("ERROR: data/us_market.json missing or empty")
+          d = json.loads(p.read_text(encoding="utf-8"))
+          required = {"^GSPC", "^IXIC", "^DJI", "^NDX"}
+          items = d.get("items", {})
+          present = required.intersection(items)
+          if len(present) < 3:
+              raise SystemExit(f"ERROR: only {len(present)} core US indices available")
+          dates = [items[s].get("date") for s in present if items[s].get("date")]
+          if not dates:
+              raise SystemExit("ERROR: core index dates missing")
+          print(f"OK US market snapshot: trade_date={d.get('trade_date')} core_indices={len(present)} dates={sorted(set(dates))}")
+          print(f"Freshness={d.get('freshness', {}).get('label', 'not labeled')}")
+          PY
+      - name: Publish US market snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/us_market.json
+          git diff --cached --quiet || git commit -m "Update daily US market snapshot"
+          git push
