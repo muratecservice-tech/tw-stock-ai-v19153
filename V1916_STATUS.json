@@ -1,0 +1,18 @@
+{
+  "version": "1.9.16",
+  "base": "1.9.15.3",
+  "methodology": "affaan-m/ECC workflow (Plan -> TDD -> Implement -> Verify -> Code Review)",
+  "scope": "Zero-extra-API precision indicators (CLV, VCP, BIAS20, RS20) + dynamic market-regime precision_top10",
+  "preserved": {
+    "canonical_short_swing_breakout_strong": "100% non-regression verified against V1.9.15 baseline",
+    "history": "data/history preserved byte-for-byte",
+    "existing_tabs": true,
+    "existing_workflows": ".github/workflows/*.yml preserved; redundant root *.yml cleaned",
+    "IndexedDB_and_local_storage": true
+  },
+  "tests_executed": {
+    "python_unit_tests": "PASS (5/5 in tests/test_v1916_precision.py)",
+    "real_data_pipeline_build_ranking": "PASS (1106 stocks analyzed, 484 eligible, 42 precision candidates)",
+    "baseline_non_regression": "PASS (top10, breakout_top10, strong_top10 exact match)"
+  }
+}
