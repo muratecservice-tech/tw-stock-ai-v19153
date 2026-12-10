@@ -1,0 +1,14 @@
+{
+  "version": "2.0.0",
+  "status": "prototype_generated",
+  "trade_date": "2026-12-09",
+  "market_scope": "TWSE listed only; TPEx not integrated",
+  "fundamental_quality": "NOT_AVAILABLE",
+  "strategies": [
+    "breakout",
+    "pullback",
+    "growth"
+  ],
+  "industry_rankings": true,
+  "stable_version_preserved": "1.9.15"
+}

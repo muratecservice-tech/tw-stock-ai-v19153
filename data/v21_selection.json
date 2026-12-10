@@ -1,0 +1,44 @@
+{
+  "version": "2.1.0",
+  "status": "building",
+  "trade_date": null,
+  "updated_at": null,
+  "market_scope": {
+    "universe_count": 0,
+    "twse_count": 0,
+    "tpex_count": 0,
+    "price_coverage": 0,
+    "fundamental_coverage": 0,
+    "price_batches_completed": 0,
+    "price_batches_total": 0,
+    "price_coverage_pct": 0,
+    "fundamental_batches_completed": 0,
+    "fundamental_batches_total": 0,
+    "synchronized_trade_dates": 0
+  },
+  "scoring": {
+    "technical_max": 85,
+    "fundamental_max": 15,
+    "weights": {
+      "trend_quality": 20,
+      "relative_strength": 15,
+      "breakout_quality": 20,
+      "money_momentum": 15,
+      "risk_reward": 15,
+      "fundamental_quality": 15
+    }
+  },
+  "all_market": {
+    "overall_top10": [],
+    "breakout_top10": [],
+    "pullback_top10": [],
+    "growth_top10": []
+  },
+  "industries": [],
+  "industry_rankings": {},
+  "notes": [
+    "請先在 GitHub Actions 執行「V2.1 上市櫃資料建庫」，以 auto 連續執行直到所有批次完成。",
+    "完成初次建庫後，再執行「V2.1 上市櫃每日行情刷新」，完成同一交易日同步後才會發布正式排名。",
+    "請先在 GitHub Repository Secrets 設定 FINMIND_TOKEN。"
+  ]
+}

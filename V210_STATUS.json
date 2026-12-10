@@ -1,0 +1,25 @@
+{
+  "version": "2.1.0",
+  "status": "generated_waiting_for_github_backfill",
+  "ui_language": "zh-Hant",
+  "markets": [
+    "TWSE",
+    "TPEx"
+  ],
+  "fundamental_datasets": [
+    "TaiwanStockMonthRevenue",
+    "TaiwanStockFinancialStatements"
+  ],
+  "strategies": [
+    "綜合評分",
+    "強勢突破",
+    "趨勢回檔",
+    "成長動能"
+  ],
+  "backtest_fundamental_mode": "excluded_to_prevent_lookahead_bias",
+  "stable_versions_preserved": [
+    "1.9.15",
+    "2.0.0"
+  ],
+  "required_secret": "FINMIND_TOKEN"
+}
