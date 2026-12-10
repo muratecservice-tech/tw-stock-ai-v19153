@@ -2,7 +2,7 @@
   "version": "1.9.11",
   "source": "TWSE RWD MI_INDEX (newer official trading date; OpenAPI lagged)",
   "trade_date": "2026-12-10",
-  "updated_at": "2026-12-10T07:55:48.228455+00:00",
+  "updated_at": "2026-12-10T09:37:33.447274+00:00",
   "count": 1098,
   "validation": {
     "mode": "newer_complete_official_source_selected",
