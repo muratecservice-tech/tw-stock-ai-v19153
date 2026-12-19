@@ -3,9 +3,9 @@
   "source": "Yahoo Finance chart endpoint (unofficial/free)",
   "trade_date": "2026-12-18",
   "trade_date_basis": "Most common date among major US equity indices",
-  "updated_at": "2026-12-18T22:57:39+00:00",
+  "updated_at": "2026-12-19T22:53:46+00:00",
   "freshness": {
-    "age_calendar_days": 0,
+    "age_calendar_days": 1,
     "label": "最新可用收盤",
     "core_index_date_agreement": "4/4",
     "core_index_dates_consistent": true
@@ -40,7 +40,7 @@
     },
     {
       "symbol": "^NDX",
-      "last": 27826.7617,
+      "last": 27826.7598,
       "pct_1d": 1.5342,
       "pct_5d": 5.7535,
       "pct_20d": 4.9391,
@@ -49,19 +49,19 @@
     },
     {
       "symbol": "^RUT",
-      "last": 2687.1677,
-      "pct_1d": 0.7237,
-      "pct_5d": 1.5497,
-      "pct_20d": 1.2074,
+      "last": 2687.1699,
+      "pct_1d": 0.7238,
+      "pct_5d": 1.5498,
+      "pct_20d": 1.2075,
       "date": "2026-12-18",
       "name": "Russell 2000"
     },
     {
       "symbol": "^SOX",
-      "last": 10194.4121,
+      "last": 10194.4102,
       "pct_1d": 0.1413,
       "pct_5d": 11.1975,
-      "pct_20d": 8.2242,
+      "pct_20d": 8.2241,
       "date": "2026-12-18",
       "name": "費城半導體"
     }
@@ -89,10 +89,10 @@
     },
     {
       "symbol": "DX-Y.NYB",
-      "last": 106.441,
-      "pct_1d": 0.3687,
-      "pct_5d": 0.8824,
-      "pct_20d": 2.4456,
+      "last": 106.29,
+      "pct_1d": 0.2263,
+      "pct_5d": 0.7393,
+      "pct_20d": 2.3003,
       "date": "2026-12-18",
       "name": "美元指數",
       "unit": "指數點"
@@ -247,7 +247,7 @@
     },
     "^NDX": {
       "symbol": "^NDX",
-      "last": 27826.7617,
+      "last": 27826.7598,
       "pct_1d": 1.5342,
       "pct_5d": 5.7535,
       "pct_20d": 4.9391,
@@ -255,18 +255,18 @@
     },
     "^RUT": {
       "symbol": "^RUT",
-      "last": 2687.1677,
-      "pct_1d": 0.7237,
-      "pct_5d": 1.5497,
-      "pct_20d": 1.2074,
+      "last": 2687.1699,
+      "pct_1d": 0.7238,
+      "pct_5d": 1.5498,
+      "pct_20d": 1.2075,
       "date": "2026-12-18"
     },
     "^SOX": {
       "symbol": "^SOX",
-      "last": 10194.4121,
+      "last": 10194.4102,
       "pct_1d": 0.1413,
       "pct_5d": 11.1975,
-      "pct_20d": 8.2242,
+      "pct_20d": 8.2241,
       "date": "2026-12-18"
     },
     "^VIX": {
@@ -287,10 +287,10 @@
     },
     "DX-Y.NYB": {
       "symbol": "DX-Y.NYB",
-      "last": 106.441,
-      "pct_1d": 0.3687,
-      "pct_5d": 0.8824,
-      "pct_20d": 2.4456,
+      "last": 106.29,
+      "pct_1d": 0.2263,
+      "pct_5d": 0.7393,
+      "pct_20d": 2.3003,
       "date": "2026-12-18"
     },
     "SOXX": {
