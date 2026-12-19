@@ -1,0 +1,71 @@
+name: Hourly News Sentinel & Push Alert
+
+on:
+  schedule:
+    # UTC 00:05 ~ 15:05 = 台灣時間 (UTC+8) 08:05 ~ 23:05，週一至週五每小時第 5 分鐘執行
+    - cron: '5 0-15 * * 1-5'
+  workflow_dispatch:
+    inputs:
+      test_notify:
+        description: '發送一則測試通知，驗證 Telegram / Discord 設定是否成功'
+        required: false
+        default: false
+        type: boolean
+      dry_run:
+        description: '只印出命中的新聞預覽，不實際發送通知、也不寫入紀錄檔'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news-sentinel
+  cancel-in-progress: false
+
+jobs:
+  check-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Run news sentinel
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          # 以下兩個為選填：填寫後會額外啟用 Gemini 重大性篩選與利多/利空一句話摘要
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ secrets.GEMINI_MODEL }}
+          TEST_NOTIFY: ${{ github.event.inputs.test_notify || 'false' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+        run: python scripts/news_sentinel.py
+
+      - name: Commit sentinel state and alerts
+        if: ${{ github.event.inputs.dry_run != 'true' && github.event.inputs.test_notify != 'true' }}
+        run: |
+          if [ ! -f data/news_state.json ] && [ ! -f data/news_alerts.json ]; then
+            echo "No state files generated"
+            exit 0
+          fi
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          [ -f data/news_state.json ] && git add data/news_state.json
+          [ -f data/news_alerts.json ] && git add data/news_alerts.json
+          if git diff --cached --quiet; then
+            echo "No state changes to commit"
+          else
+            git commit -m "chore(news): update news sentinel state [skip ci]"
+            git pull --rebase --autostash origin "${{ github.ref_name }}"
+            git push
+          fi

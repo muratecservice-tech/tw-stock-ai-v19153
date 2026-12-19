@@ -1,0 +1,57 @@
+name: Update Stock Monitor V2.0 (22:00 CST)
+
+on:
+  schedule:
+    # UTC 14:00 = 台灣時間 (UTC+8) 22:00，週一至週五盤後一次更新
+    - cron: '0 14 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: market-data-update
+  cancel-in-progress: false
+
+jobs:
+  update-all-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          pip install requests pandas numpy yfinance
+
+      - name: Run existing V1.9.17 ranking script (if present)
+        run: |
+          if [ -f scripts/build_ranking.py ]; then
+            python scripts/build_ranking.py
+          elif [ -f build_ranking.py ]; then
+            python build_ranking.py
+          else
+            echo "No legacy build_ranking.py found, skipping."
+          fi
+
+      - name: Run V2.0 unified market & watchlist pipeline
+        run: |
+          python scripts/fetch_market_v2.py
+
+      - name: Commit and push updated data
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "chore(data): update V2.0 market & ranking data [skip ci]"
+            git pull --rebase --autostash origin "${{ github.ref_name }}"
+            git push
+          fi
