@@ -1,7 +1,59 @@
 {
-  "updated_at": "2026-12-21 15:20 CST",
-  "last_checked_at": "2026-12-21 15:20 CST",
+  "updated_at": "2026-12-21 16:57 CST",
+  "last_checked_at": "2026-12-21 16:57 CST",
   "alerts": [
+    {
+      "id": "83c0cf18c55aeec6",
+      "label": "總經／出口管制／關稅",
+      "title": "美國參議院兩黨通過最嚴格的晶片法案《出口管制現代化法案》（Export Controls Modernization Act），旨在全面防堵中國取得美國最先進的AI 晶片與半導體技術。",
+      "source": "蕃新聞",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jMHJxMWU5Ni1rWUFYTzh4cFd6WkRTRUtIZDcwTlg2SjM4M1pHWUtkMUpnMnAyeXd2ZUFwQWJmMkFfcDBUZlVZcGU1UDRVb1B2ZFE?oc=5",
+      "pub_time": "2026-12-21T16:17:16+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "152ba8f8228c9648",
+      "label": "5388 中磊",
+      "title": "今日漲停股｜網通資安、工業電腦與機器人齊攻，啟碁、研華、中磊領軍亮燈1221｜豐雲學堂2026 年 12 月",
+      "source": "永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxQampQRlBFQkJnS1dZNlhlendRV21pX0ZsSzl2dlNOUVdCQmlDRzhXU0NiZ3N0XzVTaEJYS1lQQ1NsYnJub3g3N1RVWDZudUhvWTlOYXlyY3VlaVl6d2duSWV5N0tESUUzZzVWN0RaUzNDdzRXdXRwYWdMd2MteGl1VVp6UlY5NUdodFYyS3dnS1RHZ2ZhUVFRS0J3bUZ3aVZtR1pSWmllMmFxS1JsRURMc1pjTHhkOGE1QmhPTHBDU3ljcmFjZnJXaXZha0lPLXVPaDhqT1ZrMk1zaWNVNjBmbUpLR1Q0TFpKRDR1TzFtYWdjSkpuTkktYWNhTEpuLU9FZEdXaThZWElCM21fUEVhelpMa2YySEhNU2J2UldIYTRDbUUtaDlHbi1FSDV1VGRMNUdrN0JkdkhZeXhWQ3hWTmlkUW1wMk52NVFWekF1dEMxa09mOXFSR1lIdWl5ZjBxNHJqcV82RU5taVgxZWw2ME53N0hJN1c1Y09hTi1rR21VaGlaUFV4ZWdhdUZXaG5XSWFLSkxHMUc1cmhEODQtdTJlcVBwelpJOEFYbF9fU2VfWXFsUlVqSEhTeG1NN0cwczVyNWU5Z3hZbjRWb2tWR3pPNFEyRGJleFRmTTZQR1hRamZCZ1o0enhIOA?oc=5",
+      "pub_time": "2026-12-21T15:57:18+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "cdbf2d8a41666951",
+      "label": "2330 台積電",
+      "title": "2330 台積電 - 聚和今年EPS大約4.4元，創近22年最高紀錄，短期內會大漲- 股市爆料同學會",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52Rm9feENuMVo0TUN2dWZuVVgxNmJESW45OUpkV1lTYWxkMG5zRzBBcTR5aEpVeHFrVDRDa1ZTdDhHZjhtTGpjQzBrOEFJZTdNSnJlQk54bi0?oc=5",
+      "pub_time": "2026-12-21T12:04:49+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "9799e5ff37594671",
+      "label": "總經／出口管制／關稅",
+      "title": "美國參議院連夜無異議通過晶片出口管制法案！輝達走私疑雲引爆兩黨聯手全面堵截中國取得先進AI晶片",
+      "source": "Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMi6ARBVV95cUxPSVBvaVNqTVRHN0pBVC1wS1pPYnhHc0UtaDRkYUVwMlZ3cENkOHRfbnhRSHoySk40OS1mdUdGVXp4ZWxrOVVOdEJ3Z2xrTFhlRXUyV3F6cG13UUJ1dXNqdHYzQm9uaXlNSm9GUGxCNEk1bDAtdTY0M3hEbUlOZy1XSHdVZHkybFpGTDdoMmtKMkFab2VmdHVPb0RVbS05cWRDdVZNU01qTTFZdHhpWGFpeUt5UGRMWW5FaHkyU3gyUFdodzlKRXhmckhXMUotdGFHRlFfQTg1OGNKTTAydEZlTG1yOUxHLW44SDltaVU4d0IzWE5VUExpbmtLampKMlpnMk10MEM4SG1OTjhkVXp0NmZDVngwNkJ5WURncDRxdjhxSEcydWh3cW14UHpUREtEVHJ5VVZ5Tnd0bmNaSzEwSnppVElyc0ZTdkRPWlJFRGFKTHdDUXR4UmVWRWFuRTNyam9mNkxkMmJaUWF3VnFEdWpEMWNiek9DeUZqbzJZRkc3bC0wM1Q5eDNYS3c1MmNQUkk2ODVEcTFnbFhvUzhnT3phVWpOUHkzY3lNSWVJR0swb0I3U0JtUlV1Tm1ydFEzR09RWXlROWF4WHhhVzZ3cnZZbHRKWDlWN3ExdGJtVVA0elE0RGhoZU5Wamh1YUF0MTVoRVZLSUhhTkhfNW5vbWZHcUloTkdZYWkwLTJDbDU5YTFfNnd5RER5TmFZbmgxcWM5SjNVTG5sa295OHV5RHJQTVlHVDZpQmZJeW5kUmpFbHU3QlN4MjRGRnJSYWVXQUkzNTdhb1BYZUhfYnlwWDhwWWpFdlZH?oc=5",
+      "pub_time": "2026-12-21T11:12:51+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "8f49c3f55566bfaa",
       "label": "總經／出口管制／關稅",
