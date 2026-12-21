@@ -1,7 +1,85 @@
 {
-  "updated_at": "2026-12-21 10:53 CST",
-  "last_checked_at": "2026-12-21 10:53 CST",
+  "updated_at": "2026-12-21 11:54 CST",
+  "last_checked_at": "2026-12-21 11:54 CST",
   "alerts": [
+    {
+      "id": "abdc57cc09ffae63",
+      "label": "2330 台積電",
+      "title": "川普一句「晶片台灣、中國製造」掀波瀾！台積電遭捲地緣政治疑慮仍奪成交王「這檔」Q3營收躋身全球IC設計前5受矚",
+      "source": "Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTnBWTXRzc2kyZ0N4OTl5cmwxTVR6MzR3NlFSU3lDY25ma0pDaldYSkZHYTdrRko4cUpDQ2RoSDAzX21hb3I0ZU1IMWgycW9VeGxaVEU2MURzTktTdnJMdXE2UTg2QlZxcm4wZEZYTE5FT1B3UkFaV1FSZVd4ZDNkM3lfYVpZVkRzRlljcW9yTXlwd0FXS1hDNmtqVUt4dW5kU0Y4dDlabFRjcmJPcmJ4Z0pSTm42SlhHNlBRbXp1Rktra242czFlMC1pcXk4Qm1yLTQ0WEZ3enNpZ3F5X09JVTE3MVJlbnpsM1BFSkVnMTNhSk1STkxzb1hTa1ZXXzBRR1BQbUhHaEY?oc=5",
+      "pub_time": "2026-12-21T11:54:18+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "bbde8cec4234b805",
+      "label": "2330 台積電",
+      "title": "台積電2200元台股上漲逾千點調查：過半民眾看好未來半年股市表現- 其他",
+      "source": "旺得富理財網",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DREU1aFFPTGpBcmxJYzVOaF9nVGF0SnFKbHVVb1NIcmRCV0NmVkE0M0Y2WU95OUV0WTVIX3hSVENuQjd2RUcySExyWGo2ekRQcjlfRlJDMEhIcFo0bDVJTTRZOEJrN0Q3Rnc?oc=5",
+      "pub_time": "2026-12-21T11:41:13+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "116068a10a385b32",
+      "label": "總經／出口管制／關稅",
+      "title": "輝達事件使危機意識升溫 參議院通過AI晶片出口管制法案、提交眾議院",
+      "source": "財訊",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5PQmdVbkRzWXJsSmFYRjRlT0pvUEhMVk5fNXZmSTFjclN0eG9pU1ZOeFVTUm14aWY3bU1MbFRqNlVRd2xqMG1YRWl1SDhVTzVPR0JBcDhxSjdFR3J0ZTI2ZzU4TUZvZDY2X0dpeWZUUjJucWZQN3BtV1FrUQ?oc=5",
+      "pub_time": "2026-12-21T11:35:00+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "4798e1d2d1371997",
+      "label": "5388 中磊",
+      "title": "PQC 當紅 網通族群啓碁、中磊、智易刷一排漲停",
+      "source": "UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzenBITno4Z1BYclRxMHM2emdKRWMzYzBvVDBqVnpoRE0wUlg0djVUVkdidmVtLTlYTFdWa3MxOHpsLWN3STlwa191R3IxTFZF0gFWQVVfeXFMT0JNaU5KWWNLNmhlMTRLeThhakxiN3M1dVN1Y25XUThublplaTUtQklncWVQQjk3MXdmMDBKV0hOempqNkx3SWFHYTVmV1QzT1VHc2sxTEE?oc=5",
+      "pub_time": "2026-12-21T11:30:20+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "f393c0d473cc0c6d",
+      "label": "5388 中磊",
+      "title": "【即時新聞】中磊(5388)跳空鎖漲停，這「4檔網通概念股」大戶狂敲同步噴出！",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON2RzY3NYZGJxUkdQc2tNeFhHSnI0WnFidTNjcmdBbkh4bnRCMl94WUp4cTgtZjBmRGxjSWFRMld5cnJRZ09KdkNtUHpDMFZhckRTSWtuME1fWUhzM21reDlKM1lMZmdYazhSZUxpQjgwQUF6OU9GaExERE4tSlZIby1IckFsc2lLR2xoLVVQV2k?oc=5",
+      "pub_time": "2026-12-21T11:18:11+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "da6b408eea63fc67",
+      "label": "2454 聯發科",
+      "title": "0056竟踢掉漲169%的聯發科！專家點「轉抱低基期股」：守配息的代價| 存股族愛ETF | 股市",
+      "source": "UDN",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HbDhnd25BeFp5STdMSHVza2lSVm9fbnpLU2NtTldwWk9jNzYwcW5IbU9Ham1xblpWMEZ3cG5XbGQxbmJGNDA5YkNNeVZXWGg3XzM0?oc=5",
+      "pub_time": "2026-12-21T11:04:49+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "47312cb655cab86e",
       "label": "總經／出口管制／關稅",
