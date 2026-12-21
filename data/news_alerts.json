@@ -1,7 +1,46 @@
 {
-  "updated_at": "2026-12-21 20:56 CST",
-  "last_checked_at": "2026-12-21 20:56 CST",
+  "updated_at": "2026-12-21 21:59 CST",
+  "last_checked_at": "2026-12-21 21:59 CST",
   "alerts": [
+    {
+      "id": "3ecbd827f192f41e",
+      "label": "5388 中磊",
+      "title": "【即時新聞】中磊21日跳空強勢亮燈漲停84.8元，外資連買推升股價創波段高！",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVTI0MXpvY3FhZmZBRUlWQWxfUlFNSW96bGRHa3NtNm90MmVNVkZYWmFHOGF3MXZsb1l5VkJfc1B6NTk5QXR1QmdhWnJ0Y2hFVlFLaVhzcmk3MDJJTUFQWjZTTXVuZHFfOVZkMHZLb0stM05kOXEyNzJjVUdjTlI4eWs0LXBaZlNDeU9RZE01UjA?oc=5",
+      "pub_time": "2026-12-21T21:35:57+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "2fa763eca149f1b6",
+      "label": "2454 聯發科",
+      "title": "【即時新聞】聯發科ASIC營收外資預估相差達155億美元，股價單日強漲逾5%！",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdGo0M09mX3lZbXd4RTBXWHJTazdhVXppd3lsYjM0aU95MHl5ZzdjUV96V1RFZlhaQkMwdEV6SW1yWDZja0d0NnZXZnNrVnZjc1UwNTJhTUZTUmJxZnFubWJjRnVXTUJFSGpPbkY0anZGRHJHelJqVk9OLUF6Uy1JbzJTUFJSamZ3UXdtRFlBWHc?oc=5",
+      "pub_time": "2026-12-21T21:31:10+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "8ab33f887786e3ac",
+      "label": "2308 台達電",
+      "title": "大摩預估台達電營收表現，與市場共識相比有何差異？",
+      "source": "udn",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRlc5Tm80b3lsazlWdGNNbTRqWk9UQzJhZHkweURMTU1lOTZ5eldERlM4WWFHWlNhR2JQTTN6TWRCTGg5YU5icWtMZkE5TWwzdjVVa3hBdHBRVVRMRU96VFJJN3QwQXFaZEpHQ1lzUjZNeFB1TU15ZTg4dzFtX0VlR0FLXzRzWVY5YmVrRFdqZURnbDgyLXkzSWxR?oc=5",
+      "pub_time": "2026-12-21T20:02:07+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "73e1ea9f7b3a14e9",
       "label": "2382 廣達",
@@ -614,46 +653,6 @@
       "pub_time": "2026-12-21T09:13:00+08:00",
       "tags": [
         "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "4af38b2f8cd4731d",
-      "label": "總經／出口管制／關稅",
-      "title": "美國出口管制新增47 實體，台灣 10 企 2 人上榜，智邦、德晉緊急重訊澄清｜股市話題｜豐雲學堂2026 年 12 月",
-      "source": "永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxOM3lUV1dMWlh5R3RnblFxSlQ4LTRVQjNTUk1FbXZ4dExESkp0dEwtSlBDU09aandTQ0ZCQUtHVUV5WTRJWC1IMGpxMHdUU3hxOFZaMk1hN21oc3Jqb2pqM2F6MnVySlVnQTdVLUpaMHkza3J3MExEdmM4WVUybE1nc0xxLWx4TTU0alVzZ0lYc1hwZXFDalJ1NW9Lc3FaVWxraGhVMXc1N2lpMzZ0SUtDTEpMbDhUUkR5VDkzN24zelhiSUdtQTVhNS0tb0Z5TWhvYnVubHY2SVA0STNaZ29OY1BQMmlya3RFQm1LX3hxLXpVUF9vR2ZfVkk5MVNOdWpoMnY3dkwxWkxVaEJreGtoNEFBck1iTEwwQnZKbjJfdWxBdG80bFdnTFg1c3I4WWxoZ3oxUlJpVkJaSnVXR2p4VHZEdlpmclFQZDRxUGt5TXVRWFJzdVh3ZWJYNkNtM1A0bGo1WTJPb2lEMXY5RkpKUjh4VW0tTm1BS1NzajZsVmM2Q21sOElGb0Jhd3NkTmF3VzltSkt3dDVjY2NVNE9sWjJnUWtCN1RxV1BVckFnbzkxcENyUnp2QjJHWW5GZW8zWXl4eWZ2aU85MU04al93cXBkblowZXkyMDVaZDNCUnZpTURtX1JVcEszMmJ5VDQ3X2xQSXlJS2w?oc=5",
-      "pub_time": "2026-12-21T09:11:27+08:00",
-      "tags": [
-        "關稅/監管",
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "4eb14621689f9267",
-      "label": "總經／出口管制／關稅",
-      "title": "美參院通過晶片出口管制法案，眾院料於 21 日表決",
-      "source": "TechNews 科技新報",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRHRLNG9hdEFIWEVVWGdScndYWUJfcWRNb3hxczJhY3hIR0RNMTRpVVNybGItc3pEazFjZFFGRThSWmNHb3pRZGoycnRja2owUWRwV1hBcVhjYkdvSUoxeDZrbEtLYzItRnNpRExfeG1PQ254SXZ0NkZGMkpJN0ljMktMR0Q2bkVTdHp5MlFkZE9wQXZMTzBSQ0dJVUU?oc=5",
-      "pub_time": "2026-12-21T09:03:40+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "19fda31aff106d71",
-      "label": "總經／出口管制／關稅",
-      "title": "美參院通過3項晶片出口管制法案眾院今表決- 國際",
-      "source": "華視新聞網",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9iN1p4dEdfem9Kb3B2NkNuOW4xRnhYNTJOa1A0OTZjUklsaTB4cllBMFNzekxhMVdfVFlQUV96eFMyalNsTVFrTVIzdnUzMzhNNGZhRXRfXzhzY20xVzE5em5HQXZjMkJoQUdfeE4xalZBTU9IV25QMQ?oc=5",
-      "pub_time": "2026-12-21T08:55:00+08:00",
-      "tags": [
-        "關稅/監管"
       ],
       "impact": "",
       "summary": ""
