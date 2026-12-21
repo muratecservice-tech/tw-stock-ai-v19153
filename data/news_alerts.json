@@ -1,7 +1,59 @@
 {
-  "updated_at": "2026-12-21 17:57 CST",
-  "last_checked_at": "2026-12-21 17:57 CST",
+  "updated_at": "2026-12-21 18:52 CST",
+  "last_checked_at": "2026-12-21 18:52 CST",
   "alerts": [
+    {
+      "id": "f1ed9f3d563dec4a",
+      "label": "2454 聯發科",
+      "title": "聯發科2028年 ASIC 營收野村、伯恩斯坦預估相差155億美元| 個股情報| 股市",
+      "source": "udn",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ZczJDeGtCWG5zVlZ1X1BEWU5pMEJHM3VDazBVZFNJaHB2RHJkbXA1SEdsdGtoY2NFSWR5eUhuSlVxcmpkbkt6SHE4blNzVXFH?oc=5",
+      "pub_time": "2026-12-21T18:15:32+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "ac836b9d987e4c6a",
+      "label": "2330 台積電",
+      "title": "台積電毛利率挑戰56％以上！晶圓雙雄公布未來3年預測性財測- 產業",
+      "source": "工商時報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5elRFMTVjU1YzNURmQUVtRzZVd0NWN190NkE2M0VWZ053elFuVzFpU3NQc1U5OWFxWmM5Yl9IUEsxS1JJZHpwbFFxQ0xlaEJ4Zm5aT2JvMy1aalVxUzJF?oc=5",
+      "pub_time": "2026-12-21T18:03:00+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "4ce04d4cd0425642",
+      "label": "2330 台積電",
+      "title": "2330 台積電 - AI 晶片出口管制史上最嚴，台積電是贏家、還是鴻海先挨打- 股市爆料同學會",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qT1h5WGpqZlczdzZ0andYeWtnWml2djd5bl9LQ2luVzkxRmN2a3JjSW9UVXV6UWFmalB6TE5jZTNyOFpNNFA3dHZfOENoRUI5STZ0UU01WXI?oc=5",
+      "pub_time": "2026-12-21T18:00:36+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "6a149a657f87b3be",
+      "label": "總經／出口管制／關稅",
+      "title": "美國調查輝達晶片流入中國｜新聞事件整理與重點摘要",
+      "source": "Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9LbjdGSVQzWXpTS21pTzhjUUJTVzFDMExJcUQwdFNYNm5WQ2s0blNVdk5MNGFDcDB3V2djUjJtMktRRWFEV0JZbTk2bzdCOTZyZDY2YW5ubHhLMmg5bkQ3MzhWUFZlYjZnRFB2RFFtbDItMXh0ejBLOTVuVkVTZw?oc=5",
+      "pub_time": "2026-12-21T13:56:40+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "74ab8046c8e0b81e",
       "label": "2308 台達電",
