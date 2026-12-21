@@ -1,7 +1,86 @@
 {
-  "updated_at": "2026-12-21 09:21 CST",
-  "last_checked_at": "2026-12-21 09:21 CST",
+  "updated_at": "2026-12-21 10:53 CST",
+  "last_checked_at": "2026-12-21 10:53 CST",
   "alerts": [
+    {
+      "id": "47312cb655cab86e",
+      "label": "總經／出口管制／關稅",
+      "title": "輝達效應！美參議院通過AI晶片出口管制3法案 防堵流入中國",
+      "source": "知新聞",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LWHBKMkw0S2dDdkMwSXBrcXJXNFctd2RYSTFjNGZESDczRVI3VEpERTQyY3R5MzdNUjNMUkFDTVc3VC1FYUNyRlRFY19GNmVqakU5WDNUcGlMTnNSVkZCNkJ6R29sMkM3RWY2MjNrVQ?oc=5",
+      "pub_time": "2026-12-21T10:42:00+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "1410879034e71328",
+      "label": "2330 台積電",
+      "title": "【即時新聞】台積電德州建廠營運成本對毛利率的影響及最新分析，外資狂掃！",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV0c4VGlmWEdhT2NQVmVjTGdUdVZkaHFUTjU3QWNweE1ZM3JNbnh0R3IxRmw4TllTRWRxcHY1NnpDaUR1c2trMWdIYjdXdWJ2b1RkbEdjUGMwRXdTUmFremZ1TXUzeXk5NnNnWjZXZkgxWjRzQ3FnTk5waW1xX2FkeldVTzBlR2tEQ3RURS1JaEE?oc=5",
+      "pub_time": "2026-12-21T10:35:02+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "0ad77c1a5b68eb77",
+      "label": "總經／出口管制／關稅",
+      "title": "美國擴大出口管制！輝達投資日本 AI 企業也入列",
+      "source": "鏈新聞 ABMedia",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUGtfUXdLYnRFVUlGNzF2SV91RHJUQWFhV0Y1Vkpsa3VSOGtWLUlZZDNzSlkyOHpYbzZDQzJkNDVJckJpRnhqbUFVbENqNm0wWmlGd05CVk9ZcDluUEZmdlRxQ3JHUC13dzZueFVxajF5aGxQMmVZdHZFY0ZiR0dxVWlfYjc2bmxWMnpsU0hkelBtSlk?oc=5",
+      "pub_time": "2026-12-21T10:33:43+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "22aa498a8a59c426",
+      "label": "5388 中磊",
+      "title": "【即時新聞】中磊(5388)法說報喜飆漲停，逾萬張買單排隊還能追？",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONXJFYUQxRzJONmY1a3BSbWI1bElwRHJhaEpYY2J2SENwTmZNS0YzSVUwdkZ6cVcxLTNOc2RjVm01R3Y3YkRTQWlHSXhXUGFMdTljV2gtVVZ0dnNqVnFpcGVWWHhGaTM1bzhSeUJFUDFMUUEzQkduRFVOT2p5N1MzRExLWll1RS05SGFMYlUyaUs?oc=5",
+      "pub_time": "2026-12-21T10:31:53+08:00",
+      "tags": [
+        "財報/營收",
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "802f7bf258a0de2c",
+      "label": "5388 中磊",
+      "title": "焦點股：網通換機潮與AI助攻，中磊(5388)出貨展望佳，股價跳空漲停",
+      "source": "富聯網",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbnBxaHVEaW9GdjN2OFFoZUNMM1pOTjU1ampReGprQi1sbEwyZHB4OFJ1MlVZckt5aE16QncxaWZ6MFMyQ19uTEV3YmtYT29xQW1fZlRTQkdZbHpuTTZXTjdnZ2VpbjJGdnBkUzBrdm5DckM3UGdnVGJGc3RvbFNPQlBjblFJUmFu?oc=5",
+      "pub_time": "2026-12-21T10:31:00+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "c25e096da224ee68",
+      "label": "2317 鴻海",
+      "title": "【AI股3檔捲風波！智邦殺6%一度翻紅 鴻海力守220元】\n智邦捲入美國出口管制實體清單爭議！  （#01J）",
+      "source": "Facebook",
+      "link": "https://news.google.com/rss/articles/CBMihgRBVV95cUxOY2dHM25RendXMGQ5NlhnbTV2bl9pWGVnRWkyeXhqZHdrSkhIalhKZjJFa1loS0lRd19SUFRjZ2lDU2RHNXJjaE5BYVZudXBsd05zeXVtajVEdE1Da1ZLemRyR3l0X1dqTFJmOWR5RVZGcjlFaUxLT3dDWFM5TVBteDJCX2dmeEt1TXktX1luNGZEQ0RxSmlyc2Q0Um9hNGtFU3FLVnd1NmtSMHd3ZXMyTEk0V1NfTE0zUklXMWN4RkxBblZ5dk96Q09UZXNwNmR6dExwUG45MV9UbDBzaG1aX0txdFBTMWlLc19JN0NMTHJILVlkc3MxTnAtTThxZ1FvNWZvMV9xVE51MFozTTNrUEJmY2gtTVdOY2FZRlVZTHo5TFE1cS05SEdUVG9FY252emcwTDYwZGdiNHRIUVhTcUZicEVtTjBOY2d6YW1UTGd1UWF4aFh0Q2NRa1B5X3VHWk43RjhLY0ljTkcyQ3RDXy1zU01aM2RPcVMzX1pDUkJjcFluY0J1cFNwRGNmenVWNXNxOTRxeEZyUUFhUFBqQ0lIMi1XLVVZS3c0YnRWZXEyQ0tISG1Ra3ByM0NHOVlJOW1Pc0ZQZ0FaaHI4UkNUbVQtWlJ6a2hMVEZNaVo2bkVkWXZwcUNScXFmVGdrVlZOREJNX2hwRUlqMGh3TGNQakxxcW5SZw?oc=5",
+      "pub_time": "2026-12-21T10:30:01+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "634fc5246da22e63",
       "label": "2330 台積電",
