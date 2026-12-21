@@ -1,7 +1,33 @@
 {
-  "updated_at": "2026-12-21 22:52 CST",
-  "last_checked_at": "2026-12-21 22:52 CST",
+  "updated_at": "2026-12-21 23:49 CST",
+  "last_checked_at": "2026-12-21 23:49 CST",
   "alerts": [
+    {
+      "id": "d6423f30cec6bae9",
+      "label": "2330 台積電",
+      "title": "美股早盤／台股回4萬再等等？美股四指僅費半跌逾1% Anthropic重挫8%、台積電ADR反漲近1%",
+      "source": "Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMixgNBVV95cUxPQUd6YnVMaC1hWmYxVXlZSk9iYy1CUmhrU3FEODZqR1FRVkptek1uRDAtTGFvZXBxRG9hejJFVlBBejJxbmRyMDlqeFRkak8zclk1ZWZxYTJXR3pFbUw2bjNCelRNeHBWaDJ6ejBCZnVwLVl0TUp3WU8tZ2cxQ2pMSEo2SVZHaFJOcWVtOEozVnFESTBNbV9aRXJqaUczOFJBdzk4b3V4V05DWTc4VjhJLWNOMkk0TDh3aFJiM051VTRNa0RjZm9oUU5WX0xMb29QZGtuMXBQQkZyanRScW50UUNNMHJGY18wd1h3UHVMaG9TemlpeW5wSFhGUWNLeEx3S2hwMXcxT0o4TTgtUldVQVVlNE9TZzFRR3NUQ2xWeGdjU1IzNUtnMUZXemZDM09sQV9mOUx1RlVRekNIN0VBd0F1cU5ZNHZpbklDZUIwOUxSWktaVWEzZ09VS3I3dWVTb0NVb3RkSnFVSzVwb1RCQk9uNDhYbi1jZW05UUJHRUlLVTNIdU8tRVdIbmtEeDhzM3VTRVE2VFhxcUZqMzBIWm4xb1l2cmdGSDY5bDFrMk95ODFFbGRxbnFoTVNrcjNlbkwySU1B?oc=5",
+      "pub_time": "2026-12-21T22:48:00+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "79f92681bd3532c5",
+      "label": "2330 台積電",
+      "title": "快訊／美股開盤那指繼續紅 台積電ADR也漲1.74%、台指期夜盤一度攻上40K",
+      "source": "Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNcnF0Tk5RZ1BKdHpCUFpLS2sxcko3anNJT1pfbjl1X2lHaDU3d2lpMTlGaEEwaWhVc1JyclpxcVA5aV8waXZXTzZUak1ZTW9mbDRBZWw4ZnJHN2lfQ1JiY0FYRHhHaFVfVmdVOExhM2xHYlJWV0FaUkNJY2FmX3dPXy1QQzQ3QzNodHBtM0kxX21XZmt6Q2ZSMUNJRDc5U2JxVnpmYUJVcVQ2ekFXWnUyangtTzJuMmpLSndYWnNLOFdDaVY3YmdGcUVXZm9Qa0wtT0RBRHNNWkZEZW5jSldtSlVYX0tuTXdzU1BUZ2REeVlreDFEdHFKV3U0akNCOHpzU1hiZUN3V0gteUNWREZHOGItVmVhQlBxMTJsVWdaU0xfeGEyNjZaMWtDLXZkWENhM3VKeEZKTEJtQWJWRGo5SnJNSDhxQXpkQUduc3RlS2lLeG1xaTFhZ09iNFM?oc=5",
+      "pub_time": "2026-12-21T22:43:00+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "75d3b4b6344609e5",
       "label": "2330 台積電",
@@ -627,32 +653,6 @@
       "tags": [
         "財報/營收",
         "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "802f7bf258a0de2c",
-      "label": "5388 中磊",
-      "title": "焦點股：網通換機潮與AI助攻，中磊(5388)出貨展望佳，股價跳空漲停",
-      "source": "富聯網",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbnBxaHVEaW9GdjN2OFFoZUNMM1pOTjU1ampReGprQi1sbEwyZHB4OFJ1MlVZckt5aE16QncxaWZ6MFMyQ19uTEV3YmtYT29xQW1fZlRTQkdZbHpuTTZXTjdnZ2VpbjJGdnBkUzBrdm5DckM3UGdnVGJGc3RvbFNPQlBjblFJUmFu?oc=5",
-      "pub_time": "2026-12-21T10:31:00+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "c25e096da224ee68",
-      "label": "2317 鴻海",
-      "title": "【AI股3檔捲風波！智邦殺6%一度翻紅 鴻海力守220元】\n智邦捲入美國出口管制實體清單爭議！  （#01J）",
-      "source": "Facebook",
-      "link": "https://news.google.com/rss/articles/CBMihgRBVV95cUxOY2dHM25RendXMGQ5NlhnbTV2bl9pWGVnRWkyeXhqZHdrSkhIalhKZjJFa1loS0lRd19SUFRjZ2lDU2RHNXJjaE5BYVZudXBsd05zeXVtajVEdE1Da1ZLemRyR3l0X1dqTFJmOWR5RVZGcjlFaUxLT3dDWFM5TVBteDJCX2dmeEt1TXktX1luNGZEQ0RxSmlyc2Q0Um9hNGtFU3FLVnd1NmtSMHd3ZXMyTEk0V1NfTE0zUklXMWN4RkxBblZ5dk96Q09UZXNwNmR6dExwUG45MV9UbDBzaG1aX0txdFBTMWlLc19JN0NMTHJILVlkc3MxTnAtTThxZ1FvNWZvMV9xVE51MFozTTNrUEJmY2gtTVdOY2FZRlVZTHo5TFE1cS05SEdUVG9FY252emcwTDYwZGdiNHRIUVhTcUZicEVtTjBOY2d6YW1UTGd1UWF4aFh0Q2NRa1B5X3VHWk43RjhLY0ljTkcyQ3RDXy1zU01aM2RPcVMzX1pDUkJjcFluY0J1cFNwRGNmenVWNXNxOTRxeEZyUUFhUFBqQ0lIMi1XLVVZS3c0YnRWZXEyQ0tISG1Ra3ByM0NHOVlJOW1Pc0ZQZ0FaaHI4UkNUbVQtWlJ6a2hMVEZNaVo2bkVkWXZwcUNScXFmVGdrVlZOREJNX2hwRUlqMGh3TGNQakxxcW5SZw?oc=5",
-      "pub_time": "2026-12-21T10:30:01+08:00",
-      "tags": [
-        "關稅/監管"
       ],
       "impact": "",
       "summary": ""
