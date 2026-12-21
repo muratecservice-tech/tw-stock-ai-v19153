@@ -1,7 +1,33 @@
 {
-  "updated_at": "2026-12-21 21:59 CST",
-  "last_checked_at": "2026-12-21 21:59 CST",
+  "updated_at": "2026-12-21 22:52 CST",
+  "last_checked_at": "2026-12-21 22:52 CST",
   "alerts": [
+    {
+      "id": "75d3b4b6344609e5",
+      "label": "2330 台積電",
+      "title": "小摩微幅下修CoWoS未來三年整體需求預測 重申台積電3,300元目標價",
+      "source": "udn",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6akZoSERPa1VTUl9hOF9WUTJ0UE5aUWJyTkNuMS1kZlNadVZFRmZSa2NRdGpJVXRHNmpMM29qV3VPc2Yza3dtT0g1TEJZT0hw0gFWQVVfeXFMUFRyaTcySGNrZ0RrYUJuUTNrLU9vX3dHeTByY1gyRDBBc0UtYnNOUjFtSDBuR1N1WHVyVTU0QmNaV2t4OENrRVg1MVItc3lSa1FhODByeUE?oc=5",
+      "pub_time": "2026-12-21T22:10:39+08:00",
+      "tags": [
+        "評級/目標價"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "f2333f7d2ce0a70f",
+      "label": "2330 台積電",
+      "title": "2330 台積電 - 三大同買75檔、半導體就佔26檔！啟碁、上銀漲停，投信連買- 股市爆料同學會",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MejhTMWVxcFVyNlJFa3dyVERmdjNUQUlMamcyLTBWLW5teVpyVGJuS1FNdVB0bG9QcVFYVnBLMWdkN2NYUFpQeGZzNVFFYVhqdk5fRWcxbWE?oc=5",
+      "pub_time": "2026-12-21T21:13:39+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "3ecbd827f192f41e",
       "label": "5388 中磊",
@@ -627,32 +653,6 @@
       "pub_time": "2026-12-21T10:30:01+08:00",
       "tags": [
         "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "634fc5246da22e63",
-      "label": "2330 台積電",
-      "title": "美晶片出口管制法案助攻？台積電漲35元站上月線 分析師看多",
-      "source": "Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxNUEJDOEJTWVlNeTBPVGNpejZGTlJ6bm42a0pmcGVGME92VG1vUzNUVXF3c2pmXzhUcFNfYnRnTEJ4U2VlYWRwS2pKbEYya0c2V1hvVTJTdng4VUFVMUtCa0h3UmVpUFFRVGg5eEkzVU9HRUNCREtJSU1uRkFhR3ZFdUl5ZHdWTkRRY2dLX2hHUFFWMUN1c1hLbkJVUTBnbUUwbFpQRUU1TlRtZjQ3UWFza2dNMkRibWJTLVRpLVZHSGVvTS0weE1fNGlBaUtxa09yNDh2eFY0U2dYZEs5bTJiNlF3WjlBd0d0ODVKOFljQVZ5aGQwZU1kM08yM0pYdnYwR0dYSHMtbVpYU2FLa2FHc1c1bGlIdG5PcVRta1NvNHJlZ2d6STZiUUh6T004SkQ2WHM1cEIzWnRvQXRCc0hzVUtDSkFtUHYzZ1hJRnNUaWxYVE5IV3daTDQ0dl9hUFBhWjZmMlMzN0I2eWt5NHBjTnJmcWhoSGJUaV92U05CZ0RyMUQxTTB1Vlp2UXJvS29pQmxmbXpCZw?oc=5",
-      "pub_time": "2026-12-21T09:18:45+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "ce48ffb00b6a9016",
-      "label": "2330 台積電",
-      "title": "台股漲逾600點收復39K 台積電最高漲35元、力旺漲停",
-      "source": "知新聞",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84cG1hSng4Q0ZyZU96akQ0a2R6ZDhua21XazU0RkNheTh4OHVEUkJ6UDI2OGtRWlRHanB2d2JpOEhBc1ZBaG4zc3VEczJZemZlUmRFR0JIdUc5ZjJGQVBQamJ0aWZzUEZadGJmSWFDRQ?oc=5",
-      "pub_time": "2026-12-21T09:13:00+08:00",
-      "tags": [
-        "重訊/異動"
       ],
       "impact": "",
       "summary": ""
