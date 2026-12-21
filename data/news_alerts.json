@@ -1,7 +1,47 @@
 {
-  "updated_at": "2026-12-21 18:52 CST",
-  "last_checked_at": "2026-12-21 18:52 CST",
+  "updated_at": "2026-12-21 19:46 CST",
+  "last_checked_at": "2026-12-21 19:46 CST",
   "alerts": [
+    {
+      "id": "c494aca6b1dcf657",
+      "label": "2330 台積電",
+      "title": "【下班經濟學】高盛喊台積電目標價5000元！阿斯匹靈逆風示警：明年恐難破前高！曝產業3大隱憂！",
+      "source": "風傳媒",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1nRnN5VEkzZjJtRTQ4dkcxOUw2TWRuYW1kWHVraXhhVXhVV293UF9NRW5rc0J1X3RIRWR4cVhGSXJqbnFTTXVma2ljSjNCUQ?oc=5",
+      "pub_time": "2026-12-21T19:15:00+08:00",
+      "tags": [
+        "評級/目標價"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "25cd1151b177b6d0",
+      "label": "5388 中磊",
+      "title": "今日最夯股／中磊跳高漲停鎖死 外資連日大買看見了什麼？ | 市場焦點 | 證券",
+      "source": "經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkZ0VheUllajVQV1NRc204LXZxOWpKZ3k3NmtGSmhDMllIM0VXRDhZdENLcVpMZnFJWWFMbHBoMjl3LXVhUVJodmFoYW5aSlBrY2h4QnFmUUN6Zw?oc=5",
+      "pub_time": "2026-12-21T19:10:38+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "8a2cefe0bdd62e2a",
+      "label": "2454 聯發科",
+      "title": "ASIC大單搶翻天！聯發科、世芯獲利看翻倍 創意挑戰萬元目標價",
+      "source": "聚財網",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ybFJHelJaYWI4NnhHeUxFWjM3djhhV1JTMzNrTndnZTZKY1hxcmtNTFVLdnh0aTZQMFZTUUFlUW5HNUY4bDc5ZVdZQ3c?oc=5",
+      "pub_time": "2026-12-21T19:07:33+08:00",
+      "tags": [
+        "財報/營收",
+        "評級/目標價"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "f1ed9f3d563dec4a",
       "label": "2454 聯發科",
