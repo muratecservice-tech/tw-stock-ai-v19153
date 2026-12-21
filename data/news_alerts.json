@@ -1,7 +1,46 @@
 {
-  "updated_at": "2026-12-21 16:57 CST",
-  "last_checked_at": "2026-12-21 16:57 CST",
+  "updated_at": "2026-12-21 17:57 CST",
+  "last_checked_at": "2026-12-21 17:57 CST",
   "alerts": [
+    {
+      "id": "74ab8046c8e0b81e",
+      "label": "2308 台達電",
+      "title": "台達電（2308）做什麼？營收創歷史新高，股價重返千元、站回月線！從電源龍頭到 AI 資料中心布局一次看｜股市話題",
+      "source": "永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMiigVBVV95cUxPaS1EME4wcDg2SXA3OGhZY2tlUGxfUjU3b2dzMDJGTXhDbmRPZGl5MkN5QmdCUllfdXNabTZncWNYczJSMjNBRVA0ZFJIbFpjNnRtemhqc0I4Z2JGT1JlMDd4T2hfWE5MUFBvajlKT09BQUNPSUs5SnhMR1o1c05XRmFBakpOYkt4S0VGdEtIeGlIMEozb0FNdTZ6RGZTbmlpTll1RjR0M0tIYXJqMnNkMWs3RnN3dEdER0V4S2tmREtnWEh6dS1XNUlGYi10WERQMmU3ZE5jam9KZlRoS1VXcFR0WTJWV3VfZFVsOWpna2RnM2pZTnJ3RnRwcWo5dlp6RjBEMjdDajRUY2M0R0dRZHJSbWhsR2V2OGRydlJxdzFlalFFWnRwWGtsSDQxTFFiSERxMlotUlZlNXg0aVJhUkcyQmlzSjhFbkI1MUJxZ25vc1NfVGQ0cUNHaWgtSUVHREQyQ3E1RWpLRGxaWkxFSEdtc2RiV3gzZkQ3Rm5vd2lyeGpXMmhxbTJzX1F4LVp6U1gza0dldFFnYmdWMUVlN1d6OXhkQWQxRFJnOWxWRnpUZFAyY3V3SnpTNzZzc3VTY240Y0JBVXlhTlRuSVZ6dWllZ1lrRWFIQ2pVaFRLdkpjZzA0OFByY3Z0NVVZSGVGQXdncklWYkk2Mk9jWjVCMl94U1I0U1NaM3ducTJKWWl0UW5SN21YLUlmQ0lnU296S2NLa3ZMNTU1dDNCeEVLbVBaVUVpcGhKUHRUdUJCM3FNMEhVQ2lsQ2s4VU9lTlI1WUJ0UnpLRE1aUTJSblk1RUczWmV2WGx1TjlHX0J2OXh1dURRZU4xS3h3dm1GVWtYa09hcURhSlpuUQ?oc=5",
+      "pub_time": "2026-12-21T17:42:43+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "0e5c5baeb829b6cb",
+      "label": "2454 聯發科",
+      "title": "聯發科（2454）做什麼？11月營收再創新高，股價能否站回4,000元？AI ASIC成長動能完整解析｜豐雲學堂2026 年 12 月",
+      "source": "永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxNYlExekFoOWU0UkZwUklILXRUamdnNGtra193SmkyTXJLVXlDdkxRVFRBWi14TkpKSHNCcklCdExtSWc4andpNXFJVVZoTnhKRV94clB0RkxXRjlPVVMzbENwUzVBN01fQkc0bkhCTkpKM25GMjktWlQwOWZQeVBKX0syRVFzcHRyX3hhZVVxa0YyRnRuRVdfay1VYUZBYnZCVWZCblVOU09tMHNCSF93bm1jM2R5VVV2S3lCOE5nbWplcGVrU3dXUFdkTVl0bldQOHN4amliZm4zYWRETE5ObU8zdnNxQWdoWjFtb0dGVFRHMDQyQzdjTkFjdkROYnZoY0g2U3pKSFV4SXQ5SFN4SEVhdjl3dmlZc1NuWnRoc0dGdVVBd0J1TzhEUVotclloZFhycFNNZ2pmb3gta0p4UzllTVBLSVRaODFzWVpYUWVvRms5NU96aWNmY1dVSDFWN21ZWWJHNzdFcVBvU1phX3Q0RFFjNWxJUmdTV2lRbXFLZFdaWnV2VEEyZ1pZYTl1cHdsOGd0Y2U2TGlNcThmLVp3WGZXVnFTNVhkaWVWME12d1hsTXJ6X2N1ZEtrWUNpUnA2c2RPZnpfM2p5SXJiUHllUFY4UHc0TGFTUTNEamJVdlRPOFpWbklmMkU?oc=5",
+      "pub_time": "2026-12-21T17:34:23+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "d80ca6029a0044f1",
+      "label": "總經／出口管制／關稅",
+      "title": "美加強對陸AI晶片出口管制！鎖定輝達、ASML設備",
+      "source": "東森新聞",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE14RXlocmg4Zkh3aERhVVRhaldKSFJqSnY1QVpDVWEwSjVuaUhvRU1ObXVVR3NLRnhaVU1wMERJTHNWTnMzMGVaRmg3MHZJbmcteVpkaTBNWQ?oc=5",
+      "pub_time": "2026-12-21T17:32:00+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "83c0cf18c55aeec6",
       "label": "總經／出口管制／關稅",
