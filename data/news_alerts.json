@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-21 19:46 CST",
-  "last_checked_at": "2026-12-21 19:46 CST",
+  "updated_at": "2026-12-21 20:56 CST",
+  "last_checked_at": "2026-12-21 20:56 CST",
   "alerts": [
+    {
+      "id": "73e1ea9f7b3a14e9",
+      "label": "2382 廣達",
+      "title": "美外資保守下修目標價！「晶圓二哥」連2天遭外資提款 廣達、華通也難逃出貨",
+      "source": "Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOaU95UkJUa0pvdEx3QzZFOG5fUW83RzFvY1RvUUNOblAtMGMwUk9MbGtQV2pJUDI2dUNOckJYTTRKRkNMVEZ2bkQ4ajFRczRZSGdjaUFISlVjNjlHOVBCai0yYUVRdGQ4ZzRzR2NZdDEyX3AwX1V6NjdzdXQ2b3hHZTExdnhoVTlmbWZhNHhlTURHQm5GUFVZOXQ1YzMyb2hxaWVQNVZKVV9zemVOcWlQeExQTTVzZjZuNjliM1h1UWRYT01MYUNrNWZidlg0LS1KSnBYdGEtaU5NMlZpVVlNUUE4eHAtRHo2ZG4wVHcwenhTd0Z3S3Q0WmtHTlJqRl9vR2ZvYTJFWHVHUERXYWo1cllsM2d3b3o0T2RRYUV1ZUZ3VmxjcXZVZGpFUkxKTno5RUZqbno3R2ZpWUJfZ1JjSURPR1BEeXNtSXRQTUs0d01jSmRxUFppMFotOHFueGI4cHJYRTVTQ0RnYkNVQkRwb0w3dC1Hb0Zya1gtbXZqWmFER2Z5SlRKMTZnRnhrVkdaWk9uSENDN0RrLUFGWW5BMjBmQ1VRSWYtZkJWam5YWS10QWNqNnpQSW5iSEFPNEVGQm5jR0RMRWZJdw?oc=5",
+      "pub_time": "2026-12-21T20:30:00+08:00",
+      "tags": [
+        "評級/目標價"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "c494aca6b1dcf657",
       "label": "2330 台積電",
@@ -639,19 +652,6 @@
       "source": "華視新聞網",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9iN1p4dEdfem9Kb3B2NkNuOW4xRnhYNTJOa1A0OTZjUklsaTB4cllBMFNzekxhMVdfVFlQUV96eFMyalNsTVFrTVIzdnUzMzhNNGZhRXRfXzhzY20xVzE5em5HQXZjMkJoQUdfeE4xalZBTU9IV25QMQ?oc=5",
       "pub_time": "2026-12-21T08:55:00+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "d5a84bb35c94b308",
-      "label": "總經／出口管制／關稅",
-      "title": "美最強AI晶片出口管制！參院３法案「全票通過」 輝達、超微、ASML恐受衝擊- 國際",
-      "source": "工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05WkI4b3k0SDltUnhITTczMGUxSTd1NldzTHlXcjgwUnV5SEhfM3BsOFFpbGJDMkI4WWJycFZGX00zTGNOWXZwQ21aaFV5NEhxLTkyR0tjSjZXN0NieWVN?oc=5",
-      "pub_time": "2026-12-21T08:51:00+08:00",
       "tags": [
         "關稅/監管"
       ],
