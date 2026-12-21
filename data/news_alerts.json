@@ -1,7 +1,86 @@
 {
-  "updated_at": "2026-12-21 12:58 CST",
-  "last_checked_at": "2026-12-21 12:58 CST",
+  "updated_at": "2026-12-21 13:57 CST",
+  "last_checked_at": "2026-12-21 13:57 CST",
   "alerts": [
+    {
+      "id": "ac0d0207bc244eb2",
+      "label": "2382 廣達",
+      "title": "美股新股解讀|翻倍營收難掩結構性隱憂，廣達工程的單一客戶依賴與估值天花板 作者 智通財經",
+      "source": "Investing.com 香港 - 股市報價& 財經新聞",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BRk5wVmhlRkU4SjgxVFJpcUxFdmlnMGVkTnVNczAyOXdYelBrU3liVDZjdTVGNkM2bmtzX29NYUJjbW56TC1UX0lpTjBhMkMtalBLY1U0a2ZQdkhzTTZGWW9zeHJqRHFtZ2Fab3RWRkg?oc=5",
+      "pub_time": "2026-12-21T13:55:17+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "56d3d4add57000cb",
+      "label": "總經／出口管制／關稅",
+      "title": "輝達AI晶片轉運風暴擴大！台廠飛虎、長頴捲入調查，德晉擬尋求除名",
+      "source": "加密城市CryptoCity",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzb09Ed05YTE81VFNXSUtsQTBrbWxXOUFUbTkzUmtmcUo2bVoyMzFJY0loWXdrQ2pad0xzZGZpR1BleEVxMnRPbkpTaXpWZk1ldjRxR1BNZ1B0VHJFTmFLN1Y5T3VYYTN1MTAzdnVtUVBWMEZNRE1V?oc=5",
+      "pub_time": "2026-12-21T13:53:22+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "6c42c2dbd268be7b",
+      "label": "2317 鴻海",
+      "title": "2317 鴻海 - 鴻海營收獲利預估- 股市爆料同學會",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EaThzNmVrTGpmSjloMFZUQWtfdFN0Wm14RHFPMDE2R1ZySkN0NHptTDNqN09iX292WnI0S1FaclJ4ZTJLZEs1NkU1WHlxc3d3bjBuQ0p3LUM?oc=5",
+      "pub_time": "2026-12-21T10:59:52+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "8eb03397dae71278",
+      "label": "總經／出口管制／關稅",
+      "title": "美國參議院通過史上最嚴晶片出口管制法 大陸首當其衝 台灣AI上下游有利有弊",
+      "source": "LIFE 生活網",
+      "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNVVE5MFFtaVZ6VE5JdFM1dXg5NG0xazhIMVlvQzI0VVBqRE1kb0pEUmVYV3B1TlpxY2JkUXBhSmI1S1hXNTJ3UGJqa0d6djdCeU94a3ppeXUxTWl5c3A3dHdPRkg0Z3gyb3pZWmxkTGRsc0tacEE3ejRZYS1ITHh6UTRmeEJBN3RCN1djUnFpN3dNeXB2TVpMLVlJZkZGUno3MnUydjNfY2JSbzkzLTRzU2g1eG5Pb0M3WTRucUIzaDRmT0RhN0JIaGItcGw4RVVXcERDV3dHdlZMcm80dkcydWtVT3RDb0V2MkFwMG96alcwSC0tbTkyQWF5d1hXSWtDX3ZwQ0lxSmg3WmhfcTFEbkVITXp3QThudFdjN2lmaEVzTXRHOTNDUG9EbWZ4ekF3Y2EtN0IxdWxzR1FvVkRLNEVvMDZJcXh5dUczam02Sm9vSHNLWEl1a1lXQkdCTXZKblJzRzZIWTFmWU9yWnMtb3d1NFVFSXc5Q3k3c0stOHhLaVZI?oc=5",
+      "pub_time": "2026-12-21T10:55:00+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "55f23a3a406bb354",
+      "label": "5388 中磊",
+      "title": "〈焦點股〉法說報喜激勵買盤湧入 中磊跳空大漲亮燈漲停1.2萬張排隊掛買",
+      "source": "鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lSk9qX1d4Y1V5VmdUNk05ZTVtSjBRX1dLbWpEVHpQLWEzeDBZTTYtV0UtalVfSGZ3RldfVEgtazZia1M3dGxSMVZsNWNrdzQ?oc=5",
+      "pub_time": "2026-12-21T10:22:47+08:00",
+      "tags": [
+        "財報/營收",
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "f1b1551f676dc44d",
+      "label": "總經／出口管制／關稅",
+      "title": "美參院通過晶片出口管制法案！他點名黃仁勳、輝達：別再將利潤凌駕美國安全",
+      "source": "Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxQWlpBWkszWlkzclJBTVhhRVRZTGpnQjI4VWZubTFYODhqTS00TVVaNzV6UjFTcG1XRFJRV1VyX3B1dzcybjRhQ0dRNnVmSnY1cE80WTZMdnI5Rnlabjg1b2xvcTA0NFFlVUJJdFVfaFVUSkdWc0dfTUk0Ukl1emxQVEVfZlRsNGNoLVhsQzFwUFB6RGJzNmxkcGVMaXh5TmhCMXdkOE9xaEQyeDZPbUdiUDNhdjQ0V1BYODgxNEhpYlJ6ZzkyNk5OYUwzd210aEl0VEFwbWRGdk1ha091cjMxSGV5UzBPZ3JENUZuQTc5b2MtN1RhTWZaRkp3clpac3dVVmpjLUdrclB2R0lGMEpZTG1WUjFWTUIwaUVZcmdmU1ZQekYzNmtiVVhEbXhvdWEtY09Wam5oQUYxa3lfUkJXLVZyNzNhTWZMcUZJbXRabHdyeTBhTnRIenlnNlNhZWc4UVZLTUZQRXRHb3VscXlBUWNJbzh5Q3B0NEVfNWVqOGVJTnNoNHZENXRuRGpyZXlZcFBhN3dDVHVLdktqa1lOSmozUVdGaFlWcThMZ1pfSEZhRnRfVC1SSVJPSmM2Q2xHR0oteXlWY1BCQUp4LWdrSVlaaU5VVHc?oc=5",
+      "pub_time": "2026-12-21T10:18:08+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "dec13f834abc1262",
       "label": "總經／出口管制／關稅",
