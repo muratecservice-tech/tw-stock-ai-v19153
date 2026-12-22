@@ -1,7 +1,85 @@
 {
-  "updated_at": "2026-12-22 10:51 CST",
-  "last_checked_at": "2026-12-22 10:51 CST",
+  "updated_at": "2026-12-22 11:49 CST",
+  "last_checked_at": "2026-12-22 11:49 CST",
   "alerts": [
+    {
+      "id": "71919ba3b77408d7",
+      "label": "5388 中磊",
+      "title": "中磊開盤5分鐘鎖死漲停93.2元！1.2萬張買單排隊等著買！",
+      "source": "JUKSY 街星",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1tRlVzMTZUbW1GSWZ4Tm1GV18tUXBsY20xNkVFTXdJcFRWQU9qclFNV1BjQjhDTlp3ZlZpM1hGZmNTb09iRm81cjNMUWo?oc=5",
+      "pub_time": "2026-12-22T11:20:25+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "0258790f73d0f391",
+      "label": "2330 台積電",
+      "title": "盤中速報／台積電一度跌40元 中磊、瑞昱逆勢再攻漲停",
+      "source": "優分析 UAnalyze",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KSndKREN2WWt0VjBUWjBhRkx1aXg2VzI4dmtSeERsNjM3ZTY0Szdob21iVmUxUW9fZ0RBN3RGYzRBYi1fRVlFaWFaeDdXNk5jWGFQN01R?oc=5",
+      "pub_time": "2026-12-22T11:11:18+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "2192dc2c11960f55",
+      "label": "5388 中磊",
+      "title": "正文、中磊、智易...網通股迎「新高光」時刻 7檔靠PQC發光強鎖漲停- 證券",
+      "source": "工商時報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01blJiQ0pncmlMQU5ObmxjSVROTmd1dkhvYy0xa0FYbWw1bFdxZGg4QTA3Q0U1cDlSS053aHFFZlJxY3U5djZxdmZfZHZpVWRNckpYdmlLZlFadFlSaGNZ?oc=5",
+      "pub_time": "2026-12-22T10:29:00+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "aa27261cb4b098a8",
+      "label": "總經／出口管制／關稅",
+      "title": "輝達已成全球關鍵基礎設施 黃仁勳：遵守出口管制只是美國國安第一步",
+      "source": "Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxNVmtmZGpBQ1NwNmctaks1YnJCZThCQ3puZkRLV25UNHoyTU1wM2xGRmYzX0pDMVc5N1NrR083WTFXUl9INjgzMC1EVTB3YWdGcnRXLVRPRExBdEI5cWxnMWtfVDA3ZDZUcXV2Y2JhYjM0SUxQaGVBRDhGVTJKeXBCWGJTdmF6TDNJZEkyRTNKVTRvRHZhcXhKTkJMZHdYM1B1MGlrNk9neloyUE1VajdfdEFjWlozTVZSVWt4bktjWXd6elZVOHZYbnZ0MlpsWXZLVy1veFI5YW5YOHkxQ2xMNEhFRHpCSkZqOXR3dlJUcXVucV9zenVxbGlsLXFJcG5OcFBLWmx6c0tJODN0anNNbDFCb2hlN05heWNxY3RrcnJ6Q3Q5cnBsMTNVRGlxcHR3SjdJeGJsNW12Q3l5dF9rcldyRFl1RkJ0YzJoaHp5VXNoZ1BFQTJwV3hjUE44eHZsTkdJQkNOcUdwdGp5c1hfbmFxWXczeGhPbEY0UlkzQTRTQlpFYldBUGhWdDZGWTNYMHpScU5iLWlUM2FwMXgwdkJqZ2FoaXhYVzBLYkp3NnhzYTQ?oc=5",
+      "pub_time": "2026-12-22T10:28:14+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "ac08619b44564b5a",
+      "label": "總經／出口管制／關稅",
+      "title": "331：0！美眾院全票數通過晶片出口管制法案 瞄準中國、輝達Blackwell也受限",
+      "source": "蕃新聞",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wWmZBVm9KMVU2Z1hTZHRVV0dDMUFVaHRNbkpqNkVNZzZCOXR4OFJYM3BQZlI0R3JRbWgtb2t2X2pkTW5kbExyTkxBdXQxV3BMaHc?oc=5",
+      "pub_time": "2026-12-22T10:20:00+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "d25b496d3eb08f91",
+      "label": "總經／出口管制／關稅",
+      "title": "美國通過晶片出口管制法案 台灣半導體供應鏈迎新考驗",
+      "source": "台灣好新聞",
+      "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxOMXhvNkpFOWx1VkdyYlJ5cmVLM19XYTg3V3k3UTlJeDctRXBDY1A0aHh5a0lDSnVkaExjWW51ZWhodFRxTVRUaHRucEd0ZnZseHJVc2N5QXlNOUxrLUlXVWhvbnJrT0MzVTNvMkwtRnRDRTlMS3R6ZHlSSmFUTk9fTWJhWEZaaFpFY3lEN0pzeUFSVXlkUXlpMlBfY2UxdEVSZkkzWDJyZ3o0YW9PTnVaYUFTbUp6Wi1hb3llVHF1enliSVVQUXd0cGs5UW04STJQMXQ3Z3h6WGhDMXVhMmh3a2tzNG9Tb2tfUDdaa05QeVVtM3o1U2o3U2xSTzAta3czZnNOVHJmdzNsZGc0TzlQNXpsMHB3NzZEMWpmVDFmZ05EWG5ZQXA4eHNrUWhPQThKNWJob255VmhVX2VzZEJscFRhZUlkRUFWdnhueGpKcGdpb0VIdXphZk92N1JBZG1CQ09wOXFuTTQyMXJ2aWpkSDFNSl85M25ySkdrWmJXQmoyX0daUHR3WU1aUThIM1FvQkxuVGJQS2M5aTd2VGZpOUxhWlA2SUQ2Q3A1eUNKWQ?oc=5",
+      "pub_time": "2026-12-22T10:11:18+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "418445f76125397b",
       "label": "總經／出口管制／關稅",
@@ -576,84 +654,6 @@
       "pub_time": "2026-12-21T14:49:00+08:00",
       "tags": [
         "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "46026bf7a5b88ba9",
-      "label": "5388 中磊",
-      "title": "《熱門族群》網通概念12檔亮燈！中磊法說報喜、啟碁鎖277元",
-      "source": "富聯網",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTXZValZDeklIWjlRVmZlc245OHFWZjZ1Xy1ZVG92b29TVHlvYW9CRnRaSjZMYWg0REo1RnRUZ3dya2h2dmhGNlBjbkFROFRsR1RmSFFMUFBSdkZwQTdIRjBOSXF0cXVOdXdvdENGV3BzVDZGUGJqdlc1MEpMdHhzZlluN1NpTEpU?oc=5",
-      "pub_time": "2026-12-21T14:47:00+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "94652fd6aa1e98e7",
-      "label": "5388 中磊",
-      "title": "網通一哥開盤殺到阿呆谷！高低差百元真被錯殺？「專家驚揭短期變數」啟碁、合勤控、中磊逆勢亮燈漲停",
-      "source": "旺得富理財網",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lM3Z2VFJsTkx6TGpCUXVpTTQzUTl2X1JRMWNhUUZCc0t2Ul9lNFFUbTF5WjhLVWpVcm96SjNGb3BmbWY4RzY1c0djWE80YjFPUXg1Y2tnOTVJWjhaYWtuQWNrcC04cW52YlE?oc=5",
-      "pub_time": "2026-12-21T13:44:44+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "ac0d0207bc244eb2",
-      "label": "2382 廣達",
-      "title": "美股新股解讀|翻倍營收難掩結構性隱憂，廣達工程的單一客戶依賴與估值天花板 作者 智通財經",
-      "source": "Investing.com 香港 - 股市報價& 財經新聞",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BRk5wVmhlRkU4SjgxVFJpcUxFdmlnMGVkTnVNczAyOXdYelBrU3liVDZjdTVGNkM2bmtzX29NYUJjbW56TC1UX0lpTjBhMkMtalBLY1U0a2ZQdkhzTTZGWW9zeHJqRHFtZ2Fab3RWRkg?oc=5",
-      "pub_time": "2026-12-21T13:55:17+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "56d3d4add57000cb",
-      "label": "總經／出口管制／關稅",
-      "title": "輝達AI晶片轉運風暴擴大！台廠飛虎、長頴捲入調查，德晉擬尋求除名",
-      "source": "加密城市CryptoCity",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzb09Ed05YTE81VFNXSUtsQTBrbWxXOUFUbTkzUmtmcUo2bVoyMzFJY0loWXdrQ2pad0xzZGZpR1BleEVxMnRPbkpTaXpWZk1ldjRxR1BNZ1B0VHJFTmFLN1Y5T3VYYTN1MTAzdnVtUVBWMEZNRE1V?oc=5",
-      "pub_time": "2026-12-21T13:53:22+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "6c42c2dbd268be7b",
-      "label": "2317 鴻海",
-      "title": "2317 鴻海 - 鴻海營收獲利預估- 股市爆料同學會",
-      "source": "CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EaThzNmVrTGpmSjloMFZUQWtfdFN0Wm14RHFPMDE2R1ZySkN0NHptTDNqN09iX292WnI0S1FaclJ4ZTJLZEs1NkU1WHlxc3d3bjBuQ0p3LUM?oc=5",
-      "pub_time": "2026-12-21T10:59:52+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "8eb03397dae71278",
-      "label": "總經／出口管制／關稅",
-      "title": "美國參議院通過史上最嚴晶片出口管制法 大陸首當其衝 台灣AI上下游有利有弊",
-      "source": "LIFE 生活網",
-      "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNVVE5MFFtaVZ6VE5JdFM1dXg5NG0xazhIMVlvQzI0VVBqRE1kb0pEUmVYV3B1TlpxY2JkUXBhSmI1S1hXNTJ3UGJqa0d6djdCeU94a3ppeXUxTWl5c3A3dHdPRkg0Z3gyb3pZWmxkTGRsc0tacEE3ejRZYS1ITHh6UTRmeEJBN3RCN1djUnFpN3dNeXB2TVpMLVlJZkZGUno3MnUydjNfY2JSbzkzLTRzU2g1eG5Pb0M3WTRucUIzaDRmT0RhN0JIaGItcGw4RVVXcERDV3dHdlZMcm80dkcydWtVT3RDb0V2MkFwMG96alcwSC0tbTkyQWF5d1hXSWtDX3ZwQ0lxSmg3WmhfcTFEbkVITXp3QThudFdjN2lmaEVzTXRHOTNDUG9EbWZ4ekF3Y2EtN0IxdWxzR1FvVkRLNEVvMDZJcXh5dUczam02Sm9vSHNLWEl1a1lXQkdCTXZKblJzRzZIWTFmWU9yWnMtb3d1NFVFSXc5Q3k3c0stOHhLaVZI?oc=5",
-      "pub_time": "2026-12-21T10:55:00+08:00",
-      "tags": [
-        "關稅/監管"
       ],
       "impact": "",
       "summary": ""
