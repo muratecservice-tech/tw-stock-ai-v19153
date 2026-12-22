@@ -1,7 +1,33 @@
 {
-  "updated_at": "2026-12-22 18:47 CST",
-  "last_checked_at": "2026-12-22 18:47 CST",
+  "updated_at": "2026-12-22 19:42 CST",
+  "last_checked_at": "2026-12-22 19:42 CST",
   "alerts": [
+    {
+      "id": "827a9e9c671ef16d",
+      "label": "2454 聯發科",
+      "title": "IC設計資金大洗牌！瑞昱、達發亮燈 聯發科目標價遭砍",
+      "source": "聚財網",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA5ZWIzcDV1Y2ozSHgzd3VYRVhPNEFZLWpzN0ViUEEzZVM1OU5NWWI2T1VJY3RhYlRBZ0JuSkt2YzBudWlTV1lEeDRURUg?oc=5",
+      "pub_time": "2026-12-22T19:02:13+08:00",
+      "tags": [
+        "評級/目標價"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "ddc9a20ba43f444e",
+      "label": "總經／出口管制／關稅",
+      "title": "美國晶片出口管制惹議！不只大陸反彈 歐洲盟友也不買單",
+      "source": "TVBS新聞",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6Zkh2VTN3dTN3YjVRRVNCcWpPYzhlT183dFpkWkJ5ZmFHeXI1ZWNqME5vNHJDb0F3Zm1XcUpXbDZwdHAxR09nejNQVTVfUjg?oc=5",
+      "pub_time": "2026-12-22T16:06:00+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "17dfcb7eaa68ebe2",
       "label": "2330 台積電",
@@ -628,32 +654,6 @@
       "pub_time": "2026-12-22T10:33:10+08:00",
       "tags": [
         "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "fe563f853f3174db",
-      "label": "5388 中磊",
-      "title": "網通需求爆！中磊訂單接到手軟 今股價跳空漲停「逾萬張買單高掛排隊」",
-      "source": "TVBS新聞",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QNFRXRG9KZ2xTSmRjSEtKSE0xV3BQelNjdUJ5YkE1V0VKTmhra09RUnQ1ZDB6bEtMaElHYlRudkRjS2NXaVMzb2ZCZFZ3UG8?oc=5",
-      "pub_time": "2026-12-22T10:32:00+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "4485575a1c2e064c",
-      "label": "5388 中磊",
-      "title": "《熱門族群》網通股漲停潮再起！中磊、智易、合勤控聯手飆股價",
-      "source": "富聯網",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTFlyS2lQaVdoNGMwdjBQeUhxRGFPRXVLc0VfN29yd2xmRU5WeXRFQ2FrWWdsb0FlUTBNRmg3QTZ4Ui1CQmdxZUZMcjZlMGEyb2t5dExOallaTjZGVW95d2ZoaEdCNFBOajVvT2JHZ3F4bUp2ZDRGbkhqOGdqMk1vdlpzMUNPNExk?oc=5",
-      "pub_time": "2026-12-22T09:45:00+08:00",
-      "tags": [
-        "重訊/異動"
       ],
       "impact": "",
       "summary": ""
