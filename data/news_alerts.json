@@ -1,7 +1,85 @@
 {
-  "updated_at": "2026-12-22 21:59 CST",
-  "last_checked_at": "2026-12-22 21:59 CST",
+  "updated_at": "2026-12-22 22:50 CST",
+  "last_checked_at": "2026-12-22 22:50 CST",
   "alerts": [
+    {
+      "id": "4bf60362a582d985",
+      "label": "2330 台積電",
+      "title": "快訊／美股開盤急殺！費半崩跌5% 台積電ADR重挫逾4%",
+      "source": "TVBS新聞",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkd2FIcnlfMFdCY3hXOXRFci1IUWRxN2JGUVRLMU91dUVhVVZYQmtwY0dEMFdNb1NjWXdwcVRVY3dCUlRlVUZRRlBfTlJ6TkU?oc=5",
+      "pub_time": "2026-12-22T22:47:00+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "0f02a373098d500c",
+      "label": "2330 台積電",
+      "title": "快訊／嚴格晶片出口法案通過！美股開盤費半崩567點 台積電ADR重摔4.46%",
+      "source": "三立新聞",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PeG13bEI3aE85YThoN29JVFlpRTRwcW9xUnRpQ2F1NzN6Q0FFS21TZ0VhUXRSUkVZeGJhUWRaamMwUExmaDZKa2ZmRQ?oc=5",
+      "pub_time": "2026-12-22T22:42:18+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "56cbcadd45d4a9b0",
+      "label": "2330 台積電",
+      "title": "美股早盤／費半重挫5%！晶片管制法打斷年末行情 台積電ADR挫低4%",
+      "source": "UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hRW1qbU00c2pWYVU3U2V5VXJjSGtick1XeHdvSDdlN2VpOGFkazF5TTR6OFZld1pGVnZFSVdKYll1WXEyRGY2V3FtZk0zY2x0?oc=5",
+      "pub_time": "2026-12-22T22:38:40+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "615d503ee6e88786",
+      "label": "2317 鴻海",
+      "title": "鴻海明年營收可望超越豐田 攜夏普打造日本 AI 伺服器供應鏈 | 產業熱點 | 產業",
+      "source": "經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oRXFyVVoxaTBOYWlqajFESnM2SUxacE1jMGpManJyY1ZGTVp2RmQtQjhvMkNvbXRUdVJXdmlYaWVUQTNlTEl0ZkJLa1ZaWmtpSlNmOTBSLVhLQQ?oc=5",
+      "pub_time": "2026-12-22T22:04:04+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "6fae08b1a39e9e28",
+      "label": "2330 台積電",
+      "title": "快訊／美國祭史上最嚴晶片管制！台指期夜盤再摔800點 台積電ADR盤前挫4％",
+      "source": "FTNN 新聞網",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UM3dsNGdNUXZuOUdWTzFOUVVSc05VWHJrc1luOWp3cUlNVEEwN2lfa005X3M1a0ZFQmZWUFpReFJsXzJGckxnZ1k3Yw?oc=5",
+      "pub_time": "2026-12-22T22:03:00+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "8c952e2b93a606d6",
+      "label": "總經／出口管制／關稅",
+      "title": "美國擴大AI晶片出口管制｜新聞事件整理與重點摘要",
+      "source": "Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1aRzNqeFRURmsycm1hdlJtZjVBRUgzb3p1NC1KS09yUjc2eWdCRUg5NUo4WUFmWk9oN0ZIeFhKUkluYS0wdEVMOUJhenAyZlVhOTNPWXBScDRRUm9BbFotcG9zckFKQ1B4R1FGYmhjdW9zS2tyV1BXV3luV2dEZw?oc=5",
+      "pub_time": "2026-12-22T18:46:34+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "41c79b0e015bcc22",
       "label": "2330 台積電",
@@ -574,84 +652,6 @@
       "pub_time": "2026-12-22T12:16:55+08:00",
       "tags": [
         "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "0cc65d1d3d18ce9c",
-      "label": "總經／出口管制／關稅",
-      "title": "黃仁勳復職後首度受訪 稱遵守出口管制只是國安第一步 力挺免費開放模型",
-      "source": "VOCO News",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRamJ5T2tEZTZSdC1GSEtHR1hnN1IwY0dNeUhRTjVVNUtWQ0RqaWljd2Nka29Uc29Dc3Fwd0Z5Q2lseGJvU0FOd19Lb3ZkRTk4VGxIZVlkN0RBSi0td1lwQU9hVUJOZGY4eFRtUldYenJaN1lQQ00w?oc=5",
-      "pub_time": "2026-12-22T12:14:33+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "71919ba3b77408d7",
-      "label": "5388 中磊",
-      "title": "中磊開盤5分鐘鎖死漲停93.2元！1.2萬張買單排隊等著買！",
-      "source": "JUKSY 街星",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1tRlVzMTZUbW1GSWZ4Tm1GV18tUXBsY20xNkVFTXdJcFRWQU9qclFNV1BjQjhDTlp3ZlZpM1hGZmNTb09iRm81cjNMUWo?oc=5",
-      "pub_time": "2026-12-22T11:20:25+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "0258790f73d0f391",
-      "label": "2330 台積電",
-      "title": "盤中速報／台積電一度跌40元 中磊、瑞昱逆勢再攻漲停",
-      "source": "優分析 UAnalyze",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KSndKREN2WWt0VjBUWjBhRkx1aXg2VzI4dmtSeERsNjM3ZTY0Szdob21iVmUxUW9fZ0RBN3RGYzRBYi1fRVlFaWFaeDdXNk5jWGFQN01R?oc=5",
-      "pub_time": "2026-12-22T11:11:18+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "2192dc2c11960f55",
-      "label": "5388 中磊",
-      "title": "正文、中磊、智易...網通股迎「新高光」時刻 7檔靠PQC發光強鎖漲停- 證券",
-      "source": "工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01blJiQ0pncmlMQU5ObmxjSVROTmd1dkhvYy0xa0FYbWw1bFdxZGg4QTA3Q0U1cDlSS053aHFFZlJxY3U5djZxdmZfZHZpVWRNckpYdmlLZlFadFlSaGNZ?oc=5",
-      "pub_time": "2026-12-22T10:29:00+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "aa27261cb4b098a8",
-      "label": "總經／出口管制／關稅",
-      "title": "輝達已成全球關鍵基礎設施 黃仁勳：遵守出口管制只是美國國安第一步",
-      "source": "Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxNVmtmZGpBQ1NwNmctaks1YnJCZThCQ3puZkRLV25UNHoyTU1wM2xGRmYzX0pDMVc5N1NrR083WTFXUl9INjgzMC1EVTB3YWdGcnRXLVRPRExBdEI5cWxnMWtfVDA3ZDZUcXV2Y2JhYjM0SUxQaGVBRDhGVTJKeXBCWGJTdmF6TDNJZEkyRTNKVTRvRHZhcXhKTkJMZHdYM1B1MGlrNk9neloyUE1VajdfdEFjWlozTVZSVWt4bktjWXd6elZVOHZYbnZ0MlpsWXZLVy1veFI5YW5YOHkxQ2xMNEhFRHpCSkZqOXR3dlJUcXVucV9zenVxbGlsLXFJcG5OcFBLWmx6c0tJODN0anNNbDFCb2hlN05heWNxY3RrcnJ6Q3Q5cnBsMTNVRGlxcHR3SjdJeGJsNW12Q3l5dF9rcldyRFl1RkJ0YzJoaHp5VXNoZ1BFQTJwV3hjUE44eHZsTkdJQkNOcUdwdGp5c1hfbmFxWXczeGhPbEY0UlkzQTRTQlpFYldBUGhWdDZGWTNYMHpScU5iLWlUM2FwMXgwdkJqZ2FoaXhYVzBLYkp3NnhzYTQ?oc=5",
-      "pub_time": "2026-12-22T10:28:14+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "ac08619b44564b5a",
-      "label": "總經／出口管制／關稅",
-      "title": "331：0！美眾院全票數通過晶片出口管制法案 瞄準中國、輝達Blackwell也受限",
-      "source": "蕃新聞",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wWmZBVm9KMVU2Z1hTZHRVV0dDMUFVaHRNbkpqNkVNZzZCOXR4OFJYM3BQZlI0R3JRbWgtb2t2X2pkTW5kbExyTkxBdXQxV3BMaHc?oc=5",
-      "pub_time": "2026-12-22T10:20:00+08:00",
-      "tags": [
-        "關稅/監管"
       ],
       "impact": "",
       "summary": ""
