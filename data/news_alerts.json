@@ -1,7 +1,60 @@
 {
-  "updated_at": "2026-12-22 19:42 CST",
-  "last_checked_at": "2026-12-22 19:42 CST",
+  "updated_at": "2026-12-22 20:54 CST",
+  "last_checked_at": "2026-12-22 20:54 CST",
   "alerts": [
+    {
+      "id": "bdd8d3355229cb51",
+      "label": "2330 台積電",
+      "title": "台股ETF持股重疊度高！AI投資不能只看台積電 00430A放眼全球獲利核心",
+      "source": "商傳媒 - SUN MEDIA",
+      "link": "https://news.google.com/rss/articles/CBMipANBVV95cUxQVmdpLVRwb1FWZUJfcVhUQlZLUmZXcUU5aGtUaWlLSk84RE5JbXVIanFveFNEQkRSbzNlejc4OWhxLVRDQzA0T25GQ1ZyM2FIM1BGdm9jcmkzejVGaUZsZmdFZi04c3UxRFJYME1ReWRwbmdhMzdnTi1YLVNHUmtHSnFnUGVQeERxRXZwT3JkVVpyM29Uc2RGNG5XcG1tMXBnV0l4RGhaVEZLZVQ3NTI5WUcyU29qd2lmTU5BU0xqNW5ScjBKYWltUldvQ21rOWR1anBFNFE2SklOVHRtWGlLcTNtazNhdXhVVzhaWlBrNWNFaW1QVzVxckdrU1NVei11WVlIc0R5cTdyLXk4d0FXaE1XM0o3MjhRWTVoTGhRd08wOXpsUGZiZTMxbFJMMFZwMjktRnJpT2FIMHhlQ2sxaklPNm1zZFNjMnh1bWFHZ3gwM0xxVXhLWVNNTzBKSUQya0FVZUVydS13ZUl5WGwzQUROZE5JdEdJY3BReUpsYlFiRzJ2TVRINDh6d3BvWXI2TFdUQXNTRjJDVUV4cENoekdqNjI?oc=5",
+      "pub_time": "2026-12-22T20:42:02+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "a48b3cab2f150464",
+      "label": "2317 鴻海",
+      "title": "SK Networks收購FSK L&S 鴻海子公司出清持股獲利6.4億元",
+      "source": "鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81X1VTYWR5aWp1ZDdJMjJNTG1PUnd6SVRaaGExM2todkJhTjIzTS1KUThJQVdQdF9WaXVOb0N4WFUta21WRUZkVGFSQTliakE?oc=5",
+      "pub_time": "2026-12-22T20:08:04+08:00",
+      "tags": [
+        "財報/營收",
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "3e3b77326f1ae702",
+      "label": "2330 台積電",
+      "title": "2330 台積電 - 大盤殺卻有49檔漲停！外資空單還縮手，今天這盤到底在演哪齣？ - 股市爆料同學會",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1URF9oeXdMamFIb3NtdzNXaXhQdU5oYmNKbTczR3A2QmZITEROUFl2cVdjTGEzM3dCUU5GcGFUUHRCTkRaX3VUVi1hYVVyR09oM1hUbF9NV2k?oc=5",
+      "pub_time": "2026-12-22T19:58:20+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "e19229c0ee859269",
+      "label": "2382 廣達",
+      "title": "《投信買超8-1》台塑化(26301)、大聯大(15944)、廣達(15485)",
+      "source": "富聯網",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQblEwVmlsUVgtUE5adXVQTWxmWDE4QU56Y3pDVFg5bklmSnI0QUMwcmtsa2JqOHFwMFpYMjFLNWRRc1BlZ2FhclBNTzA5b0h1ME1VbDR3c2tBbVVvekt6aE9heDZLbnhqd0VhZVg4R1dEUDNKSnozNkFZR1BlS0Q3bWhlN0hXc0NX?oc=5",
+      "pub_time": "2026-12-22T16:03:00+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "827a9e9c671ef16d",
       "label": "2454 聯發科",
@@ -599,60 +652,6 @@
       "pub_time": "2026-12-22T10:47:03+08:00",
       "tags": [
         "財報/營收",
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "1f2fbda67b01dc64",
-      "label": "2330 台積電",
-      "title": "目標價730元！「低軌衛星大廠」量價揚炸211億成交額擠下台積電 法人估EPS衝刺22.13元",
-      "source": "Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMizgNBVV95cUxOQ0lxakk2ajVBS2g5aDQ0ZFUzMDAzYS1USFpkU2xhcE1WN01JTDNBNHVXdVVvN0wzckZBdW5CendHdFNIR0liU2pwaVFFWWtTSW9QWTg3M3hFU094NlRybkh2ejNmallqSk9FTUxnYjNJaHZGQVRwYnVuM1JPSkhiUzlNTVVRdjAycWJlZGpTUVdaZVdoNFJSS3Y4VktZX0dXSzZKOUNVcTdBamhPNVdwREZyMEMtd3BRSVlSOUx5TkZjeURSWFBnOFZYdHpjOUZ4VFdNRG02REJMYVBKa2N4bzZSZkVRRFVoYzdfN0xCV1pGNW9TdmNtcHA1Mm9TbVNXSVNNb2hiWkdkSGsyTlRJaHpEVWRodzg2c01vRHp0VmpKM2NJdTNqY21ZR1F5RHB5Z0lEMWhabGItZ2hSVVVkOV96WHFpNFF1TEF4eFpTNDVVOS0tWnA3TzlJSXgxci13X1U4SmREQ3ROV0ZYcHBaRVU1THRNeTNLNm1YTzFrLXNnY29mM1RfbGtydGpvR1RjTzNIUS1HRkVOQVVmNkVhRXhjLXZ0d21MbzBldE9IQmwwajJMRUlMaWRvT011ODhSOHNSVlBxSUk5VEdOaGc?oc=5",
-      "pub_time": "2026-12-22T10:45:25+08:00",
-      "tags": [
-        "財報/營收",
-        "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "c4cf0389d1198653",
-      "label": "5388 中磊",
-      "title": "焦點股》中磊：PQC題材帶動 連拉2根漲停",
-      "source": "自由時報",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ybFdDWkE0UVNDSmxRTk92d2hsUU1GOUx1UGxTU1NLMm1PcWRza01QUGVicUhtWlVadlc4RmQyRTdlMlNhV1EwX0tPTndtU3gzSEN1X2FBaVU?oc=5",
-      "pub_time": "2026-12-22T10:41:05+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "92c0e86ed220603b",
-      "label": "2330 台積電",
-      "title": "2027年AI要驗收了！ASIC占比升至60％ 法人必收台積電、聯發科、創意…4檔 目標價EPS一表看",
-      "source": "旺得富理財網",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jYjhzNnZRNXBsc3J1Q29lR2VQOFZ1QVdKSUhQSE1heDB4VHBNMXpJMGJ2SlZjVkxtSEIwRFU0U0ZEOU1jdmZUVzM4aWNSZ3VRdVBMTzJlV3luQW5iNTQybW1VQUNqUDlLcUE?oc=5",
-      "pub_time": "2026-12-22T10:36:28+08:00",
-      "tags": [
-        "財報/營收",
-        "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "da392c42749b763d",
-      "label": "總經／出口管制／關稅",
-      "title": "美國國會通過「史上最強」AI晶片出口管制法案 對中國意味著甚麼？",
-      "source": "BBC",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iMVNsSmo4ckxWOHdPcGF4ZDMwV0FueFRTNFFXd01yYm1mSzN2UmRDVlZJS1RvWWk3Ynh4TlptbHBrd1ROWXh5M3ZVV2VDdjlQRVNIZUtsV3RrODU5eW5RMXF6U1NlNG_SAWxBVV95cUxPSGx5YUpHd3N2Y3FvTUN2WWZKbDhGUFFqT004X3FLODNpaWJadDlKNVhjSGQ3V3BoSDhWUmdDSWRRQXJSamZzX0ZOM0RzQkc2MTFuWnFIbUZnNk1ocFVOYWE4Y3hjSnBDVzNwUXY?oc=5",
-      "pub_time": "2026-12-22T10:33:10+08:00",
-      "tags": [
         "關稅/監管"
       ],
       "impact": "",
