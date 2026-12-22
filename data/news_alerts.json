@@ -1,7 +1,85 @@
 {
-  "updated_at": "2026-12-22 14:59 CST",
-  "last_checked_at": "2026-12-22 14:59 CST",
+  "updated_at": "2026-12-22 16:05 CST",
+  "last_checked_at": "2026-12-22 16:05 CST",
   "alerts": [
+    {
+      "id": "606e531bf24ca3df",
+      "label": "5388 中磊",
+      "title": "資安升級帶動換機潮！網通股中磊領軍　7檔刷漲停",
+      "source": "ETtoday財經雲",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nQUFiUzRjSzZscXBNYWxIaDFfeFBNZ0xNN09HVk44YzhjbktSM3VqQnAzNXYtQUhWQUVPSUlRZV90d2pGV1FjSEFxUEw3Tm1HTVHSAVBBVV95cUxPelNBS0pJS0lwNXFLcDFyNFpVbHctb1MtN3VnRU1icU9KVUJycHhRSUtoUGY1R0EzcHhWbXRFTzlHbTkzSk1tUEZaX3p0OERTaQ?oc=5",
+      "pub_time": "2026-12-22T14:59:49+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "3e135f45761cb720",
+      "label": "2308 台達電",
+      "title": "AI股冷熱有別！達發光通訊點火、盤中觸漲停 台光電翻紅後急殺逾6%、健策、台達電齊挫逾2%",
+      "source": "Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxPM2RRQjN4NHhScDZLX002bnQxOHg0TGJKYW85enlERGt1dE41QlR5Y2dtWDMxTUJ0OXQtdVNVTWhaUWpwdDdEQ0ZaclhUVVVyUF83bEJvclRGaWo5ajhfVXZ6UkJwNTlHTS1YMTFoTFRpV0g2TW01UlkwMlZPcjBEcXhpUkllSmNXZzlLS0FoZHJGOVAwY2lab19ORGlLdWpCMXJFc0MwT0N6VV94dWFEQmhmOHJkc0NvMTNVb3Rzbm9GeVdQb05FdTNsUGJmMDlBV1dDWXNQUzVESGc4TlM5aTh4Q085REVKVmVZR3RjVVAwb1JlbGZxcVlQdUZNTW1JSW1oR3o4azZkeTBpTWotbXFJVkhaV1pIVUs1c0pINmwwejJOMFRyeFdrai1wbTdEazM1R1BOUzJuV1BfeGF3SXhCUDdUVUhKZEZCQ095dTJUT1pSa2x0bnNJN3lqQThGeTNsdy0zMjZnZ1VQak5mNDhfMWx0TWxYcG1JdDRBZFlSUzQ3S09SZkpucXVGbE1Xb3dTSkFfVXJLZUhBM2UxOW55NVh5aW9wMjkxX3VjRFVXLXRf?oc=5",
+      "pub_time": "2026-12-22T11:51:56+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "9f1128fe4af10fdf",
+      "label": "5388 中磊",
+      "title": "網通族群逆勢7檔漲停！中磊、東典光電雙雙亮燈攻頂-財經焦點情報站",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU2QxWk9XcWNHaUhSRGFQX1h1Q1cwZ3B4bFl3SGxJNnJOMjRyUkY3ZjF2ekVhQm41VHkwbnVRWjJNNUlkQ24wd0pPbXVGa1lWVy1FdDc0WUcyZFE3R042dnJIN3FYWGFYaXQ4T0F3aVk0UHRENmJURGZ0WG0wSTBIaVV3?oc=5",
+      "pub_time": "2026-12-22T11:51:04+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "50f0152fc750c294",
+      "label": "總經／出口管制／關稅",
+      "title": "美眾院331比0無異議通過晶片出口管制法案阻AI技術流向中國！川普擬否決",
+      "source": "Newtalk新聞",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lN1pqTTVBVmpYQS1BTUpOQzJNRkNWWUxaVE13NkE0X0hnUHRkMlZwYzVxaHY0UGRmRFRkakh3eE5CT3pTd3NCT2tkSllub1NVeWIyYlpxeWJjZVk?oc=5",
+      "pub_time": "2026-12-22T11:38:04+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "a2166e28e564ac12",
+      "label": "5388 中磊",
+      "title": "熱門股／網通股多檔連飆2根漲停！中磊連5漲近3成、合勤控創3年新高| 產經",
+      "source": "非凡新聞台",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRdW1TMjB6OFNHUnYtdGdvT29jZS1jM1VCa2F2ZVRjN3NnRm13d3J5Q2ZZeGNqTVQ5eDdNaHBKcmtBTkVZWENROFV3TjZ4NmMwTGVUWlY4eWUxVEdGTFNMeg?oc=5",
+      "pub_time": "2026-12-22T11:36:08+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "c0b67d091cb128c6",
+      "label": "2330 台積電",
+      "title": "2330 台積電 - 華孚今天很有可能漲停🚀，希望漲停的請按讚👍 - 股市爆料同學會",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MTzN4MzRKdUVDaDViN0wwdTNrNTJxM05DUmk0WkJESUV0QnVBV3BqYm5IbWstdm5PQThXODBlb0pwRWJkN08zQUJwVHFYMTE2M3o1VmJGTjI?oc=5",
+      "pub_time": "2026-12-22T10:05:26+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "27a89c0abb8e73ad",
       "label": "5388 中磊",
@@ -575,84 +653,6 @@
       "pub_time": "2026-12-21T22:43:00+08:00",
       "tags": [
         "股利/資本"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "75d3b4b6344609e5",
-      "label": "2330 台積電",
-      "title": "小摩微幅下修CoWoS未來三年整體需求預測 重申台積電3,300元目標價",
-      "source": "udn",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6akZoSERPa1VTUl9hOF9WUTJ0UE5aUWJyTkNuMS1kZlNadVZFRmZSa2NRdGpJVXRHNmpMM29qV3VPc2Yza3dtT0g1TEJZT0hw0gFWQVVfeXFMUFRyaTcySGNrZ0RrYUJuUTNrLU9vX3dHeTByY1gyRDBBc0UtYnNOUjFtSDBuR1N1WHVyVTU0QmNaV2t4OENrRVg1MVItc3lSa1FhODByeUE?oc=5",
-      "pub_time": "2026-12-21T22:10:39+08:00",
-      "tags": [
-        "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "f2333f7d2ce0a70f",
-      "label": "2330 台積電",
-      "title": "2330 台積電 - 三大同買75檔、半導體就佔26檔！啟碁、上銀漲停，投信連買- 股市爆料同學會",
-      "source": "CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MejhTMWVxcFVyNlJFa3dyVERmdjNUQUlMamcyLTBWLW5teVpyVGJuS1FNdVB0bG9QcVFYVnBLMWdkN2NYUFpQeGZzNVFFYVhqdk5fRWcxbWE?oc=5",
-      "pub_time": "2026-12-21T21:13:39+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "3ecbd827f192f41e",
-      "label": "5388 中磊",
-      "title": "【即時新聞】中磊21日跳空強勢亮燈漲停84.8元，外資連買推升股價創波段高！",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVTI0MXpvY3FhZmZBRUlWQWxfUlFNSW96bGRHa3NtNm90MmVNVkZYWmFHOGF3MXZsb1l5VkJfc1B6NTk5QXR1QmdhWnJ0Y2hFVlFLaVhzcmk3MDJJTUFQWjZTTXVuZHFfOVZkMHZLb0stM05kOXEyNzJjVUdjTlI4eWs0LXBaZlNDeU9RZE01UjA?oc=5",
-      "pub_time": "2026-12-21T21:35:57+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "2fa763eca149f1b6",
-      "label": "2454 聯發科",
-      "title": "【即時新聞】聯發科ASIC營收外資預估相差達155億美元，股價單日強漲逾5%！",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdGo0M09mX3lZbXd4RTBXWHJTazdhVXppd3lsYjM0aU95MHl5ZzdjUV96V1RFZlhaQkMwdEV6SW1yWDZja0d0NnZXZnNrVnZjc1UwNTJhTUZTUmJxZnFubWJjRnVXTUJFSGpPbkY0anZGRHJHelJqVk9OLUF6Uy1JbzJTUFJSamZ3UXdtRFlBWHc?oc=5",
-      "pub_time": "2026-12-21T21:31:10+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "8ab33f887786e3ac",
-      "label": "2308 台達電",
-      "title": "大摩預估台達電營收表現，與市場共識相比有何差異？",
-      "source": "udn",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRlc5Tm80b3lsazlWdGNNbTRqWk9UQzJhZHkweURMTU1lOTZ5eldERlM4WWFHWlNhR2JQTTN6TWRCTGg5YU5icWtMZkE5TWwzdjVVa3hBdHBRVVRMRU96VFJJN3QwQXFaZEpHQ1lzUjZNeFB1TU15ZTg4dzFtX0VlR0FLXzRzWVY5YmVrRFdqZURnbDgyLXkzSWxR?oc=5",
-      "pub_time": "2026-12-21T20:02:07+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "73e1ea9f7b3a14e9",
-      "label": "2382 廣達",
-      "title": "美外資保守下修目標價！「晶圓二哥」連2天遭外資提款 廣達、華通也難逃出貨",
-      "source": "Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOaU95UkJUa0pvdEx3QzZFOG5fUW83RzFvY1RvUUNOblAtMGMwUk9MbGtQV2pJUDI2dUNOckJYTTRKRkNMVEZ2bkQ4ajFRczRZSGdjaUFISlVjNjlHOVBCai0yYUVRdGQ4ZzRzR2NZdDEyX3AwX1V6NjdzdXQ2b3hHZTExdnhoVTlmbWZhNHhlTURHQm5GUFVZOXQ1YzMyb2hxaWVQNVZKVV9zemVOcWlQeExQTTVzZjZuNjliM1h1UWRYT01MYUNrNWZidlg0LS1KSnBYdGEtaU5NMlZpVVlNUUE4eHAtRHo2ZG4wVHcwenhTd0Z3S3Q0WmtHTlJqRl9vR2ZvYTJFWHVHUERXYWo1cllsM2d3b3o0T2RRYUV1ZUZ3VmxjcXZVZGpFUkxKTno5RUZqbno3R2ZpWUJfZ1JjSURPR1BEeXNtSXRQTUs0d01jSmRxUFppMFotOHFueGI4cHJYRTVTQ0RnYkNVQkRwb0w3dC1Hb0Zya1gtbXZqWmFER2Z5SlRKMTZnRnhrVkdaWk9uSENDN0RrLUFGWW5BMjBmQ1VRSWYtZkJWam5YWS10QWNqNnpQSW5iSEFPNEVGQm5jR0RMRWZJdw?oc=5",
-      "pub_time": "2026-12-21T20:30:00+08:00",
-      "tags": [
-        "評級/目標價"
       ],
       "impact": "",
       "summary": ""
