@@ -1,7 +1,85 @@
 {
-  "updated_at": "2026-12-22 16:55 CST",
-  "last_checked_at": "2026-12-22 16:55 CST",
+  "updated_at": "2026-12-22 17:50 CST",
+  "last_checked_at": "2026-12-22 17:50 CST",
   "alerts": [
+    {
+      "id": "3204291b6614f53f",
+      "label": "總經／出口管制／關稅",
+      "title": "黃仁勳定調輝達為「關鍵基礎設施」 美出口管制新法重塑台廠AI供應鏈",
+      "source": "BigGo 財經",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81NlllSlV6Y2hxbXhfR0JjWmQ1cWVLbWZkYzh4MWFWUFdvdzMxUWR5eEpvRGFhYllISVpmNXpjVDY1SGVuYmJrSjY2X1VEU2dUanFHdWMtNlpWdnJXWVlGTjEtbVNJUFIyMmN0emRwQ2hGNURjWGV5T0ln?oc=5",
+      "pub_time": "2026-12-22T17:36:00+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "aa19aa3261a1eefe",
+      "label": "5388 中磊",
+      "title": "PQC引爆網通換機潮：7檔漲停，但中磊自己說「大規模導入還要好幾年」",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6bUdDcEdXNU9SVGRINXd4cjlMbjFMYW9OX1hsalEwYk5sUU5oQkM1TFVMVk1fR2M2TE1TODN6NmNPX0hnQlV3SW00MmRJWlRvRVZGTl9yYVpZcUZBU3VVZ2pJdE9FUjlqZEthYU03RkgyX1htUXg3Wk5kbExnQQ?oc=5",
+      "pub_time": "2026-12-22T17:30:23+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "18d23221388589a4",
+      "label": "2330 台積電",
+      "title": "「全台股ETF」明年登場！不配息、台積電占比逾4成 專家點名2類投資人超有感 | 張庭維 | 新聞",
+      "source": "風傳媒",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE91UXJtdUtXX3Y4M0M5MzVNV2trMFBScVBzQ0hWNzRYOGNxUWgtbVAtbVd5Nmd3dHVOY2hwVERQS3J2NTM4Ny1FaUlRNnZ3UQ?oc=5",
+      "pub_time": "2026-12-22T17:29:00+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "c8db43f1708ece95",
+      "label": "2317 鴻海",
+      "title": "上班是為了填補股票虧損？他月存1.8萬元買鴻海，10年滾出近800萬…股價一度跌到70元，為何仍堅持不換股？",
+      "source": "今周刊",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdTU3ZGdGNVNzaTBLWUFwTHZRWnZ6ckU4UnBvWDJ4Wk1mV01iTkY5b3dCNFJZazd3aHpXem5mamppVGdsRHROdHZkUFBpNG0wejhhYmk3U2JUYl9oOERiTTl5QU0zd2c2TGlhOTJFMDdOWktKaTllNXI0LUhrakVfaA?oc=5",
+      "pub_time": "2026-12-22T17:23:00+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "2c68414f9c87be16",
+      "label": "2308 台達電",
+      "title": "《電零組》台達電116年1月13日受邀海外法說",
+      "source": "富聯網",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSEZ4amZSZFdpSHUtNjQ1aGZYd2dQMm1wdzAyZjhOY18zTmJ1eXBzdW0wRGVkM3RGOWZqdlBuMUxJcFBTM2xWX1dIZUc1RUM1WlVxaUJxeWVYYllWN3h4Rjk2ekRXRGFTTkxHQzlSVnBKVnMzcndVU1h4UVBsQlVSTU5rYzBsaERH?oc=5",
+      "pub_time": "2026-12-22T17:11:00+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "e92339b5fa1ebc5c",
+      "label": "總經／出口管制／關稅",
+      "title": "美國會通過AI晶片管制法案 輝達獲利恐遭打壓、美中貿易休戰添變數",
+      "source": "鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wQV9oRjlBYkJPTFNCVVVYMm5SUm5LSzEtSWNWdWRoMDVmSy1EcGI3M3Fva2E4bFNUeEFoZ2ZOYVhUMGhIWENrTjZNWDdaOVU?oc=5",
+      "pub_time": "2026-12-22T16:40:03+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "20b45cdb88fdb790",
       "label": "5388 中磊",
@@ -576,84 +654,6 @@
       "pub_time": "2026-12-22T08:18:02+08:00",
       "tags": [
         "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "45a5d8423eb95c47",
-      "label": "2330 台積電",
-      "title": "台積電ADR週一收358.04美元，上漲2.98美元或0.84%，折合台幣每股約2,365.35元",
-      "source": "富聯網",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa2JhWEhpZVk4dm5VZmRKSGhOUHhXdlBUTWo4MDVDQXd0anJVMTRDSnBBdnBvTHFTMEVIeXdYX2xPTUt6UUJRSGQzTDQxb0NHSFBqVmRveGNEc1lsMF9ONWtjMzd0dEc1MndmYUxLbzZkZmk3WXlSSWJHcFRkRWNOWFkxWVlaQUFO?oc=5",
-      "pub_time": "2026-12-22T08:15:00+08:00",
-      "tags": [
-        "股利/資本"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "2a7d97b7d2e22aff",
-      "label": "總經／出口管制／關稅",
-      "title": "比爾蓋茲痛批輝達晶片出口管制| 美股",
-      "source": "鉅亨號",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE56a0p1UkJSTUtyX2dzLWVGSXhwU2hnZ1VsRWRUdmE0MHNqb3RPNkZTcGJ4MC1jRFMxaElBRjVKQUgtTVZydG1lcw?oc=5",
-      "pub_time": "2026-12-22T08:02:15+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "643e84434cb25319",
-      "label": "2330 台積電",
-      "title": "2330 台積電 - AI旺台灣主要IT廠營收暴增5成、創歷史次高- 股市爆料同學會",
-      "source": "CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0ZndPY0g5UDhjTmVkdXdOVWF0RUc0Y1pneVZCRmhUV1FQdTRNU2gxcmp1RTJ1Q3YtUjc4Q0prMTBfMUZOZU5RRUdzakZhcGhnTF9udS1uczY?oc=5",
-      "pub_time": "2026-12-22T08:01:00+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "cbaf8933636c0f86",
-      "label": "總經／出口管制／關稅",
-      "title": "從美國商務部長的國會證詞，說明台灣應做好出口管制的迫切性",
-      "source": "TechNews 科技新報",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRmpiMzFQWl9LUHBKdmZibnBCUVNJcmtQdGUxUzliQlhnYzVsVXdMcGdUUTNOczFndm1heFU5eFJ1X2dFN1JndndPV1RNdW9zbnRGdC1qUG0zY2FGTkVnTmk1a05LQk9obXRIS3ZfWFBud3pJS3V1d2JZdVJSakhYRXUxOEJ0aU5wSUpxWkZpMnFTb1lHdFRHamVJUkE0d2tTQ0dNbQ?oc=5",
-      "pub_time": "2026-12-22T07:53:12+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "2d26a8ef25888310",
-      "label": "總經／出口管制／關稅",
-      "title": "【即時新聞】美國眾議院全票通過AI晶片出口禁令，輝達(NVDA)與艾司摩爾(ASML)受關注！-川爺講美股",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcEZKVmRUbDhrWXB3QW1vZ195SkZCVzVQdmJfT2VxU0ozWFYwaC0temk5WGhubldYSUdaSGdOaDIyNzlDWEpLTXFFeVZmR2V1N2VNZzhlZU5HbTl4T0Ffd0hyLWpxbWNoZGdyR2tyc2d0cnBTeEc2SlBlTEFTUzNESjNPVQ?oc=5",
-      "pub_time": "2026-12-22T07:45:46+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "d6423f30cec6bae9",
-      "label": "2330 台積電",
-      "title": "美股早盤／台股回4萬再等等？美股四指僅費半跌逾1% Anthropic重挫8%、台積電ADR反漲近1%",
-      "source": "Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMixgNBVV95cUxPQUd6YnVMaC1hWmYxVXlZSk9iYy1CUmhrU3FEODZqR1FRVkptek1uRDAtTGFvZXBxRG9hejJFVlBBejJxbmRyMDlqeFRkak8zclk1ZWZxYTJXR3pFbUw2bjNCelRNeHBWaDJ6ejBCZnVwLVl0TUp3WU8tZ2cxQ2pMSEo2SVZHaFJOcWVtOEozVnFESTBNbV9aRXJqaUczOFJBdzk4b3V4V05DWTc4VjhJLWNOMkk0TDh3aFJiM051VTRNa0RjZm9oUU5WX0xMb29QZGtuMXBQQkZyanRScW50UUNNMHJGY18wd1h3UHVMaG9TemlpeW5wSFhGUWNLeEx3S2hwMXcxT0o4TTgtUldVQVVlNE9TZzFRR3NUQ2xWeGdjU1IzNUtnMUZXemZDM09sQV9mOUx1RlVRekNIN0VBd0F1cU5ZNHZpbklDZUIwOUxSWktaVWEzZ09VS3I3dWVTb0NVb3RkSnFVSzVwb1RCQk9uNDhYbi1jZW05UUJHRUlLVTNIdU8tRVdIbmtEeDhzM3VTRVE2VFhxcUZqMzBIWm4xb1l2cmdGSDY5bDFrMk95ODFFbGRxbnFoTVNrcjNlbkwySU1B?oc=5",
-      "pub_time": "2026-12-21T22:48:00+08:00",
-      "tags": [
-        "股利/資本"
       ],
       "impact": "",
       "summary": ""
