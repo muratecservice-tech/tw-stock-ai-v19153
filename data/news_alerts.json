@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-22 16:05 CST",
-  "last_checked_at": "2026-12-22 16:05 CST",
+  "updated_at": "2026-12-22 16:55 CST",
+  "last_checked_at": "2026-12-22 16:55 CST",
   "alerts": [
+    {
+      "id": "20b45cdb88fdb790",
+      "label": "5388 中磊",
+      "title": "【個股實戰】後量子密碼發燒，中磊爆歷史天量漲停！北美市場占營收接近8成，機會與風險怎麼看？-起漲K線",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM3IzSUFIb2g3NHBqMGF3QmF5TnYyTDRuV1RMNzdZUkl2eGY2My1jdnhmQjl4ekJjbTc1OGowVTlPTEo0Wi14bnJ0c2ZXOGY1a0hEVXZqVzd0ZDVZRXJZdnlkQlZXbG9XU0M4NmlyX25IaXk5SkR5Y0hWTUdZNlZUUERiNzg?oc=5",
+      "pub_time": "2026-12-22T16:36:01+08:00",
+      "tags": [
+        "財報/營收",
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "606e531bf24ca3df",
       "label": "5388 中磊",
@@ -638,19 +652,6 @@
       "source": "Yahoo股市",
       "link": "https://news.google.com/rss/articles/CBMixgNBVV95cUxPQUd6YnVMaC1hWmYxVXlZSk9iYy1CUmhrU3FEODZqR1FRVkptek1uRDAtTGFvZXBxRG9hejJFVlBBejJxbmRyMDlqeFRkak8zclk1ZWZxYTJXR3pFbUw2bjNCelRNeHBWaDJ6ejBCZnVwLVl0TUp3WU8tZ2cxQ2pMSEo2SVZHaFJOcWVtOEozVnFESTBNbV9aRXJqaUczOFJBdzk4b3V4V05DWTc4VjhJLWNOMkk0TDh3aFJiM051VTRNa0RjZm9oUU5WX0xMb29QZGtuMXBQQkZyanRScW50UUNNMHJGY18wd1h3UHVMaG9TemlpeW5wSFhGUWNLeEx3S2hwMXcxT0o4TTgtUldVQVVlNE9TZzFRR3NUQ2xWeGdjU1IzNUtnMUZXemZDM09sQV9mOUx1RlVRekNIN0VBd0F1cU5ZNHZpbklDZUIwOUxSWktaVWEzZ09VS3I3dWVTb0NVb3RkSnFVSzVwb1RCQk9uNDhYbi1jZW05UUJHRUlLVTNIdU8tRVdIbmtEeDhzM3VTRVE2VFhxcUZqMzBIWm4xb1l2cmdGSDY5bDFrMk95ODFFbGRxbnFoTVNrcjNlbkwySU1B?oc=5",
       "pub_time": "2026-12-21T22:48:00+08:00",
-      "tags": [
-        "股利/資本"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "79f92681bd3532c5",
-      "label": "2330 台積電",
-      "title": "快訊／美股開盤那指繼續紅 台積電ADR也漲1.74%、台指期夜盤一度攻上40K",
-      "source": "Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNcnF0Tk5RZ1BKdHpCUFpLS2sxcko3anNJT1pfbjl1X2lHaDU3d2lpMTlGaEEwaWhVc1JyclpxcVA5aV8waXZXTzZUak1ZTW9mbDRBZWw4ZnJHN2lfQ1JiY0FYRHhHaFVfVmdVOExhM2xHYlJWV0FaUkNJY2FmX3dPXy1QQzQ3QzNodHBtM0kxX21XZmt6Q2ZSMUNJRDc5U2JxVnpmYUJVcVQ2ekFXWnUyangtTzJuMmpLSndYWnNLOFdDaVY3YmdGcUVXZm9Qa0wtT0RBRHNNWkZEZW5jSldtSlVYX0tuTXdzU1BUZ2REeVlreDFEdHFKV3U0akNCOHpzU1hiZUN3V0gteUNWREZHOGItVmVhQlBxMTJsVWdaU0xfeGEyNjZaMWtDLXZkWENhM3VKeEZKTEJtQWJWRGo5SnJNSDhxQXpkQUduc3RlS2lLeG1xaTFhZ09iNFM?oc=5",
-      "pub_time": "2026-12-21T22:43:00+08:00",
       "tags": [
         "股利/資本"
       ],
