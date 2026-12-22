@@ -1,7 +1,33 @@
 {
-  "updated_at": "2026-12-22 20:54 CST",
-  "last_checked_at": "2026-12-22 20:54 CST",
+  "updated_at": "2026-12-22 21:59 CST",
+  "last_checked_at": "2026-12-22 21:59 CST",
   "alerts": [
+    {
+      "id": "41c79b0e015bcc22",
+      "label": "2330 台積電",
+      "title": "38K恐失守！台指期夜盤急殺 台積電ADR、輝達盤前跌逾5％",
+      "source": "Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQSTNtYXI3UVY3WE4zVDlXS0FabzR0ZWRneHUtQllHOHRmYnhla0dOQzhUTWIybVBuWkJSdFI2SmNnRkUwcFRBZUpOblZrYWVoMEppOWZnY0Fub3ZWdUoxT2NCZTZZVDY1cXJwbHU2OUl0S2JrR1NDeVotVG90U3dqNzVlMDVmMC1VdE1OWE9aaHZOd2JZTWZqNmE1SnowcXVuZ0NudUlqZDFWNlhrM2VOSnRpY0xaMlR1ck9mRGlfRGhPQ01JZjJmSTRnWkcwTEdMWk9CeUt1TDhCdDFqSE9keE5fbktheG9qY3dFLXdHRXpuUng0aXhlS2VDcXBBTzZUd3V0ZVlhTlNMOEFqNDNFcktyVnlZSGpVWk05SE9JWlJiX1FyZDZBdmhodUdESUJjYVlqYnFqZDc3b2Y4UGlxTFg3REQ?oc=5",
+      "pub_time": "2026-12-22T21:45:47+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "6661df7a61c5675b",
+      "label": "總經／出口管制／關稅",
+      "title": "美國晶片出口管制法案過關後全球晶片股齊跌，中國商務部揚言將反制",
+      "source": "鏈新聞 ABMedia",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1td2RsVTJ4Q2FhY3JWRDREZDFpNGhwbW05ZXhzVHdIXzVBM3h5Si1QYlotOTMwVS1hcTR2UHdpdUJkZXBHU1Y0SndBLUE5R3dtQ09qOG8zbk8wejI1bmNmV1ZrbFZudXhXb3k0?oc=5",
+      "pub_time": "2026-12-22T21:14:45+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "bdd8d3355229cb51",
       "label": "2330 台積電",
@@ -625,33 +651,6 @@
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wWmZBVm9KMVU2Z1hTZHRVV0dDMUFVaHRNbkpqNkVNZzZCOXR4OFJYM3BQZlI0R3JRbWgtb2t2X2pkTW5kbExyTkxBdXQxV3BMaHc?oc=5",
       "pub_time": "2026-12-22T10:20:00+08:00",
       "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "d25b496d3eb08f91",
-      "label": "總經／出口管制／關稅",
-      "title": "美國通過晶片出口管制法案 台灣半導體供應鏈迎新考驗",
-      "source": "台灣好新聞",
-      "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxOMXhvNkpFOWx1VkdyYlJ5cmVLM19XYTg3V3k3UTlJeDctRXBDY1A0aHh5a0lDSnVkaExjWW51ZWhodFRxTVRUaHRucEd0ZnZseHJVc2N5QXlNOUxrLUlXVWhvbnJrT0MzVTNvMkwtRnRDRTlMS3R6ZHlSSmFUTk9fTWJhWEZaaFpFY3lEN0pzeUFSVXlkUXlpMlBfY2UxdEVSZkkzWDJyZ3o0YW9PTnVaYUFTbUp6Wi1hb3llVHF1enliSVVQUXd0cGs5UW04STJQMXQ3Z3h6WGhDMXVhMmh3a2tzNG9Tb2tfUDdaa05QeVVtM3o1U2o3U2xSTzAta3czZnNOVHJmdzNsZGc0TzlQNXpsMHB3NzZEMWpmVDFmZ05EWG5ZQXA4eHNrUWhPQThKNWJob255VmhVX2VzZEJscFRhZUlkRUFWdnhueGpKcGdpb0VIdXphZk92N1JBZG1CQ09wOXFuTTQyMXJ2aWpkSDFNSl85M25ySkdrWmJXQmoyX0daUHR3WU1aUThIM1FvQkxuVGJQS2M5aTd2VGZpOUxhWlA2SUQ2Q3A1eUNKWQ?oc=5",
-      "pub_time": "2026-12-22T10:11:18+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "418445f76125397b",
-      "label": "總經／出口管制／關稅",
-      "title": "AI晶片出口管制升級，輝達與ASML誰先反映營收壓力？-柏宇 KD 獲利模式",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdUlPZk1pc1BWX3ZnTjd6VFQ4Y2JadVN5RVVSSmM4Y0Mteml0ZnVvY09rS0FNZ0ZDRWRfZnBEemZGWEJva3V0TWFjY3hnakRmTjNOVGJWV2xFUF9fenVRQUhCcWdZSUhudjRFWjJDTVZlSEp5SllWcmZVMjV3Q0ZoMA?oc=5",
-      "pub_time": "2026-12-22T10:47:03+08:00",
-      "tags": [
-        "財報/營收",
         "關稅/監管"
       ],
       "impact": "",
