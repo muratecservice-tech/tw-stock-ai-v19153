@@ -1,7 +1,85 @@
 {
-  "updated_at": "2026-12-21 23:49 CST",
-  "last_checked_at": "2026-12-21 23:49 CST",
+  "updated_at": "2026-12-22 08:57 CST",
+  "last_checked_at": "2026-12-22 08:57 CST",
   "alerts": [
+    {
+      "id": "1741198b085fb7e7",
+      "label": "總經／出口管制／關稅",
+      "title": "美國國會 331 比 0 通過強化晶片出口管制，輝達中國市場面臨新一輪挑戰",
+      "source": "TechNews 科技新報",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPalN1MjhUczVGaFpJeFNpN05xTWRBUmlTZ0ltaEhYWUpqOFR3aUtYcVdGaVBJTHM4MHMxay15TFJpb2RTRFV1czJKUDA1QWcxdGc0YUlyWVA5anE3TmxQN0hRTVRHLXZjSjh3UTVkS2NLclJVbnlBbzY3ZjE1ZzRRcUh5aHNFWGtfb2FfVDVXcGlMUTRwZlR3TEUtYjlNbm5BRjRKaQ?oc=5",
+      "pub_time": "2026-12-22T08:18:02+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "45a5d8423eb95c47",
+      "label": "2330 台積電",
+      "title": "台積電ADR週一收358.04美元，上漲2.98美元或0.84%，折合台幣每股約2,365.35元",
+      "source": "富聯網",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa2JhWEhpZVk4dm5VZmRKSGhOUHhXdlBUTWo4MDVDQXd0anJVMTRDSnBBdnBvTHFTMEVIeXdYX2xPTUt6UUJRSGQzTDQxb0NHSFBqVmRveGNEc1lsMF9ONWtjMzd0dEc1MndmYUxLbzZkZmk3WXlSSWJHcFRkRWNOWFkxWVlaQUFO?oc=5",
+      "pub_time": "2026-12-22T08:15:00+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "2a7d97b7d2e22aff",
+      "label": "總經／出口管制／關稅",
+      "title": "比爾蓋茲痛批輝達晶片出口管制| 美股",
+      "source": "鉅亨號",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE56a0p1UkJSTUtyX2dzLWVGSXhwU2hnZ1VsRWRUdmE0MHNqb3RPNkZTcGJ4MC1jRFMxaElBRjVKQUgtTVZydG1lcw?oc=5",
+      "pub_time": "2026-12-22T08:02:15+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "643e84434cb25319",
+      "label": "2330 台積電",
+      "title": "2330 台積電 - AI旺台灣主要IT廠營收暴增5成、創歷史次高- 股市爆料同學會",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0ZndPY0g5UDhjTmVkdXdOVWF0RUc0Y1pneVZCRmhUV1FQdTRNU2gxcmp1RTJ1Q3YtUjc4Q0prMTBfMUZOZU5RRUdzakZhcGhnTF9udS1uczY?oc=5",
+      "pub_time": "2026-12-22T08:01:00+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "cbaf8933636c0f86",
+      "label": "總經／出口管制／關稅",
+      "title": "從美國商務部長的國會證詞，說明台灣應做好出口管制的迫切性",
+      "source": "TechNews 科技新報",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRmpiMzFQWl9LUHBKdmZibnBCUVNJcmtQdGUxUzliQlhnYzVsVXdMcGdUUTNOczFndm1heFU5eFJ1X2dFN1JndndPV1RNdW9zbnRGdC1qUG0zY2FGTkVnTmk1a05LQk9obXRIS3ZfWFBud3pJS3V1d2JZdVJSakhYRXUxOEJ0aU5wSUpxWkZpMnFTb1lHdFRHamVJUkE0d2tTQ0dNbQ?oc=5",
+      "pub_time": "2026-12-22T07:53:12+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "2d26a8ef25888310",
+      "label": "總經／出口管制／關稅",
+      "title": "【即時新聞】美國眾議院全票通過AI晶片出口禁令，輝達(NVDA)與艾司摩爾(ASML)受關注！-川爺講美股",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcEZKVmRUbDhrWXB3QW1vZ195SkZCVzVQdmJfT2VxU0ozWFYwaC0temk5WGhubldYSUdaSGdOaDIyNzlDWEpLTXFFeVZmR2V1N2VNZzhlZU5HbTl4T0Ffd0hyLWpxbWNoZGdyR2tyc2d0cnBTeEc2SlBlTEFTUzNESjNPVQ?oc=5",
+      "pub_time": "2026-12-22T07:45:46+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "d6423f30cec6bae9",
       "label": "2330 台積電",
@@ -573,85 +651,6 @@
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzenBITno4Z1BYclRxMHM2emdKRWMzYzBvVDBqVnpoRE0wUlg0djVUVkdidmVtLTlYTFdWa3MxOHpsLWN3STlwa191R3IxTFZF0gFWQVVfeXFMT0JNaU5KWWNLNmhlMTRLeThhakxiN3M1dVN1Y25XUThublplaTUtQklncWVQQjk3MXdmMDBKV0hOempqNkx3SWFHYTVmV1QzT1VHc2sxTEE?oc=5",
       "pub_time": "2026-12-21T11:30:20+08:00",
       "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "f393c0d473cc0c6d",
-      "label": "5388 中磊",
-      "title": "【即時新聞】中磊(5388)跳空鎖漲停，這「4檔網通概念股」大戶狂敲同步噴出！",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON2RzY3NYZGJxUkdQc2tNeFhHSnI0WnFidTNjcmdBbkh4bnRCMl94WUp4cTgtZjBmRGxjSWFRMld5cnJRZ09KdkNtUHpDMFZhckRTSWtuME1fWUhzM21reDlKM1lMZmdYazhSZUxpQjgwQUF6OU9GaExERE4tSlZIby1IckFsc2lLR2xoLVVQV2k?oc=5",
-      "pub_time": "2026-12-21T11:18:11+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "da6b408eea63fc67",
-      "label": "2454 聯發科",
-      "title": "0056竟踢掉漲169%的聯發科！專家點「轉抱低基期股」：守配息的代價| 存股族愛ETF | 股市",
-      "source": "UDN",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HbDhnd25BeFp5STdMSHVza2lSVm9fbnpLU2NtTldwWk9jNzYwcW5IbU9Ham1xblpWMEZ3cG5XbGQxbmJGNDA5YkNNeVZXWGg3XzM0?oc=5",
-      "pub_time": "2026-12-21T11:04:49+08:00",
-      "tags": [
-        "股利/資本"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "47312cb655cab86e",
-      "label": "總經／出口管制／關稅",
-      "title": "輝達效應！美參議院通過AI晶片出口管制3法案 防堵流入中國",
-      "source": "知新聞",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LWHBKMkw0S2dDdkMwSXBrcXJXNFctd2RYSTFjNGZESDczRVI3VEpERTQyY3R5MzdNUjNMUkFDTVc3VC1FYUNyRlRFY19GNmVqakU5WDNUcGlMTnNSVkZCNkJ6R29sMkM3RWY2MjNrVQ?oc=5",
-      "pub_time": "2026-12-21T10:42:00+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "1410879034e71328",
-      "label": "2330 台積電",
-      "title": "【即時新聞】台積電德州建廠營運成本對毛利率的影響及最新分析，外資狂掃！",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV0c4VGlmWEdhT2NQVmVjTGdUdVZkaHFUTjU3QWNweE1ZM3JNbnh0R3IxRmw4TllTRWRxcHY1NnpDaUR1c2trMWdIYjdXdWJ2b1RkbEdjUGMwRXdTUmFremZ1TXUzeXk5NnNnWjZXZkgxWjRzQ3FnTk5waW1xX2FkeldVTzBlR2tEQ3RURS1JaEE?oc=5",
-      "pub_time": "2026-12-21T10:35:02+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "0ad77c1a5b68eb77",
-      "label": "總經／出口管制／關稅",
-      "title": "美國擴大出口管制！輝達投資日本 AI 企業也入列",
-      "source": "鏈新聞 ABMedia",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUGtfUXdLYnRFVUlGNzF2SV91RHJUQWFhV0Y1Vkpsa3VSOGtWLUlZZDNzSlkyOHpYbzZDQzJkNDVJckJpRnhqbUFVbENqNm0wWmlGd05CVk9ZcDluUEZmdlRxQ3JHUC13dzZueFVxajF5aGxQMmVZdHZFY0ZiR0dxVWlfYjc2bmxWMnpsU0hkelBtSlk?oc=5",
-      "pub_time": "2026-12-21T10:33:43+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "22aa498a8a59c426",
-      "label": "5388 中磊",
-      "title": "【即時新聞】中磊(5388)法說報喜飆漲停，逾萬張買單排隊還能追？",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONXJFYUQxRzJONmY1a3BSbWI1bElwRHJhaEpYY2J2SENwTmZNS0YzSVUwdkZ6cVcxLTNOc2RjVm01R3Y3YkRTQWlHSXhXUGFMdTljV2gtVVZ0dnNqVnFpcGVWWHhGaTM1bzhSeUJFUDFMUUEzQkduRFVOT2p5N1MzRExLWll1RS05SGFMYlUyaUs?oc=5",
-      "pub_time": "2026-12-21T10:31:53+08:00",
-      "tags": [
-        "財報/營收",
         "重訊/異動"
       ],
       "impact": "",
