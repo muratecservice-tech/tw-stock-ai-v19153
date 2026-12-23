@@ -1,7 +1,59 @@
 {
-  "updated_at": "2026-12-23 20:55 CST",
-  "last_checked_at": "2026-12-23 20:55 CST",
+  "updated_at": "2026-12-23 21:58 CST",
+  "last_checked_at": "2026-12-23 21:58 CST",
   "alerts": [
+    {
+      "id": "d1e1a8d30eb6020c",
+      "label": "總經／出口管制／關稅",
+      "title": "美加嚴晶片出口管制 施振榮：全球AI晶片都要靠台灣",
+      "source": "大紀元",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpamR5VFVEMEdtd0lRb0E0RjFJNDJ2djFHSm9OZ3oyWEFoNHAtdHc0T0JpWFl6M3JoTWlGR1RYcGNWTDV6QU11NE1DSElndUxvaXVoN0w3WmRuVFNSdEpUc2530gFnQVVfeXFMUFVHeEZrQjZrZWdza1cwU2wzRUdudnRzM082WTVWWEd5bVNESWZITnBySHZuWlZ0THZTb3FlT1B5MG9EcjFZZE1OSFZuNGtyLWpoeThvYzN0c3NMb09JZ3VqRERQZjRkMA?oc=5",
+      "pub_time": "2026-12-23T21:06:00+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "fcf14871a085eae8",
+      "label": "2454 聯發科",
+      "title": "【即時新聞】大綜11月自結EPS達2.51元，聯發科訂單挹注營運成長動能強勁",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeEYwUlc4RzdoNC1vc2toa0FPaktEZVZGNExMX0NNeThudV9GOVU4R194dmxDZE14MzhZcWNpVnAxaTZRQ3BuMi1OeEdwempMV0M2UlBVUXZKTllOZzB5NUNfVTZTY0ZYVFFpeFBsZWJRZkoxQXBmTlZmNkxzeGxjYkZZSnNkaEh0Um5rdlViQ1c?oc=5",
+      "pub_time": "2026-12-23T21:04:12+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "23e7db6b859c00b5",
+      "label": "總經／出口管制／關稅",
+      "title": "【即時新聞】輝達(NVDA)受美國晶片出口禁令衝擊大跌4.5%，Intel卻獲中企200億美元AI大單！-川爺講美股",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYkdfTGZOdTFWdmZPYVZtV0p3SlQzT284dmJfNXUzaG1Ib0ZHQWx0LWxTemt2bUloNjFab2x5LXBYVTRLUU15eU9iZ191d0lHSGIzSlN4OThwc29MX3Jwc0xIa1NxZ0c2SDROQUYzVWpfanRKa3B4dkZhRWc5TElEQTVsSQ?oc=5",
+      "pub_time": "2026-12-23T21:02:29+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "821935ef0f55ebf2",
+      "label": "總經／出口管制／關稅",
+      "title": "【即時新聞】美參眾兩院通過AI晶片出口管制，輝達(NVDA)跌逾4%面臨監管挑戰！",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaWpjcFhjSjNURDJteTJGVTIxZkRiZXFEM3FhLU1pazVuQ3o0N2ZfejNBRFNoUkVYN0lHcVRjQ3VqWmpacGp1Rmd5dVk5d0ZYRDNNN1lVZEppV09QZHZ2OWhkcEc3b2RIT2NScjlUNUpEQXRlVkJ4V3NQeHhFYS1BdWozVlBpSGoyanZ4ZHRyN2w?oc=5",
+      "pub_time": "2026-12-23T18:40:32+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "d6585d70a40d40e4",
       "label": "總經／出口管制／關稅",
@@ -599,58 +651,6 @@
       "pub_time": "2026-12-23T09:55:00+08:00",
       "tags": [
         "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "27e72ab06b99704b",
-      "label": "2330 台積電",
-      "title": "美出口管制利空襲擊！台股開低回測38500點 台積電跌25元",
-      "source": "TVBS新聞",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WTEVoZG1WZ0hZQmpFUGIxSURteVJmM0lRLTFLbi05Tkcyd1ZPb1lBczBrYXlsQmc4eDE4UzRxVlZvaUxOVXFpTTBIRElIUGs?oc=5",
-      "pub_time": "2026-12-23T09:05:00+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "90a469461ce88564",
-      "label": "2330 台積電",
-      "title": "快新聞／美眾院通過晶片出口管制法案！台股下跌129點 台積電開盤價曝光",
-      "source": "民視財經網",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SY1pEcUg4Vy10b3VNX28wbHFZSE5VUjNDS1BEWTJUazdnLVdzcHlUZEtUSkZpT29FVjNEWHFmNXV0V2FMODZQQ0RMVTdxc05KanZFWnliSUd6UkJVTVJQVEVqaGc3Zw?oc=5",
-      "pub_time": "2026-12-23T09:03:54+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "656c6286aba73833",
-      "label": "總經／出口管制／關稅",
-      "title": "【12/22 美股收盤】費半重挫逾 4%，輝達遭降評，台股要留意什麼？",
-      "source": "口袋證券",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LMDUwbVJSTGJHNzgycTZRZzYwTWNobWUxT0gyNkxMOFppQUJqNVo1TXZSYzNwOE5jc1QtRW0zeW5oYVF0OXEtajdtUmc2RUJ2Q2duUUlnTmUycUhuR2V6c3hQRGRtdw?oc=5",
-      "pub_time": "2026-12-23T08:49:00+08:00",
-      "tags": [
-        "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "f2eb52da9d58648f",
-      "label": "2330 台積電",
-      "title": "美晶片管制法案衝擊AI產業前景！美股費半重挫4.57％ 台積電ADR跌3.06%",
-      "source": "Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQTklwZGlWX2lYLWRDa2l1OUY3SDF4d1l3RHRFQ2tuaGZPZVNyLVVHdXk5QUNLVVJHbFRYQkVIc1hBRkJjaTZGYzNpNk9fMHJkMDg5UjFhVlhYRUV2aHFkQ2ZVMzZyanYxcllnVlZBU05HaUdaZTZ2OW1NYy1tNW1leUtrUVQzOXBIc1VyY3J6eTdhcGFDZW5kX2pHb2M1SWxqczZYa3h6bXRKNDZnUkkwOUt4ZnAweWEyUEQ3Q0dIdGFaX0hiNC16MENGdUtweWI2ZW0xWjluUXh3QVpPT1pOYTZCWDlJRkpXSFVQTUhBVXZGVnJCQTliZGhXWVU4alUxZ21JOUFEUEl5Nk5xU2JZYlJ3M2VfQ2hhWmxpa3FYdmJrc2ZVM3ctekViYzRJTGIyZWlodllrdEFmeG4xa0NUOUtiazZBUVNYN09KOGFBeHdUUHc3VXdGNnRFVGVTR2x2VVVTb1JucXQzU1ktd1VLWWtJUjRwUHhyX053?oc=5",
-      "pub_time": "2026-12-23T07:47:44+08:00",
-      "tags": [
-        "股利/資本"
       ],
       "impact": "",
       "summary": ""
