@@ -1,7 +1,85 @@
 {
-  "updated_at": "2026-12-23 12:52 CST",
-  "last_checked_at": "2026-12-23 12:52 CST",
+  "updated_at": "2026-12-23 13:48 CST",
+  "last_checked_at": "2026-12-23 13:48 CST",
   "alerts": [
+    {
+      "id": "a0d995d2f047f12c",
+      "label": "5388 中磊",
+      "title": "《通網股》中磊漲停不手軟！連3日亮燈、股價飆破百元",
+      "source": "富聯網",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaGhfeUpac0R3QlNWVjl5VzBaWW9kdmdZdURXbVJCUWJWMEVsZm5Ca1BuaFNTLU53eWNIVUVoZTZpeHUyRmNvYTBTeVVTVWJpZTdieU9GNklvaWpoczNRMk5HWjBGQlFvcE5lQ0J2TWFmTzdkSk5JZVUyckFxMEtfYVpHbC04SEtv?oc=5",
+      "pub_time": "2026-12-23T13:27:00+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "39999d44fabf2b25",
+      "label": "總經／出口管制／關稅",
+      "title": "影音／黃仁勳首度坦言婚外情「傷最愛的人」 輝達評等遭降股價重挫",
+      "source": "TVBS新聞",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBKTXVaVUtTYVRxMkFaamN0ZGhaZkZhUFRLdHV0Sm5XQUJXYlctY19EWHU5U1l3RnFZUU9FTzh6WHllVk02TjdhbDV2bUJHTkk?oc=5",
+      "pub_time": "2026-12-23T13:21:00+08:00",
+      "tags": [
+        "評級/目標價"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "2a3a4a0a653aa91e",
+      "label": "5388 中磊",
+      "title": "盤中速報／台股跌逾千點 中磊連三日攻漲停、智易漲近一成",
+      "source": "優分析 UAnalyze",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwUlZ4TXNLSERzLVJmYU5KR2p6VUNGRUJGUUZGeUVKYWh5VTlvX0U4Q1lFaTYzRlBwVlFPdTk3LXZqVmlNMWFVMXNSVzlPMFd0dFVDLW9B?oc=5",
+      "pub_time": "2026-12-23T12:50:39+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "b4798fc405e40757",
+      "label": "2454 聯發科",
+      "title": "櫃買永續債今年度發行1300億元達標 聯發科明年有意願發債",
+      "source": "壹蘋新聞網",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd0Z4ZFJkVEttZXd1WU1sdUtpVDBnUUNLTHg2WDZRWW53Nl82NFFWYWszRlZYWl9JTVhOV0dVWU5EMGNhNHBhdlo1V19xZzJwRXp2Y1loWW5aLW9VdDNvcjVEUjB1czR5dFRSV0JuX0JJWmZ3bzhSSlcteUJBRm5qTFhn?oc=5",
+      "pub_time": "2026-12-23T12:02:00+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "c37c66c8f933817e",
+      "label": "總經／出口管制／關稅",
+      "title": "標普開第一槍！宣布調降輝達的信評 恐引爆AI融資鏈的骨牌效應 | 信傳媒",
+      "source": "LINE TODAY",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zcHQwS21oNWZvSEpSa3VpT08yTW5yMGJwLUx4aXJua21IUllMRnBialM3Rm9kbnhWN29Ic0hBY1cwTERBb0hWWlVMU213a2QtRUJXRWl3?oc=5",
+      "pub_time": "2026-12-23T11:40:15+08:00",
+      "tags": [
+        "評級/目標價"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "3859b4de4bc090e4",
+      "label": "2308 台達電",
+      "title": "2308 台達電 - 收盤跌停 - 股市爆料同學會",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zLU0yeGdnMUhsYkdCdXB6Q3NzUnRsR2tQMzBreVdRZEdUYjIzNVVlQ3JlMW5XOHBqandEWk83N0dmN1BEVXB1YlFrWU9HN1o1NUE4LW15bmw?oc=5",
+      "pub_time": "2026-12-23T11:33:56+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "4c2a02a6949b7636",
       "label": "2330 台積電",
@@ -570,85 +648,6 @@
       "source": "鏈新聞 ABMedia",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1td2RsVTJ4Q2FhY3JWRDREZDFpNGhwbW05ZXhzVHdIXzVBM3h5Si1QYlotOTMwVS1hcTR2UHdpdUJkZXBHU1Y0SndBLUE5R3dtQ09qOG8zbk8wejI1bmNmV1ZrbFZudXhXb3k0?oc=5",
       "pub_time": "2026-12-22T21:14:45+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "bdd8d3355229cb51",
-      "label": "2330 台積電",
-      "title": "台股ETF持股重疊度高！AI投資不能只看台積電 00430A放眼全球獲利核心",
-      "source": "商傳媒 - SUN MEDIA",
-      "link": "https://news.google.com/rss/articles/CBMipANBVV95cUxQVmdpLVRwb1FWZUJfcVhUQlZLUmZXcUU5aGtUaWlLSk84RE5JbXVIanFveFNEQkRSbzNlejc4OWhxLVRDQzA0T25GQ1ZyM2FIM1BGdm9jcmkzejVGaUZsZmdFZi04c3UxRFJYME1ReWRwbmdhMzdnTi1YLVNHUmtHSnFnUGVQeERxRXZwT3JkVVpyM29Uc2RGNG5XcG1tMXBnV0l4RGhaVEZLZVQ3NTI5WUcyU29qd2lmTU5BU0xqNW5ScjBKYWltUldvQ21rOWR1anBFNFE2SklOVHRtWGlLcTNtazNhdXhVVzhaWlBrNWNFaW1QVzVxckdrU1NVei11WVlIc0R5cTdyLXk4d0FXaE1XM0o3MjhRWTVoTGhRd08wOXpsUGZiZTMxbFJMMFZwMjktRnJpT2FIMHhlQ2sxaklPNm1zZFNjMnh1bWFHZ3gwM0xxVXhLWVNNTzBKSUQya0FVZUVydS13ZUl5WGwzQUROZE5JdEdJY3BReUpsYlFiRzJ2TVRINDh6d3BvWXI2TFdUQXNTRjJDVUV4cENoekdqNjI?oc=5",
-      "pub_time": "2026-12-22T20:42:02+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "a48b3cab2f150464",
-      "label": "2317 鴻海",
-      "title": "SK Networks收購FSK L&S 鴻海子公司出清持股獲利6.4億元",
-      "source": "鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81X1VTYWR5aWp1ZDdJMjJNTG1PUnd6SVRaaGExM2todkJhTjIzTS1KUThJQVdQdF9WaXVOb0N4WFUta21WRUZkVGFSQTliakE?oc=5",
-      "pub_time": "2026-12-22T20:08:04+08:00",
-      "tags": [
-        "財報/營收",
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "3e3b77326f1ae702",
-      "label": "2330 台積電",
-      "title": "2330 台積電 - 大盤殺卻有49檔漲停！外資空單還縮手，今天這盤到底在演哪齣？ - 股市爆料同學會",
-      "source": "CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1URF9oeXdMamFIb3NtdzNXaXhQdU5oYmNKbTczR3A2QmZITEROUFl2cVdjTGEzM3dCUU5GcGFUUHRCTkRaX3VUVi1hYVVyR09oM1hUbF9NV2k?oc=5",
-      "pub_time": "2026-12-22T19:58:20+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "e19229c0ee859269",
-      "label": "2382 廣達",
-      "title": "《投信買超8-1》台塑化(26301)、大聯大(15944)、廣達(15485)",
-      "source": "富聯網",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQblEwVmlsUVgtUE5adXVQTWxmWDE4QU56Y3pDVFg5bklmSnI0QUMwcmtsa2JqOHFwMFpYMjFLNWRRc1BlZ2FhclBNTzA5b0h1ME1VbDR3c2tBbVVvekt6aE9heDZLbnhqd0VhZVg4R1dEUDNKSnozNkFZR1BlS0Q3bWhlN0hXc0NX?oc=5",
-      "pub_time": "2026-12-22T16:03:00+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "827a9e9c671ef16d",
-      "label": "2454 聯發科",
-      "title": "IC設計資金大洗牌！瑞昱、達發亮燈 聯發科目標價遭砍",
-      "source": "聚財網",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA5ZWIzcDV1Y2ozSHgzd3VYRVhPNEFZLWpzN0ViUEEzZVM1OU5NWWI2T1VJY3RhYlRBZ0JuSkt2YzBudWlTV1lEeDRURUg?oc=5",
-      "pub_time": "2026-12-22T19:02:13+08:00",
-      "tags": [
-        "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "ddc9a20ba43f444e",
-      "label": "總經／出口管制／關稅",
-      "title": "美國晶片出口管制惹議！不只大陸反彈 歐洲盟友也不買單",
-      "source": "TVBS新聞",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6Zkh2VTN3dTN3YjVRRVNCcWpPYzhlT183dFpkWkJ5ZmFHeXI1ZWNqME5vNHJDb0F3Zm1XcUpXbDZwdHAxR09nejNQVTVfUjg?oc=5",
-      "pub_time": "2026-12-22T16:06:00+08:00",
       "tags": [
         "關稅/監管"
       ],
