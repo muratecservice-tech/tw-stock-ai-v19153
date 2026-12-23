@@ -1,7 +1,85 @@
 {
-  "updated_at": "2026-12-23 10:50 CST",
-  "last_checked_at": "2026-12-23 10:50 CST",
+  "updated_at": "2026-12-23 11:49 CST",
+  "last_checked_at": "2026-12-23 11:49 CST",
   "alerts": [
+    {
+      "id": "d8bbfd196bf6bcec",
+      "label": "2454 聯發科",
+      "title": "ASIC全員重挫！聯發科大跌5.5%狂炸181億元 世芯、創意同步跌停噴逾110億元",
+      "source": "Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQaG9JdHpuVEhBM09ycnpCZllJcU9CX3BGRGcyTmRGd3JqWHNfTlpBVlZRRVFZdmhkbnhJR0hJQUdEM0p3ZXhrMURFR2VNbE9tdnJvRlZ0MWlkQnY3aTRmUHpVa0c4eTJ4QzV5LWw5SVV1Q25mTW1va2JoSUZHQ2gxRTE0TDMtUExYVFI1QkdjZjB3a0x1TFR2bFF3QXVvUEpscEdhWkxCTldZdnhyZUJPSkdZT1JFSURfcXh3bVdFbDhWWWNBUDRDRFBPM3NDLXBVRGlYNHpOV0p3ZFB1R1dNcTJGb1lzLUpSdUN1UTYxclF0cmg3WjZVNDd4QndlU3dpTTdiaS1KTjl6eDRhSkF2eE9MVnQ5YVlaOEw2TWsyVlM?oc=5",
+      "pub_time": "2026-12-23T11:39:09+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "a028d829e8595095",
+      "label": "2330 台積電",
+      "title": "2330 台積電 - 💰定潁投控💰要鎖漲停板- 股市爆料同學會",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JSG9WdTg3MUtJejR3dkJFMHpyNk9qZGU3NmtYT2l6S29OM2gtQ1g0bThGVGFjOTY5Z1Y3WTRFQUxIQXlDdXVJSUVIMG1nbndfdkxUZzRrUXA?oc=5",
+      "pub_time": "2026-12-23T11:16:39+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "83b26993126fff66",
+      "label": "2317 鴻海",
+      "title": "鴻海：JUSDA INTERNATIONAL處分FSK L&S 1,610,500股，獲利約1933萬美元",
+      "source": "台視全球資訊網",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTWVmNGpjZ1Z1MnVZa04zODhENFQ4Y3M2N1VQSnphVjFwcjh1QU5lVWxJMVhMVTAyZFIwT1NpUlQ5NU1DRFVubWNMWVJ5NUg4U2Z6VGFqZzF1Qkp1a3hlOGR4Vy1OamFfTEpwNlhWdUdKeUdSMlhRTjNBcVB6TlBDSVRpbTdXRHBFSEMxaVJMSmt3UQ?oc=5",
+      "pub_time": "2026-12-23T11:05:10+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "411495b897c2e30c",
+      "label": "2330 台積電",
+      "title": "台股38K沒了！信驊、創意等跌停 台積電下挫65元",
+      "source": "鏡週刊Mirror Media",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoMkV1SWh3X1AySUFwVndrTGNfUFVMNE9hTlllSF8xd0lXQVY1LTZiSS04cWJmQTdKZTZQLXBkY2JzdnFRenFmdkh1SlZ4NDYwbWVFS0diQWF4M3M?oc=5",
+      "pub_time": "2026-12-23T10:57:00+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "e3b7889b0547269e",
+      "label": "2330 台積電",
+      "title": "費半挫4.6% 台積電ADR溢價3連降",
+      "source": "Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLXJYdXFnNUR2RjFZcmJ4dG1BUl82LUNRMUVDa3oyVUN0SEdfMHB2dUVuZjVLcXFMbzdWSzdVSjRlaUhEOV9SNUJZaURkemQySFlVazlCWm5qSzVLLXFPM3FVaklYczZDa2dZQUM2eGQ0VEJDaFdvYmVCT2E1elJvRzcxVUF3MmJXbU9FUEt3RlVwSmp5Z3VTQ2pLajJXZjhQa0RwOENrcnRPZFRqdmtZSXhvNk9jQnk1cl9WeFFlOEhPMHowQ3VEMTZ5aWJfZzltTGgyclpR?oc=5",
+      "pub_time": "2026-12-23T07:30:00+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "286dd82890cceebf",
+      "label": "2330 台積電",
+      "title": "2330 台積電 - 輝達被降評、費半重挫！美股收黑台指期夜盤跌334點 - 股市爆料同學會",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02b1d1MkVUN0Q5WGJoV0F4VzVQU1JwWnVvNEVOMUdZUFByQjF5NDEtUWpVMlpWQm0xM2NOb3Y5UEd6SnU2MWJGV1BLTjJOUTZWNUY3UmcxQmY?oc=5",
+      "pub_time": "2026-12-23T07:24:50+08:00",
+      "tags": [
+        "評級/目標價"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "8dcb6784257eabb4",
       "label": "5388 中磊",
@@ -573,84 +651,6 @@
       "pub_time": "2026-12-22T16:27:28+08:00",
       "tags": [
         "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "3204291b6614f53f",
-      "label": "總經／出口管制／關稅",
-      "title": "黃仁勳定調輝達為「關鍵基礎設施」 美出口管制新法重塑台廠AI供應鏈",
-      "source": "BigGo 財經",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81NlllSlV6Y2hxbXhfR0JjWmQ1cWVLbWZkYzh4MWFWUFdvdzMxUWR5eEpvRGFhYllISVpmNXpjVDY1SGVuYmJrSjY2X1VEU2dUanFHdWMtNlpWdnJXWVlGTjEtbVNJUFIyMmN0emRwQ2hGNURjWGV5T0ln?oc=5",
-      "pub_time": "2026-12-22T17:36:00+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "aa19aa3261a1eefe",
-      "label": "5388 中磊",
-      "title": "PQC引爆網通換機潮：7檔漲停，但中磊自己說「大規模導入還要好幾年」",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6bUdDcEdXNU9SVGRINXd4cjlMbjFMYW9OX1hsalEwYk5sUU5oQkM1TFVMVk1fR2M2TE1TODN6NmNPX0hnQlV3SW00MmRJWlRvRVZGTl9yYVpZcUZBU3VVZ2pJdE9FUjlqZEthYU03RkgyX1htUXg3Wk5kbExnQQ?oc=5",
-      "pub_time": "2026-12-22T17:30:23+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "18d23221388589a4",
-      "label": "2330 台積電",
-      "title": "「全台股ETF」明年登場！不配息、台積電占比逾4成 專家點名2類投資人超有感 | 張庭維 | 新聞",
-      "source": "風傳媒",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE91UXJtdUtXX3Y4M0M5MzVNV2trMFBScVBzQ0hWNzRYOGNxUWgtbVAtbVd5Nmd3dHVOY2hwVERQS3J2NTM4Ny1FaUlRNnZ3UQ?oc=5",
-      "pub_time": "2026-12-22T17:29:00+08:00",
-      "tags": [
-        "股利/資本"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "c8db43f1708ece95",
-      "label": "2317 鴻海",
-      "title": "上班是為了填補股票虧損？他月存1.8萬元買鴻海，10年滾出近800萬…股價一度跌到70元，為何仍堅持不換股？",
-      "source": "今周刊",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdTU3ZGdGNVNzaTBLWUFwTHZRWnZ6ckU4UnBvWDJ4Wk1mV01iTkY5b3dCNFJZazd3aHpXem5mamppVGdsRHROdHZkUFBpNG0wejhhYmk3U2JUYl9oOERiTTl5QU0zd2c2TGlhOTJFMDdOWktKaTllNXI0LUhrakVfaA?oc=5",
-      "pub_time": "2026-12-22T17:23:00+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "2c68414f9c87be16",
-      "label": "2308 台達電",
-      "title": "《電零組》台達電116年1月13日受邀海外法說",
-      "source": "富聯網",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSEZ4amZSZFdpSHUtNjQ1aGZYd2dQMm1wdzAyZjhOY18zTmJ1eXBzdW0wRGVkM3RGOWZqdlBuMUxJcFBTM2xWX1dIZUc1RUM1WlVxaUJxeWVYYllWN3h4Rjk2ekRXRGFTTkxHQzlSVnBKVnMzcndVU1h4UVBsQlVSTU5rYzBsaERH?oc=5",
-      "pub_time": "2026-12-22T17:11:00+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "e92339b5fa1ebc5c",
-      "label": "總經／出口管制／關稅",
-      "title": "美國會通過AI晶片管制法案 輝達獲利恐遭打壓、美中貿易休戰添變數",
-      "source": "鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wQV9oRjlBYkJPTFNCVVVYMm5SUm5LSzEtSWNWdWRoMDVmSy1EcGI3M3Fva2E4bFNUeEFoZ2ZOYVhUMGhIWENrTjZNWDdaOVU?oc=5",
-      "pub_time": "2026-12-22T16:40:03+08:00",
-      "tags": [
-        "財報/營收"
       ],
       "impact": "",
       "summary": ""
