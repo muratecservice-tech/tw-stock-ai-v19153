@@ -1,7 +1,85 @@
 {
-  "updated_at": "2026-12-23 11:49 CST",
-  "last_checked_at": "2026-12-23 11:49 CST",
+  "updated_at": "2026-12-23 12:52 CST",
+  "last_checked_at": "2026-12-23 12:52 CST",
   "alerts": [
+    {
+      "id": "4c2a02a6949b7636",
+      "label": "2330 台積電",
+      "title": "牽動輝達、台積電命運！川普一句「再看看」恐讓AI晶片禁令破局 「口袋否決權」成關鍵",
+      "source": "Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPRWRKN29yMGtJVG9QMHdQNTJrQmFzV2plUlNaUGJUVWVRUG0ySVNqYkdMOGdMelhvM2t5cGg5aE0zUEVuMlNLaEMwYnNhM0U0eHcwTElkMkRXejNTVzhsWEg2TjlUWHUyd2FjTF95aGRpMGVMMHJ4c2hoa3RQMlY0Uk84OFp0NUNLcEI4N0dlakhsTWpCLTZHa3JuYXZuWE1HalFoWURJSXJqTWxqS1gxTzJZVXd1NXpGM3dRNjZOUjFzRmxxOEg1aUFWc0lQdzdKN2xNOXFMQ3JTWGtBQXhCMzJBSWx5LUhBVVBLMHFqTW9oRkNuT2VNZ2xaUkRNNHVJLVRJWE9tMEZqNWwzdnptdXJSRkI?oc=5",
+      "pub_time": "2026-12-23T12:45:25+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "1c214295cfe4b078",
+      "label": "2330 台積電",
+      "title": "2天崩跌逾2千點！台股跳水元凶抓到了「信驊、世芯、奇鋐慘跌停」法人驚揭台積電鐵板支撐價- 上市櫃",
+      "source": "旺得富理財網",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4MThhWjRBZ0FoQmp4ZmFobzFxOTVnb3psNTh5MEdQV25ZMEllZGotMDNOZFRLYVAzTGlYejdJaGZRUy1TNnNXREpfeDVsVWwxMThjT2d2TXl6ZmJaZkZxNWVpeTJadDJ1OEE?oc=5",
+      "pub_time": "2026-12-23T12:28:54+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "309aa14272efc4cd",
+      "label": "2308 台達電",
+      "title": "台達電與光寶科具備 Hub 倉與多元產品線，營收波動為何不宜... - 股市爆料同學會",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4V1N4RXVJa1FBalBtRmFGTl9rRGxtMU5NM3RSY3FwcnlUS1Jxbkt1U3p2MVNCRHBod1owOGdUVzdvci1nQjBMRmZiMmlZU1R6b2EzeVBCaWhNb1p5dDI2NW0xcGdjdXcwd08zaTR1NnQtTzAxRUpDTFRpcw?oc=5",
+      "pub_time": "2026-12-23T12:12:36+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "311399235d5745dd",
+      "label": "總經／出口管制／關稅",
+      "title": "美擬擴大AI晶片禁令 亞股重挫台股跌逾3%震盪",
+      "source": "民視財經網",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pOHRZNEFCN0hNSDV4QVJ2UEhBaTdHMHBMTWZyc1dHZTFsWE5jd01adEJLOUk4NjlvZWZjeHB4YXNZSExSWVJPTXRFUk1aRWE1N1pvNUlfV2ZKWkNuX0NTTktUS29fQQ?oc=5",
+      "pub_time": "2026-12-23T12:09:58+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "ee114ac33e288331",
+      "label": "2330 台積電",
+      "title": "川普又拿台積電誇關稅政績！喊美國很快就能生產全球50%晶片 | 國際要聞 | 全球",
+      "source": "NOWnews今日新聞",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PN0ZBQjkydWxZMDJhMmdiMnM1RHpVVTFVRVQ3LUJtaFlSUjdpZ2VZbm1vaXdsc2szTDR2bEdCV2xpV1VfeExrYnhIMzQ?oc=5",
+      "pub_time": "2026-12-23T12:06:38+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "0a3e38d3a43652ff",
+      "label": "2454 聯發科",
+      "title": "高股息ETF年終大換股！聯發科、日月光遭獲利了結 超馬芭樂揭法人對2027上半年的行情看法",
+      "source": "鏡週刊Mirror Media",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRY0lLXzNiM3BmVFpBZDNXWjhXR242ai1IbFUycEpmTlBxUHJaTkNuaDRfTnJ0M0pyT2ZHN1VxRjdQUEZ5NTE4S3hfYjV1QzlQNEVRTS1iaFBEZUE?oc=5",
+      "pub_time": "2026-12-23T12:04:00+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "d8bbfd196bf6bcec",
       "label": "2454 聯發科",
@@ -571,84 +649,6 @@
       "source": "TVBS新聞",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6Zkh2VTN3dTN3YjVRRVNCcWpPYzhlT183dFpkWkJ5ZmFHeXI1ZWNqME5vNHJDb0F3Zm1XcUpXbDZwdHAxR09nejNQVTVfUjg?oc=5",
       "pub_time": "2026-12-22T16:06:00+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "17dfcb7eaa68ebe2",
-      "label": "2330 台積電",
-      "title": "【美股盤前】晶片禁令升級，台積電供應鏈躲得過這一波？（2026.12.22）",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcTg0NGdERmNDU2RrenhFU0pVY3ZBcUhPZmhjWDNVSW5MQ25KS1MzbjhsbEFPd0ROQmxJVVdKQ0hub0U1WWt4ajI2S2V4cjM0SDB1UWlidEVZbVViclZrb0h5U1JIdkxxTmZoQ01NZlNuS3VJLWRIeVNiUXNrSjVZM090YzktOG8tRkE3QWdB?oc=5",
-      "pub_time": "2026-12-22T18:02:44+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "743b5fc7eada702e",
-      "label": "總經／出口管制／關稅",
-      "title": "美國禁令白忙一場？比爾蓋茲嗆「可笑」 曝中國靠1招照用輝達晶片",
-      "source": "Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOODI3dEptZmJHR3c3UVJrQWxKVUpDRU15ekdsLVpJaDRPVTBGSEhvTWZNLXhqemFqRXhaUkJUSDF0R3diVHU5dHdLYkdRSlVSWjZUaUdvVHNzaVNSOTVWZ2RJb1BkcTE4T1ZGTm1lclBjdlh1MlRxc0gxYW5XVW9IX2gxMXNRWEcwUkIxdWM4VFNtWGo4bGY2NmlDQ0c4VHRaVkRrZFdGMnJfWEVGVWo5R1hiUDBDa3NkNWhKWnFQV0RyLU9yWDhXVFpkRXlTYTBxZDVZcGJRX0UyQ3FPajloaHZVUkt6NUowX2lfbFNyZmxtdGIwSDFod1dPaWIxUThKSUFOOG11NnJVVTJiRTJoNUxZUm1ROF9QZXloTGZJbkxFR01odWplMk5tTjF4My1OLVZYNG5wRGt4OHZEVDBkNmNKdUxLZmNjQUxsdlp0bW43dTlySVFNWDhCOURsNENBTGJSYkR5bTBqV2FKS2xTTFh1VGljMGh5Q0s5aV9LeEVMQXhMaFE?oc=5",
-      "pub_time": "2026-12-22T18:02:00+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "a1fe9f83c5b2a4a9",
-      "label": "5388 中磊",
-      "title": "3704 合勤控- 正文、中磊、智易網通股迎新高光時刻7檔靠PQC發光強鎖漲停- 股市爆料同學會",
-      "source": "CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQWjJzdGt3ODk2ZUI3bEFFLXVScklJbXlnWjg2TXVhemg5UlFXMUVLS0VnckdoWnB6OHBlREt0SDd0MnE4a2JjdWJ1YUYtVVk5REF2TmN2RF8?oc=5",
-      "pub_time": "2026-12-22T17:27:55+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "29a984644c3ea733",
-      "label": "總經／出口管制／關稅",
-      "title": "眾議院331票全數通過！晶片出口管制法案送交川普，輝達的中國生意再卡關",
-      "source": "Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxNZW1xWmNVUHRocDM1TjNmOFpVRWZFa0NKdG1US081ckY1eUNBaEwxRTJFMlR5eEIxUWRVUDBzdEdTS2d6RExySHJwUkJMcldsNUhIakhNWnB1SFdLMTd6X3d4OEZ1VGRRdjEwNnRvWXRkbHhNbk9ZU003ek9WVlQwQnVYeW9lemJNai1KU3pWcDNKMDNwTm43MFhEU1FXTndIVXBVNkktTUFkeE9JbUw2OWdyRlRXb2xMRWNjZGpKQUNiS3RsRlgtNmk0TC14RWdtVEl5YXU5TGFJcVpfWmQtS3BRdC1ONlhGbFVhOVlhbmFoel90ZmhGYzZZazVjc2tXMzJRZkhxNDItN2ZJcnFHdlhqR080ak91dWxzZXVBQ3MtWmtWVTUwRzBYdVhrNVR1UlF4N1h4VW5PanAzYnlXLTNPd21kRmpNcFJ1QjkyYTFRWlo2MDlQd2trc1ZITGtWQnllMjVGMmJjcU1xN203YU14c3hsV2E3SHZpemxsdmRyZUJpRFNydWNMS214TTY0VHZsTzVjXzY1U1JKTHRsaGpENHdoaVdSX1hsWFlrY0xFclFHVDNfSW5GT2pEcFpzU3c?oc=5",
-      "pub_time": "2026-12-22T16:29:58+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "f69f090c5b0995bd",
-      "label": "2330 台積電",
-      "title": "2330 台積電 - 南亞我給他目標價300 真的是好公司- 股市爆料同學會",
-      "source": "CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04R0NWUkwwS0RjYnZvcUU5SnZZWFQzZFE5WW5NWHAyOXIzWkZuSlkwVDdGTDNPdUdwR250Vk1OVl9NT1NiWTdSd3IzVC1yMUE5a2Y1U3BrdVc?oc=5",
-      "pub_time": "2026-12-22T16:28:14+08:00",
-      "tags": [
-        "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "7744693a36fb54c4",
-      "label": "總經／出口管制／關稅",
-      "title": "美眾院331：0通過AI晶片出口管制法案 中國揚言反制",
-      "source": "VOCO News",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvWXNFcndvMkxNbzRUUkQ2dDVncENOOG5FMW9ZZWMtSW5PTEM0TFFnSk5YVExWWWQxSUtrODhROE51aUNZcEF1Z3BfdzhpM1lYNTYtdUZVYmFZMzBUbXB5UWxZYi1GUHJQbktOTUpJZ1FiVHY1RXNj?oc=5",
-      "pub_time": "2026-12-22T16:27:28+08:00",
       "tags": [
         "關稅/監管"
       ],
