@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-23 18:48 CST",
-  "last_checked_at": "2026-12-23 18:48 CST",
+  "updated_at": "2026-12-23 19:42 CST",
+  "last_checked_at": "2026-12-23 19:42 CST",
   "alerts": [
+    {
+      "id": "04794648fad3c995",
+      "label": "總經／出口管制／關稅",
+      "title": "【即時新聞】輝達(NVDA)重挫近5%！美眾議院通過中國晶片禁令引爆科技股拋售潮",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUTZERzhiUEtWZXdicDRxNzBnejItQ3c5YWx2OERNeUs3R1JJeVJkZkxpN2dMb19nZ0ZRbVRCUzRqSVNac2hGeFZNSWV2cmZKdjQ3eW9BYUtyVVo2d1hZUlVhdnBsdVZWaFhMejJTVnAyODBrU29xWklhcnBXZ2VzMlFPMkNzQmJrN3Z2VlVlR1M?oc=5",
+      "pub_time": "2026-12-23T18:49:30+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "a7f0ec3d7651d287",
       "label": "總經／出口管制／關稅",
@@ -638,19 +651,6 @@
       "pub_time": "2026-12-23T08:47:00+08:00",
       "tags": [
         "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "94726fff1d3fdc1f",
-      "label": "2330 台積電",
-      "title": "2330 台積電 - 輝達信用評等遭降到「AA-」！為什麼被扣分？0050投資人看這裡- 股市爆料同學會",
-      "source": "CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GWWkzTFZyWWFzdVFZeEVEbm9yTm5zNlFSRE82b2Nkb2thS3RQMEhmN0E5aUlXUVFBRThEOFR0Skh1S0huYUlqLUl2dlgxdHdiVng2S2lyZ2g?oc=5",
-      "pub_time": "2026-12-23T08:23:18+08:00",
-      "tags": [
-        "評級/目標價"
       ],
       "impact": "",
       "summary": ""
