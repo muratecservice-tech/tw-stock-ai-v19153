@@ -1,7 +1,87 @@
 {
-  "updated_at": "2026-12-23 09:58 CST",
-  "last_checked_at": "2026-12-23 09:58 CST",
+  "updated_at": "2026-12-23 10:50 CST",
+  "last_checked_at": "2026-12-23 10:50 CST",
   "alerts": [
+    {
+      "id": "8dcb6784257eabb4",
+      "label": "5388 中磊",
+      "title": "智邦淪唯一殺跌停通網股！安瑞-KY漲停、中磊智易翻紅…外資「狠評目標價」曝光美仍未撤管制出口名單",
+      "source": "Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxObkJETGl4X3RRZDNVSlAycmdDdDgtRlhDZjJROHR4ZU13QktZcnNzTV82MVhCLTRKbHVBRjV3bklJcDRUeVJnTkI5Vk80R2hFOXFmbGpVbU9zUWFZUmsyakJjVXFKalQ0Tk01LUtJUS1WVzhvZHdEbUFOZXlXMVBHUG0ycERCMnk2aUw2TzVYTldoMS1ycjBfd0ZWUGN3ODJLNmhoaG1vNnVoY3V2TlBxNVhkLThELWI4YXdlV0VCNkF0OUJqUmxMMUtyMEE2czhlRzRHWFJSN2U3WlI1WTVGeWdndk5YZ0U2dzFsVl85c0FXTmMzenlHX28ydlJFMExVOVBwaDNkVU1SSHdic1p2ZndPQVRJTG1MWUkwTzJjSzJueUI1LTJkU0U2b2xjRC04Sl8xd1BHOUw0bEp6WXNsaVg4cklMdk8zWWlBWG5CM1hZRk0?oc=5",
+      "pub_time": "2026-12-23T10:35:05+08:00",
+      "tags": [
+        "重訊/異動",
+        "評級/目標價"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "ff71ce114db51752",
+      "label": "2330 台積電",
+      "title": "摔到3萬7！台積電失守五日線湧180億成交額世芯-KY殺跌停藥華藥逆風飆逾7%",
+      "source": "FTNN 新聞網",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fOXRIOGo0Q1lmUGVjNVZzTHlDWnYwSV9iZ2d3S3dKZ2Vwd1RqSlhkTDdPYkw5b2g2VmhKSnNYVG5qRTBOeTA0bzJhbw?oc=5",
+      "pub_time": "2026-12-23T10:19:00+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "5fb4884abc713c3f",
+      "label": "2330 台積電",
+      "title": "2330 台積電 - 等一下會有很多跌停- 股市爆料同學會",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BeTBwc2FHaS1QVTlscGpIN09NOGI4cG5yREdLOWgwVEQ0eHU4MWF0dmVPMThpeVNGWGwwTFhraHZ3Tm5jZGZnelJrdGxPT2pBNWpERDY1Z1k?oc=5",
+      "pub_time": "2026-12-23T10:14:54+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "fff7947ecaf4f676",
+      "label": "總經／出口管制／關稅",
+      "title": "紐時：伊朗無人機驚見輝達晶片，美出口管制受考驗",
+      "source": "TechNews 科技新報",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd1FsUXd6M240RUJkaDkzS2hJVUh4bEg0ekRxaGJabDJzTFhQWlgxbl9fM3Q4LVRHclBJcVhqemR3YWdzSDl6R0N6WHVVWFVvZ3JveDBvZHFJcXh3cklvT1NDdVNlR2tSVnZBaThveF9leG1DNGk2MUVaaDRDZ3lmdHRBQy1BZEVWUVptNVM0NlRjSERGLWZsMEJB?oc=5",
+      "pub_time": "2026-12-23T09:56:38+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "e13c0f1c3eb89827",
+      "label": "總經／出口管制／關稅",
+      "title": "標普調降輝達信評至AA- 監管調查拖累週二股價挫逾4%",
+      "source": "PChome Online 新聞",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWnRVb3Y3S01oZFBHc3Q2NWJJbXFzZnBPRzhCY3dMTFFYemZCdjVuLVRqZ2pRcWJ2Yjh3RFZJRlg5Ui0yTUsyc1FGeHRGSl9GT2FxQ29YQ18tNGcyZDBJSldDZTJWVVlhZ05OUm9kS0ZMV0tsbU44WVQ2TUMyTlpZbGVFU2NnakE1R3lYRA?oc=5",
+      "pub_time": "2026-12-23T08:00:16+08:00",
+      "tags": [
+        "關稅/監管",
+        "評級/目標價"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "00b41c2159ed3cc4",
+      "label": "2330 台積電",
+      "title": "費半跌4.6%、台積電ADR跌3%：今年28次隔天怎麼走",
+      "source": "玩股網",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxbjMxRU9tYWhwT1UwQXEwLWJ5TzBMaEg1WDhZbjVGc3RxNkJ6aTBTa1pTZjVvQ3hyUllVLTNFWkgtUzZNRTNENkZTYVFyOUxvYjJJeQ?oc=5",
+      "pub_time": "2026-12-23T07:44:15+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "5c1296c52778a41f",
       "label": "2330 台積電",
@@ -571,85 +651,6 @@
       "pub_time": "2026-12-22T16:40:03+08:00",
       "tags": [
         "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "20b45cdb88fdb790",
-      "label": "5388 中磊",
-      "title": "【個股實戰】後量子密碼發燒，中磊爆歷史天量漲停！北美市場占營收接近8成，機會與風險怎麼看？-起漲K線",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM3IzSUFIb2g3NHBqMGF3QmF5TnYyTDRuV1RMNzdZUkl2eGY2My1jdnhmQjl4ekJjbTc1OGowVTlPTEo0Wi14bnJ0c2ZXOGY1a0hEVXZqVzd0ZDVZRXJZdnlkQlZXbG9XU0M4NmlyX25IaXk5SkR5Y0hWTUdZNlZUUERiNzg?oc=5",
-      "pub_time": "2026-12-22T16:36:01+08:00",
-      "tags": [
-        "財報/營收",
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "606e531bf24ca3df",
-      "label": "5388 中磊",
-      "title": "資安升級帶動換機潮！網通股中磊領軍　7檔刷漲停",
-      "source": "ETtoday財經雲",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nQUFiUzRjSzZscXBNYWxIaDFfeFBNZ0xNN09HVk44YzhjbktSM3VqQnAzNXYtQUhWQUVPSUlRZV90d2pGV1FjSEFxUEw3Tm1HTVHSAVBBVV95cUxPelNBS0pJS0lwNXFLcDFyNFpVbHctb1MtN3VnRU1icU9KVUJycHhRSUtoUGY1R0EzcHhWbXRFTzlHbTkzSk1tUEZaX3p0OERTaQ?oc=5",
-      "pub_time": "2026-12-22T14:59:49+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "3e135f45761cb720",
-      "label": "2308 台達電",
-      "title": "AI股冷熱有別！達發光通訊點火、盤中觸漲停 台光電翻紅後急殺逾6%、健策、台達電齊挫逾2%",
-      "source": "Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxPM2RRQjN4NHhScDZLX002bnQxOHg0TGJKYW85enlERGt1dE41QlR5Y2dtWDMxTUJ0OXQtdVNVTWhaUWpwdDdEQ0ZaclhUVVVyUF83bEJvclRGaWo5ajhfVXZ6UkJwNTlHTS1YMTFoTFRpV0g2TW01UlkwMlZPcjBEcXhpUkllSmNXZzlLS0FoZHJGOVAwY2lab19ORGlLdWpCMXJFc0MwT0N6VV94dWFEQmhmOHJkc0NvMTNVb3Rzbm9GeVdQb05FdTNsUGJmMDlBV1dDWXNQUzVESGc4TlM5aTh4Q085REVKVmVZR3RjVVAwb1JlbGZxcVlQdUZNTW1JSW1oR3o4azZkeTBpTWotbXFJVkhaV1pIVUs1c0pINmwwejJOMFRyeFdrai1wbTdEazM1R1BOUzJuV1BfeGF3SXhCUDdUVUhKZEZCQ095dTJUT1pSa2x0bnNJN3lqQThGeTNsdy0zMjZnZ1VQak5mNDhfMWx0TWxYcG1JdDRBZFlSUzQ3S09SZkpucXVGbE1Xb3dTSkFfVXJLZUhBM2UxOW55NVh5aW9wMjkxX3VjRFVXLXRf?oc=5",
-      "pub_time": "2026-12-22T11:51:56+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "9f1128fe4af10fdf",
-      "label": "5388 中磊",
-      "title": "網通族群逆勢7檔漲停！中磊、東典光電雙雙亮燈攻頂-財經焦點情報站",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU2QxWk9XcWNHaUhSRGFQX1h1Q1cwZ3B4bFl3SGxJNnJOMjRyUkY3ZjF2ekVhQm41VHkwbnVRWjJNNUlkQ24wd0pPbXVGa1lWVy1FdDc0WUcyZFE3R042dnJIN3FYWGFYaXQ4T0F3aVk0UHRENmJURGZ0WG0wSTBIaVV3?oc=5",
-      "pub_time": "2026-12-22T11:51:04+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "50f0152fc750c294",
-      "label": "總經／出口管制／關稅",
-      "title": "美眾院331比0無異議通過晶片出口管制法案阻AI技術流向中國！川普擬否決",
-      "source": "Newtalk新聞",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lN1pqTTVBVmpYQS1BTUpOQzJNRkNWWUxaVE13NkE0X0hnUHRkMlZwYzVxaHY0UGRmRFRkakh3eE5CT3pTd3NCT2tkSllub1NVeWIyYlpxeWJjZVk?oc=5",
-      "pub_time": "2026-12-22T11:38:04+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "a2166e28e564ac12",
-      "label": "5388 中磊",
-      "title": "熱門股／網通股多檔連飆2根漲停！中磊連5漲近3成、合勤控創3年新高| 產經",
-      "source": "非凡新聞台",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRdW1TMjB6OFNHUnYtdGdvT29jZS1jM1VCa2F2ZVRjN3NnRm13d3J5Q2ZZeGNqTVQ5eDdNaHBKcmtBTkVZWENROFV3TjZ4NmMwTGVUWlY4eWUxVEdGTFNMeg?oc=5",
-      "pub_time": "2026-12-22T11:36:08+08:00",
-      "tags": [
-        "重訊/異動"
       ],
       "impact": "",
       "summary": ""
