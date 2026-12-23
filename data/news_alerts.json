@@ -1,7 +1,33 @@
 {
-  "updated_at": "2026-12-23 22:51 CST",
-  "last_checked_at": "2026-12-23 22:51 CST",
+  "updated_at": "2026-12-23 23:47 CST",
+  "last_checked_at": "2026-12-23 23:47 CST",
   "alerts": [
+    {
+      "id": "2c6a69266e25bd47",
+      "label": "2330 台積電",
+      "title": "美股早盤／美11月核心PCE創3年以來新高！費半跌近1%、Anthropic反漲近5% 台積電ADR跌逾1%、夜盤漲175點",
+      "source": "Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxQa01peEZ6bVNxLVU4UEluY2JXdDlSbUNqVDltTW9YeGc0QUo5WEF3dW5vOUtHYVI0TFdnSWRqMzFnQnFsU1k3NlRMNExNM2pVQXRrSjgzSWVtQk5tS2lLWVhHajRWNzRTVnVkS1dYSFoyb2dUMWl0UXpyZHpIclVELUJuZkNmSGQ2OTM0UkVkZHJYSFdzWUlqVDNiVmtHMVR0WXpKQUxRNTFheUUtbVhMVDVUQlF6NkhFV1VNQXRfbXlxSmxHcU5ncXdxem05VDhvMHU0MGY2Mm96R2dxM1E5UFJmZG80R0lUa0EzV2JmWkI4SE9FQ2g5SG9xa2hlM0pmbkpWRktYc25FQXlRMlNFV3RfZlhMUDl3dmlsbEVUUi12RDFVNWlURjBvbGM0S2w4VmhNSnJCbXQ0VXczeUVheFpXTEFRNll2aDM4aHg5MWdoemlQY21GVkpSVFFydHl2SHpDcmZLUnBJRmVrRU1WM1h1ZTh2c2RuT08tU0JfdnZobkllaXpyMzNjdm1HSkdiQ1RMZlNzR3d3bkpmX3Y0TlJQNFppdVFwTUR4QjRINTJ0OGdS?oc=5",
+      "pub_time": "2026-12-23T22:50:00+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "6562e3b4f3980615",
+      "label": "總經／出口管制／關稅",
+      "title": "【即時新聞】英特爾(INTC)獲中國巨頭200萬顆AI晶片大單，輝達禁令下港股受惠大漲逾1%！-川爺講美股",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSVBQaFhZbmdvb3BVb1B3LU96alAwRDROUWJScUhvSEdFbFpIN1ZFdklUQ2FqajZWVGVBWkl3d1dQZmNoTWZoeEpKbUpWSEtGX3hPQXczMi00aXA3R0JYSmcyUzhvN3oxU0NBSnlTSEJKSHlMN2laWGtieHpQRHJiUjhVdw?oc=5",
+      "pub_time": "2026-12-23T22:12:26+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "29e112a485ca5b15",
       "label": "2330 台積電",
@@ -624,32 +650,6 @@
       "pub_time": "2026-12-23T10:19:00+08:00",
       "tags": [
         "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "5fb4884abc713c3f",
-      "label": "2330 台積電",
-      "title": "2330 台積電 - 等一下會有很多跌停- 股市爆料同學會",
-      "source": "CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BeTBwc2FHaS1QVTlscGpIN09NOGI4cG5yREdLOWgwVEQ0eHU4MWF0dmVPMThpeVNGWGwwTFhraHZ3Tm5jZGZnelJrdGxPT2pBNWpERDY1Z1k?oc=5",
-      "pub_time": "2026-12-23T10:14:54+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "fff7947ecaf4f676",
-      "label": "總經／出口管制／關稅",
-      "title": "紐時：伊朗無人機驚見輝達晶片，美出口管制受考驗",
-      "source": "TechNews 科技新報",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd1FsUXd6M240RUJkaDkzS2hJVUh4bEg0ekRxaGJabDJzTFhQWlgxbl9fM3Q4LVRHclBJcVhqemR3YWdzSDl6R0N6WHVVWFVvZ3JveDBvZHFJcXh3cklvT1NDdVNlR2tSVnZBaThveF9leG1DNGk2MUVaaDRDZ3lmdHRBQy1BZEVWUVptNVM0NlRjSERGLWZsMEJB?oc=5",
-      "pub_time": "2026-12-23T09:56:38+08:00",
-      "tags": [
-        "關稅/監管"
       ],
       "impact": "",
       "summary": ""
