@@ -1,7 +1,85 @@
 {
-  "updated_at": "2026-12-22 23:47 CST",
-  "last_checked_at": "2026-12-22 23:47 CST",
+  "updated_at": "2026-12-23 08:58 CST",
+  "last_checked_at": "2026-12-23 08:58 CST",
   "alerts": [
+    {
+      "id": "733db5fda55e228c",
+      "label": "總經／出口管制／關稅",
+      "title": "幫輝達解套？川普對AI晶片禁令稱「再看看」不簽字就能胎死腹中",
+      "source": "TVBS新聞",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4zZ0J3TE9qZVFGWkZrcG9rc3kyNEFGUFpELUtnbDdqT2FjMkgyZ2F2XzNXTFBidzNKLWowQ2pvSWhzX19fTVRaUkItT29nbEU?oc=5",
+      "pub_time": "2026-12-23T08:47:00+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "94726fff1d3fdc1f",
+      "label": "2330 台積電",
+      "title": "2330 台積電 - 輝達信用評等遭降到「AA-」！為什麼被扣分？0050投資人看這裡- 股市爆料同學會",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GWWkzTFZyWWFzdVFZeEVEbm9yTm5zNlFSRE82b2Nkb2thS3RQMEhmN0E5aUlXUVFBRThEOFR0Skh1S0huYUlqLUl2dlgxdHdiVng2S2lyZ2g?oc=5",
+      "pub_time": "2026-12-23T08:23:18+08:00",
+      "tags": [
+        "評級/目標價"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "c276c4925af95ace",
+      "label": "2330 台積電",
+      "title": "台積電ADR週二收347.09美元，大跌10.95美元或3.06%，折合台幣每股約2299.12元",
+      "source": "富聯網",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbWlQOUdHMGRyNjJ6czFqNVozaURUX25vVE9LRWY0NVlqVTlGR0ZfNXNqUzMwTW1LNVI4SnZ1ZnZSOFNqVVVoQkpjc0FDNWZOSi0yNTcwUXpPNlBVa1JTczVSTXVmTG5xYlI0a09CTXBKTVAzSjU0ak9rSEJWTmtjT0V6QlRBUzBs?oc=5",
+      "pub_time": "2026-12-23T08:15:00+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "4eb5ae7df7f594d8",
+      "label": "2330 台積電",
+      "title": "2330 台積電 - 簽不簽再看看？川普對晶片出口管制法案有疑慮受訪親曝原因- 股市爆料同學會",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50T2s0Nnh5SE4zbUI1Yjc0NDBMeG5uTmw0a0dMOWlCdTA1dDZzMWgwM2U4cllaU2YxSEgyam1iZ3llR1VqZHdOalBUWm5OWnhhOVRVUmwxNVo?oc=5",
+      "pub_time": "2026-12-23T08:11:58+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "5cca9de16ee554e1",
+      "label": "2330 台積電",
+      "title": "台積電ADR挫3%台指期夜盤跌334點　台股關注AI權值股",
+      "source": "經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55R3RpdlNWTzZzY0RiN3lPMzhOYU9zRFF4MkRBT0Ntb1RKVDhTN0hCdHpnNE95dDFjSlhPY2RTRXFkQV83eHlXbm5LUGZNSXM2MUhhM0FEMTljUdIBX0FVX3lxTE54b215OXhlQllVU1lMeHlxTC1nYWhYeGdVWU1kUUlPa3A0WXV4WnMzbDFSa0FVRGF1T3J0MW5QdlFiRElkb1hrUFl3UW9MeW1WUGR1OXJWa243bTBoRFRz?oc=5",
+      "pub_time": "2026-12-23T08:00:26+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "fb1be6e0471d82ff",
+      "label": "2317 鴻海",
+      "title": "鴻海喊290元、廣達上看300元！官股法人逆勢點名AI代工3雄 「這檔」明年EPS估大增31％",
+      "source": "FTNN 新聞網",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5BVFN1NzNIUDRsMHI5N3VkTmtFWDcxSEZzLXJxZUM3TEtiTXdUYWJrX3N6Z2pFMkNtb1lzaE54N3R2NDJ3Q2ZBa201MA?oc=5",
+      "pub_time": "2026-12-23T07:50:00+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "999193b1a7ec2f3d",
       "label": "2330 台積電",
@@ -571,84 +649,6 @@
       "source": "旺得富理財網",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TTVlaZ1QtRHZjd1B5d2ItUl9NOVJSS2h3MGpNUkR5bzVfV1pKVUthZEhfU3JxVWtDRWNMa0JfRUtMaU9xTE5wY0NvbjhnZmpVaEhEc1BKUmh2YUl0WHkyNmFVem5tallRbEE?oc=5",
       "pub_time": "2026-12-22T13:01:34+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "476014fe1a800e68",
-      "label": "2330 台積電",
-      "title": "2330 台積電 - 買進強勢股威剛跟普鴻，有機會拉尾盤，或是營收公佈在創新高- 股市爆料同學會",
-      "source": "CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85b016c2tHVXdpWjE4akF5VDl1V2FaS0RXMzZoMkhHcU9JNDQ2WS1mTVhHQXNyRUlJRld3VEwyVldaQkRIYVZCZzFQbEFaTFpDWnNSRW5NMEw?oc=5",
-      "pub_time": "2026-12-22T12:46:14+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "a5f41c63f7f24bb1",
-      "label": "2330 台積電",
-      "title": "「全台股ETF」明年要來了！ 確定不配息 台積電占比逾4成",
-      "source": "Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQS3pqNjU3MmNYM2wzU3hjdFVMR2QtM0JZM2Fack5XU3pmbDNkeXlxd1YxYV9pcDNxOUsxdk1OQlJfcEFSenlSbGY0WERFVURoZkhsTmRKcGF1Q3Jvei1YOFVkWXNweVBOWUloUXZxbmlFaW55cmdKX1dqUFd3XzBnZ3JDdWE0LUd4OFlsN1NGalBDRjNDS1B1OG9KNkQydGdNNXdZSXBPOWU5YUNNUWg0M1RSSjN0Q09hbG9PSmFLYlI5eU04bkI1dEZXcGpRVTFXSmUwOWNMYUd4anNpQnZlRGdOa3VSWVNuS2I0aHVVa2taYk5YanRmZUlzdTVQSE5YQlBUTUN5aTBDUXBKaGUwUXJJVkFHeDFXUGRybVUwYTNxMElyYk1NaTZrQkhoYWJnUzlIMGZMbTY0OHpoYXB2T1pyRW5CcHZaVTR1SmVpdFFPMm10?oc=5",
-      "pub_time": "2026-12-22T13:44:44+08:00",
-      "tags": [
-        "股利/資本"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "e48a1f12412dbb4e",
-      "label": "2330 台積電",
-      "title": "美國會祭新晶片出口管制法案 對台積電、鴻海及廣達影響一文看",
-      "source": "知新聞",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrMzZLSTI1Rk0tOUlwVmhZak4tRUwtTDNuZVhhbjB2ZktLWFpCMlFNZzc2NDVJRkJIdzhFY0pZcWpDbWxCdnZCXy0xMUFWYW0yZmVlUG1VUk5tSlhVRWNrMThCdksxZlRoX1QtXzZLZw?oc=5",
-      "pub_time": "2026-12-22T13:33:00+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "fd71e95096491e9c",
-      "label": "2454 聯發科",
-      "title": "【即時新聞】聯發科技最新營收年增52%創高，外資狂掃2千張能追嗎？",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONTBrWXEzb0d0ajd0bnljblNBcjNqcWpDZFRBZ1dwdDFxeENpZXNSNmNKNEl6WXNJZS1fUGpkQ25fMS1VbFRwQjJLQ0VsVEI3QjJPc1hab3Z0U3BHXy1YY21Ja1dYTmF2VTZyeV9ERXZYWC1Wd0NCV2x1cVp2djZZOGdXOUFBTWg1UFFlRlZfZEs?oc=5",
-      "pub_time": "2026-12-22T13:21:16+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "ea2e6fc769b2fd14",
-      "label": "2330 台積電",
-      "title": "2330 台積電 - 殺雞盤台積電最新法說曾揭露已規劃近20座新晶圓廠，台灣確定... - 股市爆料同學會",
-      "source": "CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUWmN1ankybEtDV3BlTG9vOUZRZDFNSnRuY3lCY0RRemlkSnd4OG5KVU5qcDBoRGpCel90NUJRNC1mSk43YWc5SGRpM3VtQ2JzU1lqWTJTUUI?oc=5",
-      "pub_time": "2026-12-22T12:39:48+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "9a2c9131ad6e6edb",
-      "label": "5388 中磊",
-      "title": "【即時新聞】中磊(5388)搭資安題材亮燈漲停！這「4檔概念股」買盤全面引爆！",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUlQ1LVJqMXV5Q3VvS0pTSVBGWW0zWkRlNU1NQzVFa2x5d3Q2OWNra2YzVVRaTGYzME5zU0FuZzNoZXZUQTZYdjR2bk9yZWFlT3JzVFhTei1DZ09kcEs4ZjVqS0ZxWDFRRW95WnV1OHVoWmhXOUNtalBRMEc5LUJxX0lZMWYwTjl2WHNEdkVPRjA?oc=5",
-      "pub_time": "2026-12-22T11:54:13+08:00",
       "tags": [
         "重訊/異動"
       ],
