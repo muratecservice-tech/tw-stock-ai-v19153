@@ -1,7 +1,46 @@
 {
-  "updated_at": "2026-12-23 21:58 CST",
-  "last_checked_at": "2026-12-23 21:58 CST",
+  "updated_at": "2026-12-23 22:51 CST",
+  "last_checked_at": "2026-12-23 22:51 CST",
   "alerts": [
+    {
+      "id": "29e112a485ca5b15",
+      "label": "2330 台積電",
+      "title": "台積電也怕稀土斷鏈！無稀土馬達開始量產，台灣廠商搶攻替代商機",
+      "source": "經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IWGVWYzBQTmNpMUdZUGZCbkxGQlpfMzN4eXB0QjBZOW1YYkd6VnVYMVY1eXlGWGU3WUQyYkZNSTJBeU5kUmd6TF94QkgzY3ZFc0g3U08xZ3V4YkkyeUk00gFfQVVfeXFMTUhYZVZjMFBOY2kxR1lQZkJuTEZCWl8zM3h5cHRCMFk5bVhiR3pWdVgxVjV5eUZYZTdZRDJiRk1JMkF5TmRSZ3pMX3hCSDNjdkVzSDdTTzFndXhiSTJ5STQ?oc=5",
+      "pub_time": "2026-12-23T22:04:20+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "d55092b4d9c04e2a",
+      "label": "2317 鴻海",
+      "title": "鴻海營收破10兆，股價卻回落將近三成，各大券商究竟在看好什麼？",
+      "source": "vocus.cc",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hakdqNlRKdEtyODVlM0JiMnN2cDJJSEpfTFZrbExNVHhocHpXSEF2bFNOcy1POS11b2F2NVZlOEY5RGcwdTB2bUUxTXJIdzJFX1VTd1NtSndCb0pDYVHSAWNBVV95cUxQQVZSdHlvaW9CLW4zdkxEOE1QVHZEV3ZIVHdCN3JPUDVUTGJtd2FkMDRpcTdYRzV3SVlwWXdXcUlFendETWQ0cE9DVlo1Vmd2SW04WUc2R0dJb1FraVV0QTZHekE?oc=5",
+      "pub_time": "2026-12-23T21:01:34+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "4c602229a6af1ad8",
+      "label": "總經／出口管制／關稅",
+      "title": "【即時新聞】輝達(NVDA)重挫逾4%領跌晶片股，美AI出口管制法案通過送交川普簽署",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWTgxbkN3TkQzS0lnWXZldjg5YnNUeHZWem1XVVF3TzI0TFVmMktwUEl5cG0tQ2Z0ZUJFeHRIamZ1V01MWmR6cjZiN0VPRXBKdERVWGNVOTdEdjhzOFg1SHo4NTlxR2FZVHhfbUlkQjFpRkJIN0lfMG9yMmZMd3lfQ1lVRU1tSkV0eFAwWC1SckM?oc=5",
+      "pub_time": "2026-12-23T18:48:12+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "d1e1a8d30eb6020c",
       "label": "總經／出口管制／關稅",
@@ -609,46 +648,6 @@
       "source": "TechNews 科技新報",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd1FsUXd6M240RUJkaDkzS2hJVUh4bEg0ekRxaGJabDJzTFhQWlgxbl9fM3Q4LVRHclBJcVhqemR3YWdzSDl6R0N6WHVVWFVvZ3JveDBvZHFJcXh3cklvT1NDdVNlR2tSVnZBaThveF9leG1DNGk2MUVaaDRDZ3lmdHRBQy1BZEVWUVptNVM0NlRjSERGLWZsMEJB?oc=5",
       "pub_time": "2026-12-23T09:56:38+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "e13c0f1c3eb89827",
-      "label": "總經／出口管制／關稅",
-      "title": "標普調降輝達信評至AA- 監管調查拖累週二股價挫逾4%",
-      "source": "PChome Online 新聞",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWnRVb3Y3S01oZFBHc3Q2NWJJbXFzZnBPRzhCY3dMTFFYemZCdjVuLVRqZ2pRcWJ2Yjh3RFZJRlg5Ui0yTUsyc1FGeHRGSl9GT2FxQ29YQ18tNGcyZDBJSldDZTJWVVlhZ05OUm9kS0ZMV0tsbU44WVQ2TUMyTlpZbGVFU2NnakE1R3lYRA?oc=5",
-      "pub_time": "2026-12-23T08:00:16+08:00",
-      "tags": [
-        "關稅/監管",
-        "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "00b41c2159ed3cc4",
-      "label": "2330 台積電",
-      "title": "費半跌4.6%、台積電ADR跌3%：今年28次隔天怎麼走",
-      "source": "玩股網",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxbjMxRU9tYWhwT1UwQXEwLWJ5TzBMaEg1WDhZbjVGc3RxNkJ6aTBTa1pTZjVvQ3hyUllVLTNFWkgtUzZNRTNENkZTYVFyOUxvYjJJeQ?oc=5",
-      "pub_time": "2026-12-23T07:44:15+08:00",
-      "tags": [
-        "股利/資本"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "5c1296c52778a41f",
-      "label": "2330 台積電",
-      "title": "川普再度點名台積電！揚言「拜關稅所賜」美國很快就能生產全球50%晶片",
-      "source": "FTNN 新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kUHpReTQ2QkY1eDhhV1dFMHVueXV0eGVCU1pFZjNvTHVhRFVaV3JnQm5jWmswVExrSjA4RGRSZHdxbFVqQVRQR1BnQQ?oc=5",
-      "pub_time": "2026-12-23T09:55:00+08:00",
       "tags": [
         "關稅/監管"
       ],
