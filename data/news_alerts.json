@@ -1,7 +1,33 @@
 {
-  "updated_at": "2026-12-23 19:42 CST",
-  "last_checked_at": "2026-12-23 19:42 CST",
+  "updated_at": "2026-12-23 20:55 CST",
+  "last_checked_at": "2026-12-23 20:55 CST",
   "alerts": [
+    {
+      "id": "d6585d70a40d40e4",
+      "label": "總經／出口管制／關稅",
+      "title": "【即時新聞】美國通過晶片出口管制法案，輝達(NVDA)重挫4.5%拖累科技股領跌！-川爺講美股",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWEt0bzg2Zkl3Q0JfUWY1dktfLXRqNVYyVWIxR2UyeXU1dlMzSHpOVU9EX0FpaE5YSzNmRTJXZ2ZLV196QklTOVFyVjhoZm9GMElNSTBFaVdOSkZnSmp1RFNNQjNSUWg4WFNwcHZzcFRvUWhSS1hiQUs4MndEd3R6MEpNbw?oc=5",
+      "pub_time": "2026-12-23T20:29:58+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "7604d05fa1a96fcc",
+      "label": "2330 台積電",
+      "title": "【即時新聞】台積電領軍台股迎封關挑戰，ADR收復月線與現貨收跌50元！",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSlJ6eVZGMmFwWmNfNjNxUnR6VXBfSWpjVnpWb3VoTFBsSmgwNWt1T1hrelpqeEJ0c0dISmJicHQtVHZFYmlYOXd6enRTNzdGYlhTdV9VWTZ2ZUVPdlJBVDVUYTNpUExsNWZVZXduYTRDV2twSWM0NXBXNjVRXzh1Mlc4QVAyeUhwUHJISHhGeEE?oc=5",
+      "pub_time": "2026-12-23T20:06:28+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "04794648fad3c995",
       "label": "總經／出口管制／關稅",
@@ -625,32 +651,6 @@
       "pub_time": "2026-12-23T07:47:44+08:00",
       "tags": [
         "股利/資本"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "71ad41f9f8c12094",
-      "label": "2330 台積電",
-      "title": "《台股ADR》22日台股ADR：台積電收盤價為347.09美元，跌3.06%",
-      "source": "富聯網",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcXJaNmVPdWp0dmlpVmdRdHNlenQwLXdYUTFadFBUci1xb1B3aFNFX1JiUDk5cHRvZDdYUFdVY1owbUdhTHlIUUw5T0NYbUFjby1JQk1PcFIzVXJUWE9BWm85QlR0Q0hDdFdNOHFUMWRWbjZvOE43UHl5SjBnR2V4bWJYZHZxNVhr?oc=5",
-      "pub_time": "2026-12-23T07:32:00+08:00",
-      "tags": [
-        "股利/資本"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "733db5fda55e228c",
-      "label": "總經／出口管制／關稅",
-      "title": "幫輝達解套？川普對AI晶片禁令稱「再看看」不簽字就能胎死腹中",
-      "source": "TVBS新聞",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4zZ0J3TE9qZVFGWkZrcG9rc3kyNEFGUFpELUtnbDdqT2FjMkgyZ2F2XzNXTFBidzNKLWowQ2pvSWhzX19fTVRaUkItT29nbEU?oc=5",
-      "pub_time": "2026-12-23T08:47:00+08:00",
-      "tags": [
-        "關稅/監管"
       ],
       "impact": "",
       "summary": ""
