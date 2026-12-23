@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-23 17:50 CST",
-  "last_checked_at": "2026-12-23 17:50 CST",
+  "updated_at": "2026-12-23 18:48 CST",
+  "last_checked_at": "2026-12-23 18:48 CST",
   "alerts": [
+    {
+      "id": "a7f0ec3d7651d287",
+      "label": "總經／出口管制／關稅",
+      "title": "【即時新聞】輝達(NVDA)重挫逾4%拖累美股！新出口管制引發半導體資金輪動，這9大類股逆勢上揚-川爺講美股",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb2dRRGFSRllFamp0N001UVhwQ2E0TXhuUzBjSjZGLUhEYWVYbEk0b2E1Ymx1YnZvWFpMMTJlNXY4NTNYcVFpaGJEYlAzdUo1ZURsbU5tU1E2bU15S01vVTR2V3FOQndxZ3pTM1VRSzBWYVI4V2tsTzd6UXRXb29iUGVOYw?oc=5",
+      "pub_time": "2026-12-23T18:19:03+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "49af5d113dfc4eac",
       "label": "2330 台積電",
@@ -638,19 +651,6 @@
       "pub_time": "2026-12-23T08:23:18+08:00",
       "tags": [
         "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "c276c4925af95ace",
-      "label": "2330 台積電",
-      "title": "台積電ADR週二收347.09美元，大跌10.95美元或3.06%，折合台幣每股約2299.12元",
-      "source": "富聯網",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbWlQOUdHMGRyNjJ6czFqNVozaURUX25vVE9LRWY0NVlqVTlGR0ZfNXNqUzMwTW1LNVI4SnZ1ZnZSOFNqVVVoQkpjc0FDNWZOSi0yNTcwUXpPNlBVa1JTczVSTXVmTG5xYlI0a09CTXBKTVAzSjU0ak9rSEJWTmtjT0V6QlRBUzBs?oc=5",
-      "pub_time": "2026-12-23T08:15:00+08:00",
-      "tags": [
-        "股利/資本"
       ],
       "impact": "",
       "summary": ""
