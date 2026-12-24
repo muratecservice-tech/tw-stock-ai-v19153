@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-24 22:49 CST",
-  "last_checked_at": "2026-12-24 22:49 CST",
+  "updated_at": "2026-12-24 23:48 CST",
+  "last_checked_at": "2026-12-24 23:48 CST",
   "alerts": [
+    {
+      "id": "3d91e1b204422cf8",
+      "label": "2330 台積電",
+      "title": "快訊／美股開盤4大指數齊漲！道瓊上漲156點 台積電ADR漲0.15%",
+      "source": "Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQZUJpWFg4aHg2cjFDMXVCTTBuSjluYjFmbWFGY3djVENhS21kSVhRNG9BZV9WQkJTUkIxaVBlN1V6eVpfNmdUYWhMek02N0YyTDNwR3FWbzB0Z2labFdfa3h2UVVnN0x6eHE5RDlfREtGMXVsQXJsT1pwNFgtbTZoaUtOQnZ0azhUOWtJT092UEtCV2dxcktSOElHQ2VuSlVMcHdwQVNHUTRqcTMzSlNPTk1uemIwTmx4ZGd6VTBSRjFabjhsZHBEa0RINzRPdFZTdEU2VW1jQlhSc3RNcC13ZjEwa3B6QjZReDQwZFM0d3JESkthaVV3cmtXbEVZQnhjaHdBLXZzd19JSkozTTdQTWhoTDBXTExHRFNZQkJhN08yMlh3R3EtdTZpUWhVbDZvUG5jNGlidmUxS3F6Q0cwc1ZKcjlrWkszcnlHa2JGYjNNbHlsX2c?oc=5",
+      "pub_time": "2026-12-24T22:41:00+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "9a827941ea5f11dc",
       "label": "2454 聯發科",
@@ -638,19 +651,6 @@
       "pub_time": "2026-12-24T07:54:40+08:00",
       "tags": [
         "股利/資本"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "0547636fda0feea9",
-      "label": "2330 台積電",
-      "title": "第三季全球Foundry 2.0營收年增31.5% 台積電占純代工75%",
-      "source": "蕃新聞",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oOEotRmFscVdGWTM3b1RsaE40elBOQzJHT2NWcmozbTB0ZmxDbXFvWUNmR0FRNEZtQ3VjWTJYdmhfVm9sbVdPMmxEUm10RUhCc3c?oc=5",
-      "pub_time": "2026-12-24T09:48:17+08:00",
-      "tags": [
-        "財報/營收"
       ],
       "impact": "",
       "summary": ""
