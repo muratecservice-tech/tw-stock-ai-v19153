@@ -1,7 +1,33 @@
 {
-  "updated_at": "2026-12-24 19:45 CST",
-  "last_checked_at": "2026-12-24 19:45 CST",
+  "updated_at": "2026-12-24 20:53 CST",
+  "last_checked_at": "2026-12-24 20:53 CST",
   "alerts": [
+    {
+      "id": "38b315edaf429b53",
+      "label": "2454 聯發科",
+      "title": "聯發科蔡力行獲《經濟學人》肯定，市值突破2,000億美元！轉型績效顯現，2027年AI ASIC營收目標160億美元| 魏鑫陽 | 財經",
+      "source": "風傳媒",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43S1IxMTlGSFlmN2h6eVJHaE1TVEItZmhwUW5Ob2t6TE42c3ZzUFpZMzJWSzlJOW00S19qYzNMMzdLZUhwc2cyZTg5bjRiUQ?oc=5",
+      "pub_time": "2026-12-24T20:43:00+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "e5e684e4f4aaa9e6",
+      "label": "2548 華固",
+      "title": "華固 2026-12-24 法說會",
+      "source": "BigGo 財經",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTWpNQlE5bEU5VHV2WmVtTUtTZkVLOGZsb3djZ3FsLURBdG5uQWF0bTVzRlZhNklDLXB3VFpvZ0llR2RGaklsMmltaHhzS0JZTEpIZmctTmtSaEZSSTFQWVJWMzNNSlBxdndmSUxoQ0wtblNQOTBiel9fRXZlTXFZb3lwWEw?oc=5",
+      "pub_time": "2026-12-24T19:58:43+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "4ffd209f2ae0a4f8",
       "label": "總經／出口管制／關稅",
@@ -625,32 +651,6 @@
       "pub_time": "2026-12-24T08:16:45+08:00",
       "tags": [
         "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "d893a2e935ef5e90",
-      "label": "總經／出口管制／關稅",
-      "title": "美國「史上最強」AI晶片出口管制法案在東南亞的三個「不可能」",
-      "source": "BBC",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pWnJDM05TUU9XazhsRjVPYjktUVlzLUxjSGNzMXBYU2xNZkFSak5NcHUxcjZkZnZqcUpvcHVhOWlBT0RLZXBQdTlaeWZHM196b0djc0hFdWJEQ005dkVVaElrS3VRYXPSAWxBVV95cUxPWWlYTnBFS3Q1NmtLdE91SlloaThxVjJRMWd4QlQ2eWJFSXhjd1RPcFZJVEFIVXpGY19DR2N4SmZQZ2UybzQ4TGhCenZXLWdiYmpuMkVXOHUxUmlaaVNJSXBibXJ1Mi1uMTJNVVE?oc=5",
-      "pub_time": "2026-12-24T08:22:35+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "05ab49d9adf12dd2",
-      "label": "2330 台積電",
-      "title": "美國晶片出口管制法案通過，對台積電的影響有多大？",
-      "source": "UDN",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZUR1Qzdhb2NVQnUyQ1RuMXZ3RFNlTXpDbXY0THFpM196Q0xHVzJWeF9qMFRZV25WbnM0LU56d2U3YnRfMVYwU2gteHFWMUxDMWpOMC1HazJHdk44RUdsNWFURFBoaEF3Y0tZWk5uNnBJa0F6VHlrSTVfd01iUHZETElFWWJyb0x3ek9waGtPb0tiXzBEbnlkbFRR?oc=5",
-      "pub_time": "2026-12-24T08:18:39+08:00",
-      "tags": [
-        "關稅/監管"
       ],
       "impact": "",
       "summary": ""
