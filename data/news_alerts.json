@@ -1,7 +1,33 @@
 {
-  "updated_at": "2026-12-24 18:53 CST",
-  "last_checked_at": "2026-12-24 18:53 CST",
+  "updated_at": "2026-12-24 19:45 CST",
+  "last_checked_at": "2026-12-24 19:45 CST",
   "alerts": [
+    {
+      "id": "4ffd209f2ae0a4f8",
+      "label": "總經／出口管制／關稅",
+      "title": "美國擴大晶片出口管制輝達中國業務添變數| 國際",
+      "source": "中央社 CNA",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtSS1RclZqdng1MzJRZUFEb29MNjlSLWlpREo4aTByWXpMRThUdm80WHplTW9lMl9ZNW9jNFVSUFUtNWdnRGZYUk5oYkpKXzNLX1hwQkRJSzNCQjJReDZF?oc=5",
+      "pub_time": "2026-12-24T18:06:00+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "e37b0b6b0e23cd09",
+      "label": "2454 聯發科",
+      "title": "【即時新聞】聯發科旗下達發AI商機爆發連兩日漲停，法人估PON市場年成長率達52%",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeXBqWlZnZm1xSDRyc2xVMXdSQ3ItSkdNVDhiTzF0bzdJbTRvU09HT1gwTHMxYmxJdU5FY1ZQRkRnNjhQNGJGY20tU2pvRnVXZllTQVpyeENtRDNaZXBEeVJuYjNVYi1TMVFfU09FU2M2RVZqTGttdDc1YVZoN0ZDQ25KTzcxOWVHdlpUVnZDa0M?oc=5",
+      "pub_time": "2026-12-24T15:45:03+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "f398fac8dcb1dea9",
       "label": "2330 台積電",
@@ -625,32 +651,6 @@
       "pub_time": "2026-12-24T08:18:39+08:00",
       "tags": [
         "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "d8f0519a37834995",
-      "label": "2308 台達電",
-      "title": "美中貿易戰休半年＋川普打槍晶片管制法！台指期夜盤暴衝798點 台積電、聯發科、台達電、奇鋐、南亞科、國巨...誰錯殺誰該殺？老手總盤點",
-      "source": "旺得富理財網",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wWThsZWV1VjhTNlgydFowQTdIOUp0ZHVLWlFMVE1oV1RWZXBwR0JRclNJUnlNZDl4LVRxcWNzcWtlejZqM0pYaDgyS3lzUlM1dmgxWWN0eXpOaEd3MlhNNS04N0l1UEVEX2c?oc=5",
-      "pub_time": "2026-12-24T08:17:21+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "b2dab2d3a37e07ed",
-      "label": "2330 台積電",
-      "title": "台積電ADR週三收349.85美元，上漲2.76美元或0.8%，折合台幣每股約2,315.72元",
-      "source": "富聯網",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS3ZrNmJtZkxRQnREa012VE1pMkQ3N045cnpRU2dZVWFEemVTXzNzMnZJckRHNFBwN3FDb1h1UkpIQlBtLThUTkJQMXZZZ2RpVWVGbTlveXVxTW5mRDdDbUJwUElhVHg1NV85T28zTk9TaHRBRlNOTDJIRU9kUTNoYjNVVVVqajY4?oc=5",
-      "pub_time": "2026-12-24T08:15:00+08:00",
-      "tags": [
-        "股利/資本"
       ],
       "impact": "",
       "summary": ""
