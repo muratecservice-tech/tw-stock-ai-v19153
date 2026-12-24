@@ -1,7 +1,33 @@
 {
-  "updated_at": "2026-12-24 20:53 CST",
-  "last_checked_at": "2026-12-24 20:53 CST",
+  "updated_at": "2026-12-24 21:58 CST",
+  "last_checked_at": "2026-12-24 21:58 CST",
   "alerts": [
+    {
+      "id": "5313bee736246139",
+      "label": "2317 鴻海",
+      "title": "潛在漲幅高達8成！鴻海通吃各大GPU、ASIC訂單 「最新目標價」曝光",
+      "source": "FTNN 新聞網",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4wVEhBVUJaT1haYm1VQXBUamhaZFlUWl8zVUc3bDJmdW81RTFHLXg1TWhTRHJHRWxaMWVPTUE5YzJ5X3lHdmF1anFjbw?oc=5",
+      "pub_time": "2026-12-24T21:45:00+08:00",
+      "tags": [
+        "評級/目標價"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "5df823ec13650f72",
+      "label": "總經／出口管制／關稅",
+      "title": "黃仁勳回鍋、出口管制逼近，輝達成立緊急接班團隊",
+      "source": "BigGo 財經",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBPU1dpWU10V0tfSGVfd0VEbDFuMnQ3Q0RHb3o4cUpYZlM3OG8zd1p3V2xhZXJkLVdLRHBfQjNqa2plTjlfNG9XS21ZUE9vNG1xRnl0QUZtVkZJNXpCSG0wZUpaMWtJVHZqeEF3dUJCX0xkS2g1OFRxQlVR?oc=5",
+      "pub_time": "2026-12-24T19:00:38+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "38b315edaf429b53",
       "label": "2454 聯發科",
@@ -625,32 +651,6 @@
       "pub_time": "2026-12-24T09:22:00+08:00",
       "tags": [
         "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "633305b5b4a64410",
-      "label": "2330 台積電",
-      "title": "全台股ETF明年登場！不配息成亮點、台積電仍占逾4成 網反問：幹嘛不買0050？",
-      "source": "UDN",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YRUZ3YUFTaXhDaTYxdHNwRXhha2tGWGYwVzdrRlNmczc2Q29TdXlWcWJtRkp5eVJNRmZvamo0MlFhRmxiZVNQSkUxNjJ2c3FiZTRB0gFYQVVfeXFMT0JmdVpzSXFFLUxVWHBoQXc1S25UUXB2d0ZGc2gtT25YWjJ6MmVKdnNlTGpEMmNHcl9ZZk1CRnM0OFp3aWRCazRMVUpBSDNZUGZlODZCakdHYQ?oc=5",
-      "pub_time": "2026-12-24T09:20:46+08:00",
-      "tags": [
-        "股利/資本"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "05960b2872def771",
-      "label": "2317 鴻海",
-      "title": "外資高盛GS看鴻海 (2317.TW)：全球領導者穩健度過產業週期；AI伺服器受惠於GPU與ASIC雙引擎；維持買進評等",
-      "source": "vocus.cc",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jUDJUUTlwdUFFVnZaMzlMOGhvLUZpazNUN045MDcxSTg5Y2taU2l6aFVyV2hHMFN2eXJNbXdyYkVDclVqOGZWd3ZtTHFLLUpKc0plNVBHLWhjbWQ0d0HSAWNBVV95cUxNR0ZfalJyY0tnSk4yOUUwb2YxQ3FRY2hoVmdoSnZTT2VLZUh6SnllX0NZanR0SXptRThBZllUR21hY1dFTGVfRnpTN01EMzdMSDlsOGJYdFVwTkdpXzlOU25jMjg?oc=5",
-      "pub_time": "2026-12-24T08:16:45+08:00",
-      "tags": [
-        "評級/目標價"
       ],
       "impact": "",
       "summary": ""
