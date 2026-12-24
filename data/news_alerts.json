@@ -1,7 +1,85 @@
 {
-  "updated_at": "2026-12-23 23:47 CST",
-  "last_checked_at": "2026-12-23 23:47 CST",
+  "updated_at": "2026-12-24 08:56 CST",
+  "last_checked_at": "2026-12-24 08:56 CST",
   "alerts": [
+    {
+      "id": "d893a2e935ef5e90",
+      "label": "總經／出口管制／關稅",
+      "title": "美國「史上最強」AI晶片出口管制法案在東南亞的三個「不可能」",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pWnJDM05TUU9XazhsRjVPYjktUVlzLUxjSGNzMXBYU2xNZkFSak5NcHUxcjZkZnZqcUpvcHVhOWlBT0RLZXBQdTlaeWZHM196b0djc0hFdWJEQ005dkVVaElrS3VRYXPSAWxBVV95cUxPWWlYTnBFS3Q1NmtLdE91SlloaThxVjJRMWd4QlQ2eWJFSXhjd1RPcFZJVEFIVXpGY19DR2N4SmZQZ2UybzQ4TGhCenZXLWdiYmpuMkVXOHUxUmlaaVNJSXBibXJ1Mi1uMTJNVVE?oc=5",
+      "pub_time": "2026-12-24T08:22:35+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "05ab49d9adf12dd2",
+      "label": "2330 台積電",
+      "title": "美國晶片出口管制法案通過，對台積電的影響有多大？",
+      "source": "UDN",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZUR1Qzdhb2NVQnUyQ1RuMXZ3RFNlTXpDbXY0THFpM196Q0xHVzJWeF9qMFRZV25WbnM0LU56d2U3YnRfMVYwU2gteHFWMUxDMWpOMC1HazJHdk44RUdsNWFURFBoaEF3Y0tZWk5uNnBJa0F6VHlrSTVfd01iUHZETElFWWJyb0x3ek9waGtPb0tiXzBEbnlkbFRR?oc=5",
+      "pub_time": "2026-12-24T08:18:39+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "d8f0519a37834995",
+      "label": "2308 台達電",
+      "title": "美中貿易戰休半年＋川普打槍晶片管制法！台指期夜盤暴衝798點 台積電、聯發科、台達電、奇鋐、南亞科、國巨...誰錯殺誰該殺？老手總盤點",
+      "source": "旺得富理財網",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wWThsZWV1VjhTNlgydFowQTdIOUp0ZHVLWlFMVE1oV1RWZXBwR0JRclNJUnlNZDl4LVRxcWNzcWtlejZqM0pYaDgyS3lzUlM1dmgxWWN0eXpOaEd3MlhNNS04N0l1UEVEX2c?oc=5",
+      "pub_time": "2026-12-24T08:17:21+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "b2dab2d3a37e07ed",
+      "label": "2330 台積電",
+      "title": "台積電ADR週三收349.85美元，上漲2.76美元或0.8%，折合台幣每股約2,315.72元",
+      "source": "富聯網",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS3ZrNmJtZkxRQnREa012VE1pMkQ3N045cnpRU2dZVWFEemVTXzNzMnZJckRHNFBwN3FDb1h1UkpIQlBtLThUTkJQMXZZZ2RpVWVGbTlveXVxTW5mRDdDbUJwUElhVHg1NV85T28zTk9TaHRBRlNOTDJIRU9kUTNoYjNVVVVqajY4?oc=5",
+      "pub_time": "2026-12-24T08:15:00+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "e4920d426995f76b",
+      "label": "5388 中磊",
+      "title": "《台北股市》注意股：24日44檔 台光電、中磊、昇達科、全景軟體等",
+      "source": "富聯網",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbDN0N1NGME1FUnYzaHpkUEhNNUNBUDlVbGFuOWhSaU5tbE00c1EyRGU3ckVwZTNyVmdKTkJBVnJ1T2V5aGllMjBJc0F2T0ViOFpQSlN3YmNlai13UFB0M1lSMHhTa093WXhWOVdtOWZ2Nm9aMXZCMmtkT0syQThIQTN4SDRpS3k3?oc=5",
+      "pub_time": "2026-12-24T08:04:00+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "4b86e41e16c7a574",
+      "label": "5388 中磊",
+      "title": "《通網股》注意股：中磊 近5日漲37.65%",
+      "source": "富聯網",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU3dmdVhCWGk1d21PbnFEM3I3aGlUT1JncnJTY3V4dkxEb0RTRUlLaW1Nakd6OEhoVmh4MU5wVEswNHVXMWN4UlBXcGFXWmpTaTVjZHlQaFRrZTdvNkR4M3E5aXZMTkhxMkhzQk9EWHVZZkhQRFhuV25uNUotc1pOT0JDeFRKX1Vq?oc=5",
+      "pub_time": "2026-12-24T08:02:00+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "2c6a69266e25bd47",
       "label": "2330 台積電",
@@ -569,85 +647,6 @@
       "source": "CMoney",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JSG9WdTg3MUtJejR3dkJFMHpyNk9qZGU3NmtYT2l6S29OM2gtQ1g0bThGVGFjOTY5Z1Y3WTRFQUxIQXlDdXVJSUVIMG1nbndfdkxUZzRrUXA?oc=5",
       "pub_time": "2026-12-23T11:16:39+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "83b26993126fff66",
-      "label": "2317 鴻海",
-      "title": "鴻海：JUSDA INTERNATIONAL處分FSK L&S 1,610,500股，獲利約1933萬美元",
-      "source": "台視全球資訊網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTWVmNGpjZ1Z1MnVZa04zODhENFQ4Y3M2N1VQSnphVjFwcjh1QU5lVWxJMVhMVTAyZFIwT1NpUlQ5NU1DRFVubWNMWVJ5NUg4U2Z6VGFqZzF1Qkp1a3hlOGR4Vy1OamFfTEpwNlhWdUdKeUdSMlhRTjNBcVB6TlBDSVRpbTdXRHBFSEMxaVJMSmt3UQ?oc=5",
-      "pub_time": "2026-12-23T11:05:10+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "411495b897c2e30c",
-      "label": "2330 台積電",
-      "title": "台股38K沒了！信驊、創意等跌停 台積電下挫65元",
-      "source": "鏡週刊Mirror Media",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoMkV1SWh3X1AySUFwVndrTGNfUFVMNE9hTlllSF8xd0lXQVY1LTZiSS04cWJmQTdKZTZQLXBkY2JzdnFRenFmdkh1SlZ4NDYwbWVFS0diQWF4M3M?oc=5",
-      "pub_time": "2026-12-23T10:57:00+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "e3b7889b0547269e",
-      "label": "2330 台積電",
-      "title": "費半挫4.6% 台積電ADR溢價3連降",
-      "source": "Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLXJYdXFnNUR2RjFZcmJ4dG1BUl82LUNRMUVDa3oyVUN0SEdfMHB2dUVuZjVLcXFMbzdWSzdVSjRlaUhEOV9SNUJZaURkemQySFlVazlCWm5qSzVLLXFPM3FVaklYczZDa2dZQUM2eGQ0VEJDaFdvYmVCT2E1elJvRzcxVUF3MmJXbU9FUEt3RlVwSmp5Z3VTQ2pLajJXZjhQa0RwOENrcnRPZFRqdmtZSXhvNk9jQnk1cl9WeFFlOEhPMHowQ3VEMTZ5aWJfZzltTGgyclpR?oc=5",
-      "pub_time": "2026-12-23T07:30:00+08:00",
-      "tags": [
-        "股利/資本"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "286dd82890cceebf",
-      "label": "2330 台積電",
-      "title": "2330 台積電 - 輝達被降評、費半重挫！美股收黑台指期夜盤跌334點 - 股市爆料同學會",
-      "source": "CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02b1d1MkVUN0Q5WGJoV0F4VzVQU1JwWnVvNEVOMUdZUFByQjF5NDEtUWpVMlpWQm0xM2NOb3Y5UEd6SnU2MWJGV1BLTjJOUTZWNUY3UmcxQmY?oc=5",
-      "pub_time": "2026-12-23T07:24:50+08:00",
-      "tags": [
-        "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "8dcb6784257eabb4",
-      "label": "5388 中磊",
-      "title": "智邦淪唯一殺跌停通網股！安瑞-KY漲停、中磊智易翻紅…外資「狠評目標價」曝光美仍未撤管制出口名單",
-      "source": "Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxObkJETGl4X3RRZDNVSlAycmdDdDgtRlhDZjJROHR4ZU13QktZcnNzTV82MVhCLTRKbHVBRjV3bklJcDRUeVJnTkI5Vk80R2hFOXFmbGpVbU9zUWFZUmsyakJjVXFKalQ0Tk01LUtJUS1WVzhvZHdEbUFOZXlXMVBHUG0ycERCMnk2aUw2TzVYTldoMS1ycjBfd0ZWUGN3ODJLNmhoaG1vNnVoY3V2TlBxNVhkLThELWI4YXdlV0VCNkF0OUJqUmxMMUtyMEE2czhlRzRHWFJSN2U3WlI1WTVGeWdndk5YZ0U2dzFsVl85c0FXTmMzenlHX28ydlJFMExVOVBwaDNkVU1SSHdic1p2ZndPQVRJTG1MWUkwTzJjSzJueUI1LTJkU0U2b2xjRC04Sl8xd1BHOUw0bEp6WXNsaVg4cklMdk8zWWlBWG5CM1hZRk0?oc=5",
-      "pub_time": "2026-12-23T10:35:05+08:00",
-      "tags": [
-        "重訊/異動",
-        "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "ff71ce114db51752",
-      "label": "2330 台積電",
-      "title": "摔到3萬7！台積電失守五日線湧180億成交額世芯-KY殺跌停藥華藥逆風飆逾7%",
-      "source": "FTNN 新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fOXRIOGo0Q1lmUGVjNVZzTHlDWnYwSV9iZ2d3S3dKZ2Vwd1RqSlhkTDdPYkw5b2g2VmhKSnNYVG5qRTBOeTA0bzJhbw?oc=5",
-      "pub_time": "2026-12-23T10:19:00+08:00",
       "tags": [
         "重訊/異動"
       ],
