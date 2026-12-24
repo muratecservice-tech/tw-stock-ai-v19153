@@ -1,7 +1,60 @@
 {
-  "updated_at": "2026-12-24 14:59 CST",
-  "last_checked_at": "2026-12-24 14:59 CST",
+  "updated_at": "2026-12-24 16:06 CST",
+  "last_checked_at": "2026-12-24 16:06 CST",
   "alerts": [
+    {
+      "id": "e9fe742938f4a59a",
+      "label": "5388 中磊",
+      "title": "【即時新聞】中磊受惠北美網通訂單滿載急出貨，法人上修獲利調高目標價逾三成！",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRWlUX2FHWlZGLVkyYlcyRFdjVG1hcDAxTG01RnFEWTZob1NrRkZvZ1pkVmtGVmtmTldDYmJDNkRjaHg5ZzhvQW1oSkhDN2FCb3M4eTZ4Tnl3b2NWaVlQTWZsRWdVTTZieDNrSkdGVlAzakhybkY1Q3FIa2VGTE9aT1VYMExlcS1CMUhSQ3RRQ04?oc=5",
+      "pub_time": "2026-12-24T15:47:22+08:00",
+      "tags": [
+        "財報/營收",
+        "評級/目標價"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "2083a3b0501a30a2",
+      "label": "2330 台積電",
+      "title": "台積電、SpaceX成轉型商機！　台中精機曝新興產業營收占6成",
+      "source": "ETtoday財經雲",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TR0ZwZUZlNURVWE41TXhDNmRMSk1SUV9vSU4wSGtJblRubG5PeVBhU0ZZZ3oxMDBYelZwZ2ZfWDAxbXYwOHhDaXFzVzdGWlloNXfSAVBBVV95cUxQbTMtMHh6TkxkbkdmTlNTcmREbFFtb3JDNTRHYm0xNjAxUDB1cUFqZTRXMHZCekd5VmNWNVZZbmtMOHE0SmNKRTZPUGV0Y0V1Qg?oc=5",
+      "pub_time": "2026-12-24T15:27:00+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "1042c52344cec701",
+      "label": "5388 中磊",
+      "title": "中磊逆勢盤中衝破百元大關！投顧目標價從106上修至120元！",
+      "source": "JUKSY 街星",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1pbDhJVjhGN216WFZsV1VNREc0Nm42SE5SYlhWLUdzRzJocWhVVk1aTE9kX2J0T3BobEFQNmpDRGVOZ2ZLTnJ2M2Zhc0s?oc=5",
+      "pub_time": "2026-12-24T15:17:28+08:00",
+      "tags": [
+        "評級/目標價"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "2602f0bcb43e35d5",
+      "label": "2454 聯發科",
+      "title": "2454 聯發科 - 12月營收有機會摸1000億嗎 - 股市爆料同學會",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yeTJETW9tM2trdEtaMElxcWNRSXVFVFlQV1NLVmx3SU9MZE9td1hXdE1qWUQ5Y29FM2gxSUUxRUZFcndkZ2NHT0RKOHhlMjhBWW5WSHZBSmg?oc=5",
+      "pub_time": "2026-12-24T11:22:43+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "78dee9847e78df17",
       "label": "2317 鴻海",
@@ -598,58 +651,6 @@
       "pub_time": "2026-12-23T21:01:34+08:00",
       "tags": [
         "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "4c602229a6af1ad8",
-      "label": "總經／出口管制／關稅",
-      "title": "【即時新聞】輝達(NVDA)重挫逾4%領跌晶片股，美AI出口管制法案通過送交川普簽署",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWTgxbkN3TkQzS0lnWXZldjg5YnNUeHZWem1XVVF3TzI0TFVmMktwUEl5cG0tQ2Z0ZUJFeHRIamZ1V01MWmR6cjZiN0VPRXBKdERVWGNVOTdEdjhzOFg1SHo4NTlxR2FZVHhfbUlkQjFpRkJIN0lfMG9yMmZMd3lfQ1lVRU1tSkV0eFAwWC1SckM?oc=5",
-      "pub_time": "2026-12-23T18:48:12+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "d1e1a8d30eb6020c",
-      "label": "總經／出口管制／關稅",
-      "title": "美加嚴晶片出口管制 施振榮：全球AI晶片都要靠台灣",
-      "source": "大紀元",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpamR5VFVEMEdtd0lRb0E0RjFJNDJ2djFHSm9OZ3oyWEFoNHAtdHc0T0JpWFl6M3JoTWlGR1RYcGNWTDV6QU11NE1DSElndUxvaXVoN0w3WmRuVFNSdEpUc2530gFnQVVfeXFMUFVHeEZrQjZrZWdza1cwU2wzRUdudnRzM082WTVWWEd5bVNESWZITnBySHZuWlZ0THZTb3FlT1B5MG9EcjFZZE1OSFZuNGtyLWpoeThvYzN0c3NMb09JZ3VqRERQZjRkMA?oc=5",
-      "pub_time": "2026-12-23T21:06:00+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "fcf14871a085eae8",
-      "label": "2454 聯發科",
-      "title": "【即時新聞】大綜11月自結EPS達2.51元，聯發科訂單挹注營運成長動能強勁",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeEYwUlc4RzdoNC1vc2toa0FPaktEZVZGNExMX0NNeThudV9GOVU4R194dmxDZE14MzhZcWNpVnAxaTZRQ3BuMi1OeEdwempMV0M2UlBVUXZKTllOZzB5NUNfVTZTY0ZYVFFpeFBsZWJRZkoxQXBmTlZmNkxzeGxjYkZZSnNkaEh0Um5rdlViQ1c?oc=5",
-      "pub_time": "2026-12-23T21:04:12+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "23e7db6b859c00b5",
-      "label": "總經／出口管制／關稅",
-      "title": "【即時新聞】輝達(NVDA)受美國晶片出口禁令衝擊大跌4.5%，Intel卻獲中企200億美元AI大單！-川爺講美股",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYkdfTGZOdTFWdmZPYVZtV0p3SlQzT284dmJfNXUzaG1Ib0ZHQWx0LWxTemt2bUloNjFab2x5LXBYVTRLUU15eU9iZ191d0lHSGIzSlN4OThwc29MX3Jwc0xIa1NxZ0c2SDROQUYzVWpfanRKa3B4dkZhRWc5TElEQTVsSQ?oc=5",
-      "pub_time": "2026-12-23T21:02:29+08:00",
-      "tags": [
-        "關稅/監管"
       ],
       "impact": "",
       "summary": ""
