@@ -1,7 +1,46 @@
 {
-  "updated_at": "2026-12-24 21:58 CST",
-  "last_checked_at": "2026-12-24 21:58 CST",
+  "updated_at": "2026-12-24 22:49 CST",
+  "last_checked_at": "2026-12-24 22:49 CST",
   "alerts": [
+    {
+      "id": "9a827941ea5f11dc",
+      "label": "2454 聯發科",
+      "title": "聯發科小金雞達發迎轉機！營收連兩月年增逾5成 光通訊、寬頻雙引擎助攻 | 市場焦點 | 證券",
+      "source": "經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM2JjVDRYWEdfT2hxYmVnU29FMVhYcWVoYmJYT1o0d2lFVEZNb1dHZFhRdkdjOUVHTmpkSm5UNTloY25BR3diUGlpQWlRZC1TQjF3VWlrNHEteG5mRS1ldWpENUN4cU85Tm5ScW1OWm5qSnA3WGFONUxUamREbDFMcnV4OS1RSDRzZ1lUUk1HaGo?oc=5",
+      "pub_time": "2026-12-24T22:21:09+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "109b199865372cd0",
+      "label": "2548 華固",
+      "title": "【華固FY2026 Q3 法說會】央行鬆綁激勵華固2027年推案684億元年增逾3倍 EPS 3.86元創近四年低",
+      "source": "BigGo 財經",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RZDYtMzZZNDlSdzN0cFUzcm51LThjbUdNNTNBa1hGeWQ3VVpGbHVfdTJiTUxhQ3dVRHhRLUljSFVNTGZHbThqX2ZOQ3Y5c3owZHc4bzlvc2VtLU1PbjRYcV9CVk9Vdw?oc=5",
+      "pub_time": "2026-12-24T20:51:43+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "5be44b846cd6ba0b",
+      "label": "總經／出口管制／關稅",
+      "title": "AI 找出 NVIDIA 外流晶片去處 阿里巴巴程式碼洩漏 B300 化名 L20D 規避出口管制",
+      "source": "網路資訊雜誌",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObmRfbXMtWEc5OGNqYU5QRFh2RVRPUGp5Z1d0cjlEaEU4UnJUM2V6R1Nta09DSENJLU14Z3k0Tm5FTnZYN2lLX2E0MG9PU24yRzB1UnB3ZU40dGhTM1A4UlY2SmRPV0RsZnpQaUpmSlBEd0ZRXzhOczdhSVc1SlkzYUFqTTVEWWE4RUh3Tg?oc=5",
+      "pub_time": "2026-12-24T19:06:13+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "5313bee736246139",
       "label": "2317 鴻海",
@@ -612,45 +651,6 @@
       "pub_time": "2026-12-24T09:48:17+08:00",
       "tags": [
         "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "91902ad24a734c36",
-      "label": "2330 台積電",
-      "title": "台股開盤一路狂飆！指數最高攻上3萬8、台積電衝2120元 23檔個股亮燈漲停",
-      "source": "Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNb0hLZ1ZJUGpSU3Z5a2g5QlZfODNyWFlLVE9xUFBTQmg0V0xaWURQeHBLTWdLSDhDVU9YWTVqVnAyMHpaMGRnTUg0WmNvV3FYOG1RVFRlMndoZzFudW1qWm1vWjc1Y01nbFgzX21QeGswcVFjVG1PbnlSaVZaS1AwYU5LWnhFemlOTEI2VTZFeS10Z2RxcjBUSkJpVGczRk44NVE4MmN4LURMOHhRakw5SkhZeWtWemFYMFNXdVExSThFb3k2NEJVbWNUNHFnYzJQUllfaWQxUGZpSDJNUTBldlpGeG4zY3NJLW1XRUdRUTgzc0tSZWZ0Z1d2d045TTdDUS1GNUE0RWE5anh5NUdlaXIxNl9BUzllMlF4NUg0MGRNLTV6ZVhVZjkzNjdCenVFRmdxdnhFLUZ3Y1QxaTJrcmoyMjBFbWNsS3lpRmtqcVJfODhjdHZvWkNURjNfRTBzRGpkMnRBS2ZYNkRnNlcxUEtlSEF2LVZfR3hGaVNiVmFoeWw0d21wN2VPVFMtMzlhMndjbUNsQkNadFlEMEVFeExwUQ?oc=5",
-      "pub_time": "2026-12-24T09:45:44+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "30a9ee1eddcd689f",
-      "label": "總經／出口管制／關稅",
-      "title": "CBS 調查：中企近三年簽逾 5 億美元輝達 AI 晶片合約，未授權 Blackwell Ultra 也流入",
-      "source": "TechNews 科技新報",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMnoyTnZjZUZFdUpvT183OWw1eVJ0c09POG9XQnVKUXF3TVFoZnRkNHdnV19KTHZSZUlLT0duclJqOVAwWHNyNUJSQ1RHT251VjlyX3dGd0t5MzJfOGdKZ2dhT05IVk5LM1FtOE5kRzkzTU9CbGdJcDhhYlhMeUhNSTRtZHBBXy04b2NsS1piRzNQU1JjZDJPR1V4UzlnSUtIMldNUldqbmVSQ3V3MkRpWmNKNWlJcHlDYlpJZnkxREF6QQ?oc=5",
-      "pub_time": "2026-12-24T09:42:17+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "9294bda7bb67b993",
-      "label": "2330 台積電",
-      "title": "台股漲640點！台積電勁揚45元 資安股「3檔」攻漲停",
-      "source": "東森電視",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MRk93ZlRSU3B4dURzcDRwUGIxUDZMamlzSUhmQ2lCdjlFSjRJQURlUldtSTZYYVRmU3RKSVg3OHd5RnlGRzB5UGk4MUFnYmtoVXp3Q3Fn?oc=5",
-      "pub_time": "2026-12-24T09:22:00+08:00",
-      "tags": [
-        "重訊/異動"
       ],
       "impact": "",
       "summary": ""
