@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-24 17:51 CST",
-  "last_checked_at": "2026-12-24 17:51 CST",
+  "updated_at": "2026-12-24 18:53 CST",
+  "last_checked_at": "2026-12-24 18:53 CST",
   "alerts": [
+    {
+      "id": "f398fac8dcb1dea9",
+      "label": "2330 台積電",
+      "title": "【台積電法說】台積電財測狂衝1.24兆，概念股誰先點火？-莫紹晉",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaHl3QlZRVXBWTG1KdzRuRjNuOS1odTd0N0ZqWFNxdVQ3dzJfNDlRb05DZ1I1LUxuZE5WSjUzLTRUcTJTZEVtSzlyb19mYkZqZ2V1RVQ4bExLejdvV3R0Y00tZzI0UzVkTHVsV1gtVGRYNmVJRkpGQ1Mwc1owSVMtQmJZV3B2ZTViSkZQZG5feDVqSVVwVlhCRWZyQmpiaVVUcUZKcS1TczR0NnBRU1VNT3ZSWXVXdklRbnY0aQ?oc=5",
+      "pub_time": "2026-12-24T13:41:00+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "4fd30bd03666e3dc",
       "label": "2330 台積電",
@@ -638,19 +651,6 @@
       "pub_time": "2026-12-24T08:15:00+08:00",
       "tags": [
         "股利/資本"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "e4920d426995f76b",
-      "label": "5388 中磊",
-      "title": "《台北股市》注意股：24日44檔 台光電、中磊、昇達科、全景軟體等",
-      "source": "富聯網",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbDN0N1NGME1FUnYzaHpkUEhNNUNBUDlVbGFuOWhSaU5tbE00c1EyRGU3ckVwZTNyVmdKTkJBVnJ1T2V5aGllMjBJc0F2T0ViOFpQSlN3YmNlai13UFB0M1lSMHhTa093WXhWOVdtOWZ2Nm9aMXZCMmtkT0syQThIQTN4SDRpS3k3?oc=5",
-      "pub_time": "2026-12-24T08:04:00+08:00",
-      "tags": [
-        "重訊/異動"
       ],
       "impact": "",
       "summary": ""
