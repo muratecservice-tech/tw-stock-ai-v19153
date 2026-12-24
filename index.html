@@ -240,12 +240,46 @@
 }
 .v2-toast[hidden] { display: none; }
 </style>
+
+<style id="dsa-decision-styles">
+.dsa-wrap { background:#0f172a; color:#f8fafc; border-radius:16px; padding:18px; margin:12px 0; box-shadow:0 8px 24px rgba(15,23,42,0.18); }
+.dsa-header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; border-bottom:1px solid #1e293b; padding-bottom:12px; margin-bottom:14px; }
+.dsa-title { margin:0; font-size:20px; font-weight:800; color:#ffffff; letter-spacing:0.5px; }
+.dsa-sub { margin:4px 0 0; font-size:12px; color:#94a3b8; }
+.dsa-controls { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+.dsa-pill { background:#1e293b; color:#cbd5e1; border:1px solid #334155; border-radius:999px; padding:5px 12px; font-size:12px; cursor:pointer; }
+.dsa-pill.active { background:#2563eb; color:#ffffff; border-color:#3b82f6; font-weight:700; }
+.dsa-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(290px, 1fr)); gap:12px; }
+.dsa-card { background:#1e293b; border:1px solid #334155; border-radius:12px; padding:14px 16px; transition:transform .15s, border-color .15s; cursor:pointer; }
+.dsa-card:hover { transform:translateY(-2px); border-color:#60a5fa; }
+.dsa-card-top { display:flex; align-items:center; justify-content:space-between; gap:10px; }
+.dsa-left { display:flex; align-items:center; gap:12px; }
+.dsa-dot { width:16px; height:16px; border-radius:50%; flex-shrink:0; }
+.dsa-dot.green { background:#4ade80; box-shadow:0 0 10px rgba(74,222,128,0.6); }
+.dsa-dot.yellow { background:#facc15; box-shadow:0 0 10px rgba(250,204,21,0.5); }
+.dsa-dot.red { background:#f87171; box-shadow:0 0 10px rgba(248,113,113,0.6); }
+.dsa-name { font-size:17px; font-weight:700; color:#ffffff; }
+.dsa-meta { font-size:13px; color:#94a3b8; margin-top:3px; }
+.dsa-price { text-align:right; }
+.dsa-close { font-size:16px; font-weight:700; color:#f8fafc; }
+.dsa-chg { font-size:12px; font-weight:600; margin-top:2px; }
+.dsa-chg.up { color:#f87171; }
+.dsa-chg.down { color:#4ade80; }
+.dsa-detail { margin-top:10px; padding-top:10px; border-top:1px dashed #334155; font-size:12px; color:#cbd5e1; line-height:1.5; display:none; }
+.dsa-card.open .dsa-detail { display:block; }
+.dsa-levels { display:grid; grid-template-columns:repeat(3, 1fr); gap:6px; margin:8px 0; }
+.dsa-lv { background:#0f172a; border-radius:8px; padding:6px 8px; text-align:center; }
+.dsa-lv span { display:block; font-size:10px; color:#94a3b8; }
+.dsa-lv strong { font-size:12px; color:#e2e8f0; }
+.dsa-tag { display:inline-block; font-size:11px; padding:2px 7px; border-radius:999px; background:#334155; color:#facc15; margin:4px 4px 0 0; }
+</style>
+
 </head>
 <body>
 <header class="topbar"><div><div class="eyebrow">PERSONAL STOCK WORKSTATION</div><h1>台股 AI 智慧投資</h1><p id="subtitle">V1.9.17 ECC 籌碼精選版｜已整合 V2.0 指數・籌碼・新聞哨兵・ETF</p></div><button id="installBtn" class="ghost hidden">安裝</button></header>
 <section class="status-strip"><span id="dataStatus">本機資料庫尚未建立</span><span id="todayLabel"></span></section>
 <nav class="tabs" id="tabs">
- <button class="tab active" data-view="home">總覽</button><button class="tab" data-view="market">全市場</button><button class="tab" data-view="entry">進場決策</button><button class="tab" data-view="chart">K線工作台</button><button class="tab" data-view="watchlist">我的追蹤</button><button class="tab" data-view="etf" id="v2EtfTabBtn">ETF 追蹤</button><button class="tab" data-view="backtest">三年回測</button><button class="tab" data-view="more">其他分析</button><button class="tab" data-view="global">美股／產業輪動</button><button class="tab" data-view="settings">設定</button>
+ <button class="tab active" data-view="home">總覽</button><button class="tab" data-view="decision" id="dsaDecisionTabBtn">決策儀表盤</button><button class="tab" data-view="market">全市場</button><button class="tab" data-view="entry">進場決策</button><button class="tab" data-view="chart">K線工作台</button><button class="tab" data-view="watchlist">我的追蹤</button><button class="tab" data-view="etf" id="v2EtfTabBtn">ETF 追蹤</button><button class="tab" data-view="backtest">三年回測</button><button class="tab" data-view="more">其他分析</button><button class="tab" data-view="global">美股／產業輪動</button><button class="tab" data-view="settings">設定</button>
 </nav>
 <main>
 <section class="view active" id="view-home">
@@ -333,6 +367,25 @@
  <div class="card"><div class="section-head"><h3>評分最高的十檔上市股票</h3><span class="muted">依短線評分排序</span></div><div id="homeAlerts" class="empty">同步行情並具備至少65根日K後，這裡會顯示評分前十名。</div></div>
  <div class="card"><h3>資料保存提醒</h3><p class="muted">資料只存在目前手機、目前瀏覽器的 IndexedDB。清除瀏覽資料、移除網站資料或更換手機可能造成資料遺失。請定期使用「匯出完整備份」。</p></div>
 </section>
+
+<section class="view" id="view-decision">
+  <div class="dsa-wrap">
+    <div class="dsa-header">
+      <div>
+        <h2 class="dsa-title">每日股票分析｜決策儀表盤</h2>
+        <div class="dsa-sub" id="dsaDateSub">載入每日決策資料中...</div>
+      </div>
+      <div class="dsa-controls">
+        <button class="dsa-pill active" data-dsa-filter="all">全部標的</button>
+        <button class="dsa-pill" data-dsa-filter="watchlist">核心自選</button>
+        <button class="dsa-pill" data-dsa-filter="buy">買入 / 偏多</button>
+        <button class="dsa-pill" id="dsaExcludeLimitBtn">排除漲停：開</button>
+      </div>
+    </div>
+    <div class="dsa-grid" id="dsaCardGrid"></div>
+  </div>
+</section>
+
 <section class="view" id="view-market">
  <div class="page-title"><span class="pill">SCREENER</span><h2>起漲型短線 TOP 10</h2><p>只分析 TWSE 上市股票；依短線綜合評分顯示前十名。</p></div>
  <div class="grid metrics"><article class="metric"><label>有效分析</label><strong id="sAnalyzed">0</strong></article><article class="metric"><label>低流動性</label><strong id="sLow">0</strong></article><article class="metric"><label>突破觀察</label><strong id="sBreak">0</strong></article><article class="metric"><label>追高警示</label><strong id="sHot">0</strong></article></div>
@@ -1115,4 +1168,116 @@
   loadV2Data(false);
 })();
 </script>
+
+<script id="dsa-decision-script">
+(function () {
+  var dsaState = { signals: [], filter: "all", excludeLimitUp: true, tradeDate: "", regime: "" };
+
+  function renderDsaCards() {
+    var grid = document.getElementById("dsaCardGrid");
+    var sub = document.getElementById("dsaDateSub");
+    if (!grid) return;
+    if (sub) {
+      sub.textContent = (dsaState.tradeDate ? dsaState.tradeDate + " 收盤報告（繁體中文）" : "最新報告")
+        + (dsaState.regime ? " ｜ 大盤盤勢：" + dsaState.regime : "")
+        + " ｜ 點擊卡片展開狙擊價位與摘要";
+    }
+    var list = dsaState.signals.filter(function (s) {
+      if (dsaState.excludeLimitUp && s.is_limit_up) return false;
+      if (dsaState.filter === "watchlist") return !!s.is_watchlist;
+      if (dsaState.filter === "buy") return s.light === "green";
+      return true;
+    });
+    if (!list.length) {
+      grid.innerHTML = '<div style="color:#94a3b8;padding:20px;">目前篩選條件下無符合標的。</div>';
+      return;
+    }
+    grid.innerHTML = list.map(function (s) {
+      var chgNum = Number(s.change_pct || 0);
+      var chgCls = chgNum >= 0 ? "up" : "down";
+      var chgTxt = (chgNum >= 0 ? "+" : "") + chgNum.toFixed(2) + "%";
+      var tags = (s.warnings || []).map(function (w) { return '<span class="dsa-tag">' + w + '</span>'; }).join("");
+      var wlBadge = s.is_watchlist ? '<span class="dsa-tag" style="color:#38bdf8;">核心追蹤</span>' : '';
+      return '<div class="dsa-card" onclick="this.classList.toggle(\'open\')">'
+        + '<div class="dsa-card-top">'
+        +   '<div class="dsa-left">'
+        +     '<div class="dsa-dot ' + (s.light || "yellow") + '"></div>'
+        +     '<div>'
+        +       '<div class="dsa-name">' + s.code + ' ' + s.name + '</div>'
+        +       '<div class="dsa-meta">' + s.signal + ' ｜ 評分 ' + s.score + ' ｜ ' + s.regime + '</div>'
+        +     '</div>'
+        +   '</div>'
+        +   '<div class="dsa-price">'
+        +     '<div class="dsa-close">' + Number(s.close || 0).toFixed(2) + '</div>'
+        +     '<div class="dsa-chg ' + chgCls + '">' + chgTxt + '</div>'
+        +   '</div>'
+        + '</div>'
+        + '<div class="dsa-detail">'
+        +   '<div>' + (s.summary || '') + '</div>'
+        +   '<div class="dsa-levels">'
+        +     '<div class="dsa-lv"><span>參考買入區間</span><strong>' + (s.buy_zone || '-') + '</strong></div>'
+        +     '<div class="dsa-lv"><span>防守止損</span><strong style="color:#4ade80;">' + (s.stop_loss || '-') + '</strong></div>'
+        +     '<div class="dsa-lv"><span>目標價位</span><strong style="color:#f87171;">' + (s.target_price || '-') + '</strong></div>'
+        +   '</div>'
+        +   '<div>' + wlBadge + tags + '</div>'
+        + '</div>'
+        + '</div>';
+    }).join("");
+  }
+
+  function loadDsaSignals() {
+    fetch("data/daily_signals.json?t=" + Date.now())
+      .then(function (r) { if (!r.ok) throw new Error("no daily_signals"); return r.json(); })
+      .then(function (data) {
+        dsaState.tradeDate = data.trade_date || "";
+        dsaState.regime = data.market_regime || "";
+        dsaState.signals = data.signals || [];
+        renderDsaCards();
+      })
+      .catch(function () {
+        // Fallback to ranking.json if daily_signals.json not found
+        fetch("data/ranking.json?t=" + Date.now())
+          .then(function (r) { return r.json(); })
+          .then(function (rk) {
+            dsaState.tradeDate = rk.trade_date || "";
+            dsaState.signals = (rk.top10 || []).map(function (it) {
+              var sc = Math.round((it.short_score || 50) * 0.55 + (it.swing_score || 50) * 0.45);
+              return {
+                code: it.stock_id, name: it.stock_name, close: it.close, change_pct: it.change_pct,
+                score: sc, signal: sc >= 70 ? "買入" : "觀望", light: sc >= 70 ? "green" : "yellow",
+                regime: (it.bias20 || 0) >= 12 ? "高檔過熱" : "震盪",
+                is_limit_up: (it.change_pct || 0) >= 9.5,
+                buy_zone: (it.support20 || "-") + " ~ " + it.close,
+                stop_loss: it.support20 || "-", target_price: it.resistance20 || "-",
+                warnings: it.hot_flags || [], summary: it.breakout || "依據現有 ranking.json 自動轉換。"
+              };
+            });
+            renderDsaCards();
+          });
+      });
+  }
+
+  document.addEventListener("click", function (e) {
+    var fBtn = e.target.closest("[data-dsa-filter]");
+    if (fBtn) {
+      dsaState.filter = fBtn.getAttribute("data-dsa-filter");
+      document.querySelectorAll("[data-dsa-filter]").forEach(function (b) {
+        b.classList.toggle("active", b === fBtn);
+      });
+      renderDsaCards();
+      return;
+    }
+    var exBtn = e.target.closest("#dsaExcludeLimitBtn");
+    if (exBtn) {
+      dsaState.excludeLimitUp = !dsaState.excludeLimitUp;
+      exBtn.textContent = "排除漲停：" + (dsaState.excludeLimitUp ? "開" : "關");
+      exBtn.classList.toggle("active", dsaState.excludeLimitUp);
+      renderDsaCards();
+    }
+  });
+
+  loadDsaSignals();
+})();
+</script>
+
 </body></html>
