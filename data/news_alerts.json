@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-25 19:39 CST",
-  "last_checked_at": "2026-12-25 19:39 CST",
+  "updated_at": "2026-12-25 20:50 CST",
+  "last_checked_at": "2026-12-25 20:50 CST",
   "alerts": [
+    {
+      "id": "ad6b1d7f392f86eb",
+      "label": "總經／出口管制／關稅",
+      "title": "美中科技戰延燒 台灣擬強化高階晶片出口管制",
+      "source": "Rti 中央廣播電臺",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxb0EzX1NwSm0wMUVvMXpKeXV2ZDMtZ2FtLW5PUTRxbTAyeXlTdEMxczlRbFlJQkxjTGxlNkJ3Q0x1MXp6MjRuVW5EVHliNmZ1MkJycW5nYnQ?oc=5",
+      "pub_time": "2026-12-25T19:15:49+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "dac5918243fa55b3",
       "label": "2330 台積電",
@@ -640,19 +653,6 @@
       "pub_time": "2026-12-24T19:06:13+08:00",
       "tags": [
         "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "5313bee736246139",
-      "label": "2317 鴻海",
-      "title": "潛在漲幅高達8成！鴻海通吃各大GPU、ASIC訂單 「最新目標價」曝光",
-      "source": "FTNN 新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4wVEhBVUJaT1haYm1VQXBUamhaZFlUWl8zVUc3bDJmdW81RTFHLXg1TWhTRHJHRWxaMWVPTUE5YzJ5X3lHdmF1anFjbw?oc=5",
-      "pub_time": "2026-12-24T21:45:00+08:00",
-      "tags": [
-        "評級/目標價"
       ],
       "impact": "",
       "summary": ""
