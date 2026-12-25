@@ -1,7 +1,60 @@
 {
-  "updated_at": "2026-12-25 16:08 CST",
-  "last_checked_at": "2026-12-25 16:08 CST",
+  "updated_at": "2026-12-25 17:47 CST",
+  "last_checked_at": "2026-12-25 17:47 CST",
   "alerts": [
+    {
+      "id": "6728d84e21858b49",
+      "label": "2330 台積電",
+      "title": "2330 台積電 - 川普要簽晶片禁令台指期夜盤翻黑台股下周警戒？郭哲榮喊話：... - 股市爆料同學會",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LbDFkLXdFLUtsbHd5VXFMM2UyTGJ5TEQzZEdPa3p5YzBmU25WdmxuS29RRHRBV3czZ21qRW56ZkZJdF9vR0JpeTF4OGI4YUpwZDg0VC1FaUg?oc=5",
+      "pub_time": "2026-12-25T17:01:44+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "c49ff81bd379a549",
+      "label": "總經／出口管制／關稅",
+      "title": "蔡明芳專欄》「出口管制現代化法案」對半導體廠商的影響大",
+      "source": "Rti 中央廣播電臺",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBaWZDNjJTWm5Sd0xWaFg3X2g2U21BNXlfbUFCTE1CdDhFRTFCcXJVMTgxUmlOR2FRczZjdnhScWhOb1pqM0E0SjFKNGNNa1RHQVdvRHFFNEM?oc=5",
+      "pub_time": "2026-12-25T16:21:03+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "e6ece8cbf1f8b9b3",
+      "label": "總經／出口管制／關稅",
+      "title": "輝達(NVDA)出口管制成法律，Blackwell全球銷售空間還有多少？-柏宇 KD 獲利模式",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMUdBWV9Pc1BfSm9fcUVBN1ZTY1ZKejJycS1sY2Q4Tmc2am5LOEhhMFFHbDNuLU4yZE9WV1NRR1VkVjJHQXdDU2N3TkxZcTl0Umk5dG1Db0NIMktTUXFzbU42dGNfd1F5cENtTm9BdmdOeWZHOEZjZ2VmY2Z2WmdyQw?oc=5",
+      "pub_time": "2026-12-25T16:07:03+08:00",
+      "tags": [
+        "財報/營收",
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "3a5060a50c02c54d",
+      "label": "總經／出口管制／關稅",
+      "title": "川普承諾簽AI晶片出口管制法案中國警告將採取反制措施｜20261225 公視午間新聞｜ 公視新聞PNN",
+      "source": "公視新聞",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IV1lYX3dhYUlHYXdta09OeHMyR3pEZy16UnpmckttYS01Y2wwU3NVYVZkN3Z1eHJHOFZFLU1wMUdqTDBNV1lzVDQ0VQ?oc=5",
+      "pub_time": "2026-12-25T14:58:16+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "7b29583340cf69c7",
       "label": "2317 鴻海",
@@ -600,59 +653,6 @@
       "pub_time": "2026-12-24T17:30:24+08:00",
       "tags": [
         "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "2e6f31cc072e0eba",
-      "label": "總經／出口管制／關稅",
-      "title": "〈專文〉輝達暫停出貨、英特爾搶接中國逾200 億美元AI 晶片承諾，白宮與國會出口管制路線分歧浮現？",
-      "source": "Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNNFNYZjM2VEZ4eGViRlBaUThuUmY3dUN0cXBFdTBMZnBoRlBxUVdveHd0WXZOYnlXRUMyNlA3R0JUTW5BU05PYnkwZUZGRU5XYTNEUjAtQjBQajhibkNyQVREOGxteU1QVzJ4b18zUEJJRzN5UWZvcHM2cWZwX0NmV0FJM2lZSmhSTkFaaEpNXzd0ZmZNNTI2d3RrLVFWcmxDSGdGQXpKOUxwd3BJRjVqTFBmZ1hiNnhXbGpKZktPQ2pPNFpSZHowMXJRYklITGNSc3JSSlBGcjYzYk5uX20teUxNR2tHR3hXQVlPV0dGVmQ3elVJU25tLW5IN24wcXBuTURKNkxnOEtDMERmQUpnVTNvTC03cW41TDQtOFFfeGl1V09yVkJOWGZtdFZjLW1BQTBHOWF4UjFSeWxwRUR3cg?oc=5",
-      "pub_time": "2026-12-24T16:14:22+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "d8b946f14283154a",
-      "label": "2330 台積電",
-      "title": "《半導體》台積電116年1月14日召開第四季法說會",
-      "source": "富聯網",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaHlLMGJyc0x4Y29qNXVkX2trTmFEckc5N3U1UkJmNklmS2ZaN2V6dFFlYUJqVWN0X1MySWdZTndBTXZIN3VmM1hPWWlJZmhCT29uMTZPbnVzMlppRlRDWW8zR3JWM29WdjJZWHRta1JqcnpCZjFLcEpLX3oyRmZnQ1VlRFB0Ry1Q?oc=5",
-      "pub_time": "2026-12-24T16:12:00+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "2e587d7b6746e9be",
-      "label": "2330 台積電",
-      "title": "台積電第4季法說會預計1月14日召開",
-      "source": "經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkbkxvMmVxSDBpblUyZzZVTmh5bFlmeG5jUjFqWmVHSmxha0hpUkpvbU5tZk5BcDI2MXJuM1V5Rk1qRF9wdkRPcDlrZ0tsTmYtUk5zZks3Xzh0TmhqTWJXM1BELTZadVoyRDRsWGlPN2VVWVJnZTgwMTln0gFfQVVfeXFMTWNuTjJEZy13VTUtVzNQcDFvTUpaaHZGUXRrUGhBYmh1d1R2TnBVUVZxVmFZbnJyTGxqU1lRVGNKVG10elhHUEw5cHNFQjljZVFwZVZjdTZPSVM4bnZSbW8?oc=5",
-      "pub_time": "2026-12-24T16:09:04+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "e9fe742938f4a59a",
-      "label": "5388 中磊",
-      "title": "【即時新聞】中磊受惠北美網通訂單滿載急出貨，法人上修獲利調高目標價逾三成！",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRWlUX2FHWlZGLVkyYlcyRFdjVG1hcDAxTG01RnFEWTZob1NrRkZvZ1pkVmtGVmtmTldDYmJDNkRjaHg5ZzhvQW1oSkhDN2FCb3M4eTZ4Tnl3b2NWaVlQTWZsRWdVTTZieDNrSkdGVlAzakhybkY1Q3FIa2VGTE9aT1VYMExlcS1CMUhSQ3RRQ04?oc=5",
-      "pub_time": "2026-12-24T15:47:22+08:00",
-      "tags": [
-        "財報/營收",
-        "評級/目標價"
       ],
       "impact": "",
       "summary": ""
