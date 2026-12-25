@@ -1,7 +1,59 @@
 {
-  "updated_at": "2026-12-25 15:01 CST",
-  "last_checked_at": "2026-12-25 15:01 CST",
+  "updated_at": "2026-12-25 16:08 CST",
+  "last_checked_at": "2026-12-25 16:08 CST",
   "alerts": [
+    {
+      "id": "7b29583340cf69c7",
+      "label": "2317 鴻海",
+      "title": "2317 鴻海 - 川普要簽署，AI晶片禁令出口對中國法案。 - 股市爆料同學會",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXbGdvSlQ3ZVpzT0h6d3E0cEw4UTdfa0VMQU5IMVp2YUo1ZUFyNmlfcXZ4Z1lxOXpxbGt5bFNtRWUtUFNVMXFtVUdGNkNsd2ZZTmJ5eVNRT2o?oc=5",
+      "pub_time": "2026-12-25T15:44:56+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "54648e820e6e82fc",
+      "label": "2330 台積電",
+      "title": "木頭姐加碼台積電ADR近2,000萬美元 旗艦基金持股比重已超越輝達",
+      "source": "優分析 UAnalyze",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBReF9EMXB2OTJLV3J4XzNIbzEtWWVtZ0pmSTVFclRPell2RmxtWTRXU1h3Y2RzYzQ0QkJ4aUZEX2xNa084ZmZ2RS12TENGMkdpOFVEMXpR?oc=5",
+      "pub_time": "2026-12-25T15:22:18+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "9ab793aa465f0666",
+      "label": "2330 台積電",
+      "title": "輝達Vera Rubin擬改只租不賣，台積電照樣認列3奈米營收-財經焦點情報站",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOHhYQmlaa28tcXFEWUlMank5WUY0Sjh1WEV4Z2RjdU9ETzlReHc3aHA2cnM4WnVrbGM0dENtQktLY3dIZWp6RXNGZ3lfN1VpWHFmSnVVczU4dmxiUTdmSVB3ODdjYXpsOVdtdHB1dHBWMWZNU1lONzd0ZFc4ZXBISUJR?oc=5",
+      "pub_time": "2026-12-25T15:06:42+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "64b98c492dfe6a6b",
+      "label": "2308 台達電",
+      "title": "AI缺電大戰開打！美國併網等5年、燃料電池3個月就能上線 高力、士電、台達電…法人點名6檔受惠股 它11月營收暴增158.9％",
+      "source": "旺得富理財網",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPakdvczh5RElmbldDek5HNkZGMWJhcDdTRHpMXzBrU1JOZDBVZDRoeTZ2Yl9DYjZVSFpKMWlIY2E4U1ZBSUJXMjJoUDVlVVk5SnNPU2V0Y2huczd0YkJlb1VITW1rSFVCQkE?oc=5",
+      "pub_time": "2026-12-25T15:03:27+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "0143fd35330ee2ae",
       "label": "總經／出口管制／關稅",
@@ -601,58 +653,6 @@
       "tags": [
         "財報/營收",
         "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "2083a3b0501a30a2",
-      "label": "2330 台積電",
-      "title": "台積電、SpaceX成轉型商機！　台中精機曝新興產業營收占6成",
-      "source": "ETtoday財經雲",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TR0ZwZUZlNURVWE41TXhDNmRMSk1SUV9vSU4wSGtJblRubG5PeVBhU0ZZZ3oxMDBYelZwZ2ZfWDAxbXYwOHhDaXFzVzdGWlloNXfSAVBBVV95cUxQbTMtMHh6TkxkbkdmTlNTcmREbFFtb3JDNTRHYm0xNjAxUDB1cUFqZTRXMHZCekd5VmNWNVZZbmtMOHE0SmNKRTZPUGV0Y0V1Qg?oc=5",
-      "pub_time": "2026-12-24T15:27:00+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "1042c52344cec701",
-      "label": "5388 中磊",
-      "title": "中磊逆勢盤中衝破百元大關！投顧目標價從106上修至120元！",
-      "source": "JUKSY 街星",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1pbDhJVjhGN216WFZsV1VNREc0Nm42SE5SYlhWLUdzRzJocWhVVk1aTE9kX2J0T3BobEFQNmpDRGVOZ2ZLTnJ2M2Zhc0s?oc=5",
-      "pub_time": "2026-12-24T15:17:28+08:00",
-      "tags": [
-        "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "2602f0bcb43e35d5",
-      "label": "2454 聯發科",
-      "title": "2454 聯發科 - 12月營收有機會摸1000億嗎 - 股市爆料同學會",
-      "source": "CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yeTJETW9tM2trdEtaMElxcWNRSXVFVFlQV1NLVmx3SU9MZE9td1hXdE1qWUQ5Y29FM2gxSUUxRUZFcndkZ2NHT0RKOHhlMjhBWW5WSHZBSmg?oc=5",
-      "pub_time": "2026-12-24T11:22:43+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "78dee9847e78df17",
-      "label": "2317 鴻海",
-      "title": "鴻海（2317）不怕雲端大廠砍支出？高盛情境估獲利少 8%，還要看費用和現金流",
-      "source": "口袋證券",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Eb1F2Vl9CZTh4c19iOWxad01oN1dnQjMyRjFpZmVCR0dHaERCc05rY2Y0REFzc3k5cS1DOEFpVTRGRWo1RUNTZFRBemxmWUdJa3pqYno4SFJoeEZ5SkttWU1CUHctUQ?oc=5",
-      "pub_time": "2026-12-24T14:54:16+08:00",
-      "tags": [
-        "財報/營收"
       ],
       "impact": "",
       "summary": ""
