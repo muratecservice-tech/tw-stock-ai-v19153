@@ -1,7 +1,33 @@
 {
-  "updated_at": "2026-12-25 20:50 CST",
-  "last_checked_at": "2026-12-25 20:50 CST",
+  "updated_at": "2026-12-25 21:52 CST",
+  "last_checked_at": "2026-12-25 21:52 CST",
   "alerts": [
+    {
+      "id": "cc39db86ae919557",
+      "label": "2308 台達電",
+      "title": "AI搶電帶旺台廠！台達電、士電、華城等6檔超前布局誰更有戲？ 營收、訂單全方面解析",
+      "source": "Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxOQ0F4SkRZR2JFZDZBRjJmcFM3bXNJOFRBaVUwdnNsU0RvbGZTMXgtei13cWJKOEM3LWxsMUE3R0tVSlZhU3M0QTZTZzhHby1JanhVY0VyQ3BlcjFSMkZOb09UN1pyc2VFOGozVHEwNDlHS2lQUnp6bi1udlNPNWpBSE54WWhCRFFjRXNfVWtUYnNTUEExc1R2QXBKWXZtUTBYaE8xYnBPc2ZQelB0dE9IOXlXNHMzSjZ3Xy1XTFR2VXhWQXdCUWJJbTEtdzFnQU14WXRwcGREZHFqRElxTTU1Z2s1V1NlMGpBcHktbWY1Q1pmazk1QmYyZEZZNnQ2eE0tRXNTMmJyVGc1NHhUMGVDWFVzZFpOUTJTaHJjMVZ5NE9uRTBqZy1RWmdnYmozUW9RV2tXVTM4Q2tETjFvWHdZREVqU3hiNkdZOEl0SUlnNzJSSEM5UGFFTW9YMkNPb3JzeWEyU1hHa1ZtMTc3OXlFTGtkZ0xLN0pra3gzX2oyTm50OHFka0VxNXZLanNIY1ZU?oc=5",
+      "pub_time": "2026-12-25T21:45:00+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "2b67a6c2f64b34fa",
+      "label": "2317 鴻海",
+      "title": "AI 伺服器需求若修正，鴻海美國營收風險在哪？",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tUGpseVFyb2xUZGZSSi1FeVREQVpOUWVLUTNkWnRBZTRzZUhGbm9EeTBPNkd4Qk1aNjdQeTZEbjZKRXBHY1dQa2xYbDBaWm9XcXpuUjVXSjFxWDBLQ2M4akdlckxIUkFhS200bEpDX3htMjY3TDh0cVlrdw?oc=5",
+      "pub_time": "2026-12-25T18:47:23+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "ad6b1d7f392f86eb",
       "label": "總經／出口管制／關稅",
@@ -627,32 +653,6 @@
       "pub_time": "2026-12-24T22:21:09+08:00",
       "tags": [
         "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "109b199865372cd0",
-      "label": "2548 華固",
-      "title": "【華固FY2026 Q3 法說會】央行鬆綁激勵華固2027年推案684億元年增逾3倍 EPS 3.86元創近四年低",
-      "source": "BigGo 財經",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RZDYtMzZZNDlSdzN0cFUzcm51LThjbUdNNTNBa1hGeWQ3VVpGbHVfdTJiTUxhQ3dVRHhRLUljSFVNTGZHbThqX2ZOQ3Y5c3owZHc4bzlvc2VtLU1PbjRYcV9CVk9Vdw?oc=5",
-      "pub_time": "2026-12-24T20:51:43+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "5be44b846cd6ba0b",
-      "label": "總經／出口管制／關稅",
-      "title": "AI 找出 NVIDIA 外流晶片去處 阿里巴巴程式碼洩漏 B300 化名 L20D 規避出口管制",
-      "source": "網路資訊雜誌",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObmRfbXMtWEc5OGNqYU5QRFh2RVRPUGp5Z1d0cjlEaEU4UnJUM2V6R1Nta09DSENJLU14Z3k0Tm5FTnZYN2lLX2E0MG9PU24yRzB1UnB3ZU40dGhTM1A4UlY2SmRPV0RsZnpQaUpmSlBEd0ZRXzhOczdhSVc1SlkzYUFqTTVEWWE4RUh3Tg?oc=5",
-      "pub_time": "2026-12-24T19:06:13+08:00",
-      "tags": [
-        "關稅/監管"
       ],
       "impact": "",
       "summary": ""
