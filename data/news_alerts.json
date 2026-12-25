@@ -1,7 +1,33 @@
 {
-  "updated_at": "2026-12-25 12:54 CST",
-  "last_checked_at": "2026-12-25 12:54 CST",
+  "updated_at": "2026-12-25 13:52 CST",
+  "last_checked_at": "2026-12-25 13:52 CST",
   "alerts": [
+    {
+      "id": "7e083eb85a222487",
+      "label": "總經／出口管制／關稅",
+      "title": "ETtoday新聞雲. . 川普證實「很快簽署晶片出口管制法案」　中國揚言反制",
+      "source": "Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNaWtFSEpuSVVJWl91eFhhSG1RZkxkMkxxWXNLbVhhcGlpTklhalRvNENPVVRiQUloQm9lcjFobFNCaVBTd29DbW5XUlRHejhad09kcU5KQjBnTFpHSkhpNHl1X2hKSlZjLXowZFRiWnFLZW0wM0VKVGlrOHhiVDVGaWc4SXNDcG1yLS1vM2pCaUoyODBwb3FjalZvMURfLXZqckUwTWlCWjFORm4wYjFkM2lqcmViUXNsY01NYlkyWkdnWnZsU09EZU5vV3VqUmVPa1Boa085RnhpSDZOd1lKRlloUU1nUS1XTGtKS0NUTWhBNmZOMUFmWFRVNm1lcGh4QjRKYTRnNkMydHN6bVZORXcxY2FHLVFEclFlZzRuVVRUVzdtWno3b3ZvOHNWdzdfbXJYVExtcDJkZnJvTm1XRHJnZG9BSEE2MV9Fem9NeGkxNnRoVGE3Zm9QZUZWLXp5MTVTQnpvTTUtNjNnZGZPOFFLdw?oc=5",
+      "pub_time": "2026-12-25T10:19:13+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "2cb73fc404280e18",
+      "label": "2330 台積電",
+      "title": "《外資買超24-4》台積電(3015)、台灣50(2957)、臺灣中(2902)",
+      "source": "富聯網",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQUdFRDdxaFFGb2VweUtSTDdkXzBQa3lsQzZKSFJWTkVrdFlVWV9LMHlwVnI1cEZvbE1nTVc5S2hhM0tGMDNKTFhNQ1FFaU12U2lRVGZXbVFmUmhoTmtLTXExX2lXZXRyOFBiMVFPaWdRTTkxaGV2WndxNWhlUzVuUE5ZUXhRMUdz?oc=5",
+      "pub_time": "2026-12-25T09:17:00+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "1d3b8eb54abb5e14",
       "label": "2330 台積電",
@@ -625,32 +651,6 @@
       "source": "vocus.cc",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSMGF6RW43cDhRRFFWZkN0Ym9VVkJRb1VGV2Z1OWxodjBxcEo5UmdLdW9KWG5rblliVmpXcTBJcXAwN2pCRUdVWmkwSmhDS1lxbXFfck9kVk92aXBsTFHSAWNBVV95cUxNVDctWlpMdUlRMjFfaUdfMGsybWtoNGNjX2JBYzBFTVNERURfNm1Id09VTFhZNmUtdDdSczE1UlpYRF9xRDBjanQ3VEVtUkRlTUhSU0FUa3hya1hmY1hCNzJIUms?oc=5",
       "pub_time": "2026-12-24T13:53:36+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "38b08294d2010189",
-      "label": "2330 台積電",
-      "title": "2330 台積電 - 台積電營收5年拚3倍 - 股市爆料同學會",
-      "source": "CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9walBraGExWmxBRE1iZzdYY2U4bVhCbm85Z19taFl3NzJVamtyYVlkNlowdHJ2enBDMWZUc3RsVTlnbGoxYzQ0T3N1bjJKbi1JdnFLSUZBM04?oc=5",
-      "pub_time": "2026-12-24T13:50:32+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "d3c745a6d7b34ca4",
-      "label": "2330 台積電",
-      "title": "【即時新聞】美出口管制升級！法人指台積電可望豁免直接責任，留意A16生態系",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaFFpZ3FGXzFrdzRwYTBBS3VHcTZGVFBiNkFQX2I2V0NlZklmWWh4dzlVbVQybjJwMzV3bUxZUFRGN1AtODhzOTBxMVNDaWNkS1Rra3NFWm9OWENrUjdkckJ1ZmV3ZlIxaDNBTFFleUVDQkwwOWpGSVFHWDlVUlc0YlhSeVB2bWxYU2Z2cldaOFhZUDN5dVhxWDBtVUJFLXVBV0F6Uk9FUG9zbmVwZ0hzNE9xZ2c3eG5sZ1pwV2RkdjdnUWRxZjNscGJIVHB2M2FyN3c?oc=5",
-      "pub_time": "2026-12-24T13:44:43+08:00",
       "tags": [
         "關稅/監管"
       ],
