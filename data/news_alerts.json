@@ -1,7 +1,72 @@
 {
-  "updated_at": "2026-12-25 08:57 CST",
-  "last_checked_at": "2026-12-25 08:57 CST",
+  "updated_at": "2026-12-25 09:59 CST",
+  "last_checked_at": "2026-12-25 09:59 CST",
   "alerts": [
+    {
+      "id": "73e87a2dd4a9c404",
+      "label": "總經／出口管制／關稅",
+      "title": "美台聯手追查晶片走私 美超微員工涉轉運輝達禁令晶片至中國",
+      "source": "商傳媒 - SUN MEDIA",
+      "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxNVW9IRFJ2NjcwNDB6ZTFTc2Q3UWwtSWk4aFN3NmZTOC1fRTJneEJ2Rm1wNWpBN0tuN01Ycl93eENaSVlsNUFXaVFsNGU4NC1JR3BKMU9HamhNZVZuWE9zZkx0emtWZE1FQ3JLX3B1T2JScTlCeTNPVWY0VmRTUEZ2Nl94M0tSanNLcTRiTnJ6QkFQM21qRTc3TkJ4X2VZTDNzd21YR3p0RGE4VFdvc0R4cjYtdUt0ZTNxeVpobmdBQ0FEcDRId0VaNWhBWl8zcDM0ZWhQTnl0dFlpUVMtZjZOX2pHdWM5MFk4cmJuV29CZkNueVkzdnF1ZzJld1RDYkhRYTBiUUJnakJ5QlNDUUYtSm4zQk5ucU1hWW5RNHRzdHBqRldiS1lnQVJ1WnpjRGJlM1FJSWI2dF82OVNQWkxZTEd0WU00N1B2Vmhidkw0YnowdFlCaUtDak9leER5N0puZ0JYWWM5UWVtbTRfLXBTNTZzaE9fV3NjbDI2Z1lMU2J3N3o5MUJwZlVVc0dkRk51OW1RYTAyTC1DV2xhNnBDT2t4TjE4OHlBZjBr?oc=5",
+      "pub_time": "2026-12-25T09:52:58+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "3581992f7f4c8044",
+      "label": "2330 台積電",
+      "title": "川普將簽晶片管制法案！美股耶誕夜多收高、費半轉跌 台積電ADR跌0.50%",
+      "source": "Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxNT2FoSHZKM3J5bS1wTjN1cXFYNDRDWUVMRG0wX3lHODh0Zks0VnJENmc5RktabFJvVl9IME9UX0l0Xy1IUExpR0lkTlBLOWpuNlBYMkZPM3lEcDRUUFVVdHRoTGRTSF9ZalpxY0gycDlMaXdOLXpYLW5PaENZNWxTOW12YnFHM1Q4ZE8tUTZJdlVDV1ZfQWNkdTQ0WlRzOHo3M3c0dFB6U2hYOXY0V042Zm5wWjlIX3ZGQ3ZVMW82RlQ0RFhjX1ZVRVRRa3ZWeEVjb2JnWFE0RFBwSUJudmRUV2tMS2JCYUJzdUlwOWY3UzMyWDhMdUtNOUdKSzZMZjJfTzF2ZWg2a0h2b19tWWVQVDRHN3RyNUpRYkw5X0hNbUtDQktsb1lHc3pVTHJJSktBaXY4YXdUZVBDOTY2Y3h2YnBVZE16UzFmRmpYRVFRYU1ieEZwZEJxQTFTUldqSDUxc3AzN2xmQnlUTnJuZWlwTXl4THVqamlDX0w0WmZXOFgyelp5MlFHaXhMclA5MkxtZ04yNUZEbG4?oc=5",
+      "pub_time": "2026-12-25T08:48:09+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "864c13e05c28477e",
+      "label": "總經／出口管制／關稅",
+      "title": "打破沉默 川普表態將簽AI晶片出口管制法案",
+      "source": "台視新聞網",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLQlJ3b1VpM3dyTGpPR0pBQ0JRTFJlT1RIcjZ3bHhET2pOLU5fbWtrUGZSUGFCUVFMU0hUVEY3Zm5LQnR6bzVvd2daVHBnNWpsUnYxSVAxbUV3Ry1nNVRCOHhOM2Q?oc=5",
+      "pub_time": "2026-12-25T07:20:15+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "41035d7bbf8eff3d",
+      "label": "2330 台積電",
+      "title": "美股收盤》川普稱將簽晶片管制法案！費半轉跌 台積電ADR走低",
+      "source": "自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJMEdZbm1wR0pQWjVQSHp0Z1BOWS1zWHhVWnZ4SHU4Ui1oSTVLMHItUUpzSWlTZVdubGxmSE9oczFYMThhdzJHLWdXdHpIc3hLZl9CS0tOZmZPdkxnaC1Z0gFkQVVfeXFMTjhSM0lFOXFtOUg5OXM4NmJSaTVBd0t1cTNveHVyR2ZYZnFLdkd2RGROSFRWRmxsd3VGZlZrVy1hd2QxSy1tcDBxY1pBcGU3d0VYZHBfeHZGMHl6MUh2bFMwRy1uag?oc=5",
+      "pub_time": "2026-12-25T06:01:26+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "28bd1c0a9b753b83",
+      "label": "2330 台積電",
+      "title": "1／14登場！台積電法說3焦點受矚- 財經要聞- 工商時報",
+      "source": "中時新聞網",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LWG1EM1FpdWpjT25WYlJtZWNMYkZlbWc2SFRST3RYYmpVTUh5Ym1EamFobTJZNXhzNXVhOERSRVBLX0NwRjh5Slc4all1T0Q0bWNsam1GWC1vN1JSeEtjTkR6OFUyLTJQSlBR?oc=5",
+      "pub_time": "2026-12-25T04:10:00+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "fd2ab434811bb40d",
       "label": "2330 台積電",
@@ -588,71 +653,6 @@
         "財報/營收",
         "重訊/異動",
         "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "1582c22ac7ec4ef9",
-      "label": "2317 鴻海",
-      "title": "鴻海、廣達、緯創、技嘉…它為何被降評還砍股價？外資獨鍾「這檔」喊到4字頭，最新目標價一次看",
-      "source": "今周刊",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM0xueTI5aFFBNUgzLWIzQzBxQ1pPaDRscTZQRVpsdjZpc1E0MklGejYwNk0tZVFSSTEyMVc5X01yT0xoNllfeHNEMW5kTFZkQlA2bUVmR0xXS3lqVThJX1doX3JNT3ZZM2Q5cC1XOGVsU1pYY0RvOTdWRHVDUHFPag?oc=5",
-      "pub_time": "2026-12-24T11:37:00+08:00",
-      "tags": [
-        "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "65caf423c0b2db91",
-      "label": "2317 鴻海",
-      "title": "CSP資本支出下修也不怕？高盛揭鴻海抗震實力喊出400元目標價- 證券",
-      "source": "工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10QlZMZm9VVUM4RzU3SEZMRDBpUXZwMTVUdHV5ZU1MS09uNFJteVRteFdQclQ1blJPWHE2eGdqYUpHMWt5ZWNQSXJ3M0tfaVJHZ2Jsa2Z3ekhMWXRHWU1j?oc=5",
-      "pub_time": "2026-12-24T11:33:00+08:00",
-      "tags": [
-        "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "fc8ffb558e48f1e2",
-      "label": "2382 廣達",
-      "title": "廣達推Rubin伺服器，明年首季營收續增",
-      "source": "台視全球資訊網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOei15eDF2eGV2WjVVR2hza0VfcU5VNXIzeDlycmRUQkJDMzNGNnBBaWRxTmIxTExrUkhGN1EzRXF5NVE2Wkc4QnN4eEdfSDhwMDJHSEJwX1ZBWUE1U21lVnFiX3BBOTk1NHBxM3BuZ19WaG5wN0p6ZWpWZkxXRXUwUUVNS3dvR0NqYzhSSU1wX3N0UQ?oc=5",
-      "pub_time": "2026-12-24T11:32:13+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "d99abaed1982f6c5",
-      "label": "總經／出口管制／關稅",
-      "title": "「國會史上最全面的一套出口管制法案」過關！美國兩黨擬禁輝達Blackwell晶片銷往中國， 力挺黃仁勳的川普卻可能否決",
-      "source": "風傳媒",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15a3lCaEY2SEVlRmxreUNOWkctdENJa2dkblFtYXBlUVE4Z0FzWlYtbmdfYVZfSy1TeFpERDhTVy01SnJHVUpNMU5TZW1jdw?oc=5",
-      "pub_time": "2026-12-24T11:15:00+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "eb90e5ed07ae33e5",
-      "label": "2454 聯發科",
-      "title": "低軌衛星續揚！「這千金股」飆漲停帶華通衝8%、昇達科攻6% 台光電、金像電、聯發科漲3%",
-      "source": "Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQUjZKY0R3eVI0Y2p0NjRhNUw5TURWeEthRnlvZC1zVGxjRUhSVFNNd1FqMmFpMExxTk5sSkZIX09kWEpqLWRUcHUwb2ZLZGptREpRRV9hYkYwX29jY29jUkFvaHBRdFZxcm5OeE96d0t0OHE3eG9wUDFvalNSckppcVpwaEJJN3JRRWppZWxMN0lnYmEzX19zRGZna2dVWTRfTDU3WDA4ZzgxR3oyMmFiZ3JhQTZCeTZwcmpXMDIwblgzVWFsb2xjVllfMTNsNUlSZFZRRmpoT21SN0c0Ry1CS1E5Q1c5UXR1ZThOS0ZrV0djZUJUU01UQTIzSXVlTGhVbEZORHlMVTlRQUJoeVVPUXhsM3gwRWxLTVg1OXFjZlVvcGNHcURtQkI5eWxNZ0dnTmR5blJsY2l2RUJNcTJGc1g1Qm94SlI0SVlZV21LQTFJNFhaaThCY0JJZFFjT1pJb2pXZm5fRFJYX3JPQU1lX21GR3hzVTVGdHA2TjVkWlFwb1E?oc=5",
-      "pub_time": "2026-12-24T11:02:08+08:00",
-      "tags": [
-        "重訊/異動"
       ],
       "impact": "",
       "summary": ""
