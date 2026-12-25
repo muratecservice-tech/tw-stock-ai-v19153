@@ -1,7 +1,59 @@
 {
-  "updated_at": "2026-12-25 13:52 CST",
-  "last_checked_at": "2026-12-25 13:52 CST",
+  "updated_at": "2026-12-25 15:01 CST",
+  "last_checked_at": "2026-12-25 15:01 CST",
   "alerts": [
+    {
+      "id": "0143fd35330ee2ae",
+      "label": "總經／出口管制／關稅",
+      "title": "30年盟友成輝達晶片走私隱患！紐時爆調查人員曾赴梁見後住家",
+      "source": "自由時報",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FZF9UVGg2cG9URmJURFE0V01kbGlQcEptc1U4cHkxVVM2SVFzcHU2cnFyVTFUQmhxdXFOSVdjdU1DWDc2eXB0NXZ1Sk0ybmpGaUhPNkQ2R2g?oc=5",
+      "pub_time": "2026-12-25T14:44:50+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "051b93eaccdd436d",
+      "label": "總經／出口管制／關稅",
+      "title": "川普承諾簽AI晶片出口管制法案 中國警告將採取反制措施",
+      "source": "公視新聞",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5TVJObERyUUliVm92c2dHR0dxY0duazZiMUUteksza3NTaTVEN2p5VUMyZ2NjclZfTDJXY0hheWlJdkZ0QmNjSldMdXo5dXc?oc=5",
+      "pub_time": "2026-12-25T14:30:16+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "2df03d3ee82c0383",
+      "label": "總經／出口管制／關稅",
+      "title": "川普表態將簽AI晶片出口管制法案，H200銷中要提前多久通知國會？",
+      "source": "maygoddejia.com.tw",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiQ0tJczZkdUdZS0hDcWtJRzIxSzJBQnJWeGZRQi1qczd1VWJZclRCUmlFcF9aamRSdkJkamhYTmpSSURyY254b2VYYUpPelFSWkE5OW9UNEVsQjVIUVVYb1gweFd5R3BTQWc?oc=5",
+      "pub_time": "2026-12-25T14:19:45+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "2e0095980faff4f1",
+      "label": "總經／出口管制／關稅",
+      "title": "【即時新聞】輝達(NVDA)高階晶片受限！川普轉向簽署AI出口禁令，關注後續貿易風險",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQVNvTm02b1FYdk9mXy1vWVczUVhwYnphR2hzb2RxNU1abWZTbmM0T3lTZW9zX0V2X3JXTTA0ajZ0al93dTNrRFdQYWZrQUUwRFFoUUx4aGU2VUdXWG5maTM2THJCR1VMMWphamZiU3lVTmFXNlB0WUJFeXpEZmhkbzlUSGxfd2dzNWdwc3VyVzY?oc=5",
+      "pub_time": "2026-12-25T14:06:55+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "7e083eb85a222487",
       "label": "總經／出口管制／關稅",
@@ -601,58 +653,6 @@
       "pub_time": "2026-12-24T14:54:16+08:00",
       "tags": [
         "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "9fa6378961ab6bbc",
-      "label": "5388 中磊",
-      "title": "中磊（5388）前 11 月營收增 55% 靠什麼？公司稱後量子密碼大量換機還要數年",
-      "source": "口袋證券",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qY3I1Q3VOcngtbzlmMVM2ald1RHo0aDJVbjVBTUNzX1MtbE9IM05JaDFIRlp6MDRaU095TlgzMl9XVjg3czM0X3FISDY0d05KMEU4bkpIOWN3Q2NuLUZReXBpY0l3QQ?oc=5",
-      "pub_time": "2026-12-24T14:54:14+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "75ee4267fbe5e80c",
-      "label": "2330 台積電",
-      "title": "晶圓代工2.0營收年增32% 台積電囊括43%、獨佔高價值訂單",
-      "source": "DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16c21GaWhpc3BMNG1CS2J1MjE0RC1KakswQThJOUlDT2F5c0Q2NTBGWTVtOXVJcG9HVnYyNzFzR2stODY1cFU5UTNkNWhKekZIcktCbEVaUVdySXl5dERndEVpM1FQQmt0dmZN?oc=5",
-      "pub_time": "2026-12-24T14:36:00+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "a26ff6027cb18342",
-      "label": "2330 台積電",
-      "title": "台灣股市：台積電領漲大盤收升逾2%，Nvidia走高且中美貿易戰暫時休兵",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kNEhJZ1NldHk2MDhGSXM3dzRBOUxQbktIbl9yRFozQ2plWGR3TTZiaU5rekhaeHpWRmRoOTZoQU03WEVGNEd4UkNreDczblVhVkk5SWhuNlI5Sk9wdVlldEpWMExXLS13U3FTNl9QN2t6emxzS040?oc=5",
-      "pub_time": "2026-12-24T14:24:13+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "c1f48b08379b6d69",
-      "label": "總經／出口管制／關稅",
-      "title": "川普面臨美中科技戰兩難！美國出口管制法案過關，台灣半導體產業將迎來轉折？",
-      "source": "vocus.cc",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSMGF6RW43cDhRRFFWZkN0Ym9VVkJRb1VGV2Z1OWxodjBxcEo5UmdLdW9KWG5rblliVmpXcTBJcXAwN2pCRUdVWmkwSmhDS1lxbXFfck9kVk92aXBsTFHSAWNBVV95cUxNVDctWlpMdUlRMjFfaUdfMGsybWtoNGNjX2JBYzBFTVNERURfNm1Id09VTFhZNmUtdDdSczE1UlpYRF9xRDBjanQ3VEVtUkRlTUhSU0FUa3hya1hmY1hCNzJIUms?oc=5",
-      "pub_time": "2026-12-24T13:53:36+08:00",
-      "tags": [
-        "關稅/監管"
       ],
       "impact": "",
       "summary": ""
