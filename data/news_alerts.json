@@ -1,7 +1,59 @@
 {
-  "updated_at": "2026-12-25 18:44 CST",
-  "last_checked_at": "2026-12-25 18:44 CST",
+  "updated_at": "2026-12-25 19:39 CST",
+  "last_checked_at": "2026-12-25 19:39 CST",
   "alerts": [
+    {
+      "id": "dac5918243fa55b3",
+      "label": "2330 台積電",
+      "title": "關稅底定 台積電帶供應鏈赴美 工具機與機械大廠全看好北美市場",
+      "source": "中時新聞網",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5T2p5RTkweDlEc21FNzlrdXdqRnQzRUZNUjNydFpXY3B2eUtkTHBFa0pRV2VSbXNEZlo4RXVTRHAxVjV4U21mU3Z0OVdXcDRCaGl3aGZWS1padDJrbXkwVEtzU1c4VGxtTnNWMmlB?oc=5",
+      "pub_time": "2026-12-25T19:18:38+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "8c1df0e488c21b69",
+      "label": "總經／出口管制／關稅",
+      "title": "輝達高階晶片疑流向中國引關切 華府擴大審查出口管制機制",
+      "source": "商傳媒 - SUN MEDIA",
+      "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxPNFdTR0g5dnJSM2RSdGt3bEp4TEhGQzdpWm5fbzNiNFNIdzdtZU0tdF84RG9GMXk0ejQ3NDZkUXppU3FmNkJrZllvOGtUMzR2NmRVb0Q4ZDczUWgxSTZlaFJ4TFNEanl6Z3FWdHE0ZkhZN3YxWlc2dTZzZDVxSENuWFU3cUgwZ0YwVl9senRGVGRwb2pkeVVTSFAyem9FcjJWbldCRzZrLWxQYlFzTFZET29VaVVRZ05KOW5SdktoUVhCZ3Bqc2hnVmhpV1dHRXNjZGo5X1FvaEFvNjZDbmFMYWxXaW9XcVBXbnI0TWFxaXFnM0pNZFpMOGE0MlZDOFR5T1BwQ256bnJJRWRnTTFFTWNUenkyTkZocWU2dWdVMEpOSG5DOU0zRGNucmVMV3UzdUpuYXVNcEJPTllYUDg4ZTRxSERxbnBoZVBxaHE2THlPeFZ2Z2xKbUhKUDVBdVU1cV91S0Y4NFhIaV92UjFYdHlMbW9OUVIwVTRaVGtSRG5UWS1TeGNuWktzVXRRX0RyUzBsVGM2aE1DTEVIWGhibHM4dDlpRDVkS3NoSw?oc=5",
+      "pub_time": "2026-12-25T19:14:10+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "43f5df3c4abc28ca",
+      "label": "總經／出口管制／關稅",
+      "title": "美國國會通過《現代化出口管制法案》，輝達今年以來股價跌幅達23%-財經焦點情報站",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVV9fdUc0NnNNelBwdi1WM3AwQi0wbFhLZTdjd1pQX016SW0yVWNJMUh6ME43VjQ3TEhtcUtlenVYLWN6NWFWOFA2UTBnaGNuQ0oxRFpVRC1jeGdWNFdTQzE4NDFQTm92RWZ6LTJmakpkcUQ3b0FKWFpnR3VCTFhyVnZB?oc=5",
+      "pub_time": "2026-12-25T19:06:57+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "5a81756bf32e9950",
+      "label": "2330 台積電",
+      "title": "聯發科逆襲、台積電失靈！AI大單點火股價 權王財報創高卻被倒貨",
+      "source": "聚財網",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9iM3RPb3NyQ0ZnTm9OQXhtZzQ5MElCdHVTNF9PbU9CNWNEc1JOTG1RZW1RRm9nb2t1WTlkMWNVRVYzT0NZY0RpNlRMSU0?oc=5",
+      "pub_time": "2026-12-25T16:58:23+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "f13f817a949260ff",
       "label": "總經／出口管制／關稅",
@@ -601,58 +653,6 @@
       "pub_time": "2026-12-24T21:45:00+08:00",
       "tags": [
         "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "5df823ec13650f72",
-      "label": "總經／出口管制／關稅",
-      "title": "黃仁勳回鍋、出口管制逼近，輝達成立緊急接班團隊",
-      "source": "BigGo 財經",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBPU1dpWU10V0tfSGVfd0VEbDFuMnQ3Q0RHb3o4cUpYZlM3OG8zd1p3V2xhZXJkLVdLRHBfQjNqa2plTjlfNG9XS21ZUE9vNG1xRnl0QUZtVkZJNXpCSG0wZUpaMWtJVHZqeEF3dUJCX0xkS2g1OFRxQlVR?oc=5",
-      "pub_time": "2026-12-24T19:00:38+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "38b315edaf429b53",
-      "label": "2454 聯發科",
-      "title": "聯發科蔡力行獲《經濟學人》肯定，市值突破2,000億美元！轉型績效顯現，2027年AI ASIC營收目標160億美元| 魏鑫陽 | 財經",
-      "source": "風傳媒",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43S1IxMTlGSFlmN2h6eVJHaE1TVEItZmhwUW5Ob2t6TE42c3ZzUFpZMzJWSzlJOW00S19qYzNMMzdLZUhwc2cyZTg5bjRiUQ?oc=5",
-      "pub_time": "2026-12-24T20:43:00+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "e5e684e4f4aaa9e6",
-      "label": "2548 華固",
-      "title": "華固 2026-12-24 法說會",
-      "source": "BigGo 財經",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTWpNQlE5bEU5VHV2WmVtTUtTZkVLOGZsb3djZ3FsLURBdG5uQWF0bTVzRlZhNklDLXB3VFpvZ0llR2RGaklsMmltaHhzS0JZTEpIZmctTmtSaEZSSTFQWVJWMzNNSlBxdndmSUxoQ0wtblNQOTBiel9fRXZlTXFZb3lwWEw?oc=5",
-      "pub_time": "2026-12-24T19:58:43+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "4ffd209f2ae0a4f8",
-      "label": "總經／出口管制／關稅",
-      "title": "美國擴大晶片出口管制輝達中國業務添變數| 國際",
-      "source": "中央社 CNA",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtSS1RclZqdng1MzJRZUFEb29MNjlSLWlpREo4aTByWXpMRThUdm80WHplTW9lMl9ZNW9jNFVSUFUtNWdnRGZYUk5oYkpKXzNLX1hwQkRJSzNCQjJReDZF?oc=5",
-      "pub_time": "2026-12-24T18:06:00+08:00",
-      "tags": [
-        "關稅/監管"
       ],
       "impact": "",
       "summary": ""
