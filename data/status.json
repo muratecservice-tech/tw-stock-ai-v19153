@@ -2,7 +2,7 @@
   "version": "1.9.11",
   "source": "TWSE OpenAPI STOCK_DAY_ALL + TWSE RWD MI_INDEX (same-date verified)",
   "trade_date": "2026-12-24",
-  "updated_at": "2026-12-25T08:25:44.351221+00:00",
+  "updated_at": "2026-12-25T09:14:27.438609+00:00",
   "count": 1097,
   "validation": {
     "mode": "same_date_cross_check",
