@@ -3,10 +3,10 @@
   "source": "Yahoo Finance chart endpoint (unofficial/free)",
   "trade_date": "2026-12-24",
   "trade_date_basis": "Most common date among major US equity indices",
-  "updated_at": "2026-12-25T22:57:20+00:00",
+  "updated_at": "2026-12-26T22:56:22+00:00",
   "freshness": {
-    "age_calendar_days": 1,
-    "label": "最新可用收盤",
+    "age_calendar_days": 2,
+    "label": "可能延遲",
     "core_index_date_agreement": "4/4",
     "core_index_dates_consistent": true
   },
