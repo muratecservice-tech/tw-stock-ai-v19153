@@ -1,7 +1,34 @@
 {
-  "updated_at": "2026-12-28 22:03 CST",
-  "last_checked_at": "2026-12-28 22:03 CST",
+  "updated_at": "2026-12-28 22:56 CST",
+  "last_checked_at": "2026-12-28 22:56 CST",
   "alerts": [
+    {
+      "id": "f93c59a5cbcae7dd",
+      "label": "2330 台積電",
+      "title": "無懼AI雜音！美系外資力挺台積電 目標價上看3500元、ADR跟漲40美元",
+      "source": "FTNN 新聞網",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1PVUZmWlN5MzIweHhFZUxZOGhQbVlwM2g4REtEUkVNUk5xS1dZeEliRkI5cFFsVWJHZzVva3IyOF9OeXRqSXJmZm55TQ?oc=5",
+      "pub_time": "2026-12-28T22:45:00+08:00",
+      "tags": [
+        "評級/目標價",
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "91c5d0951ffe81ce",
+      "label": "2330 台積電",
+      "title": "美股開盤／4大指數全倒！台積電ADR挫1.3%、台指期夜盤跌出38K",
+      "source": "Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQQ2dPRHBKT2IwVlh4WW4xZ2NGbzRyV0xRZC1nVEg4TmFOU2psRzYtVnlkb1RXUjZOQW4zX1g0UWdqZV9DQVNjWWg3WEVmUWFPWmt5YklLRHRaOFNzWXZBZHRZME5wM1FLNlhJU0FWYzA3bFo3SFNlWXlRSENuUWVrcFFuYTVLdzdsSmtpaFBTekczaXp6elFmOGlqVDk1UE5tampWRFdMWVNLcE5DbHFyTkg2cC1aV3ZoNmhZRG5CLW9nd3hwU0NKbXBseWxNajZKY1I1T2F4aVBkaUhiRkp1UlhjbEVKcTVBODlxUDFCTDRvck82Q24yN3BXeFZOTVNwSllLWm9DZDYtNHBwMXBsTTJLNUt0eXE0SGEtUkQzUGNtTVZROVV2TVpoZEdzTGhVN0loSFd4QWpwRTM1dkFuYWxHQ1k0UjRJeUFkNWxQMmRyWDBr?oc=5",
+      "pub_time": "2026-12-28T22:43:00+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "b34bc3ad474ee661",
       "label": "總經／出口管制／關稅",
@@ -625,32 +652,6 @@
       "pub_time": "2026-12-25T16:58:23+08:00",
       "tags": [
         "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "f13f817a949260ff",
-      "label": "總經／出口管制／關稅",
-      "title": "TWA00 加權指數- 美晶片禁令掀供應鏈洗牌！輝達大單與台廠動向- 股市爆料同學會",
-      "source": "CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42UzZmWGlOOEZmbVFWSjIxc1hHYWFYZUYxMDdROW50ZFJqT0Z4REgzS0MtNXpyLUNLWkVOQzBuYWRVbDFiOW8zZVk1R2tWNkJLNVpmbXFubjk?oc=5",
-      "pub_time": "2026-12-25T18:32:02+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "552c71a03fbb0193",
-      "label": "2330 台積電",
-      "title": "女股神12月兩度加碼＋外資調高目標價台積電後市看俏- 國際",
-      "source": "工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14c2xFZ0dTTGdnYW50cXowQjNMbS1fYlg3TFdUcjlmeFlNNzAySVNuSFpQWkhLTERIQ3FnbTJIQkZnNGU5YnR1akkwTVZlcGNXeUl2NE9kUnJaUlIySjI0?oc=5",
-      "pub_time": "2026-12-25T18:10:00+08:00",
-      "tags": [
-        "評級/目標價"
       ],
       "impact": "",
       "summary": ""
