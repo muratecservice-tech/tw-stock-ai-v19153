@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-28 16:59 CST",
-  "last_checked_at": "2026-12-28 16:59 CST",
+  "updated_at": "2026-12-28 17:58 CST",
+  "last_checked_at": "2026-12-28 17:58 CST",
   "alerts": [
+    {
+      "id": "f7ba1704f33dd4d0",
+      "label": "2330 台積電",
+      "title": "女股神才砸近2千萬美元！台積電再獲高盛上調目標價3500元湧376億奪成交王「這檔載板廠」停工逾2月正式復工也入榜",
+      "source": "Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMihwVBVV95cUxNM0VpODJMOW9yd2NjZzVUMllxUnZyM1AxS2NRNFRVTW1nMjU2ZG0tV1kzRlJBVjVSRlhiSk40SWhueFVkRkZFLTh5TWtRWTBXS2lVV3BSWFRiODc3dl9ETUxEX0ZTN2NDSmJ0dUtjUi1ZY2ZJRC1aUmc5eWI1N0JxMHBlYzEzOXp2ajQ0YkRIQU9KajA1N0VlNlNSa2RUVS1jN2U5VFNVY3BleHA1NDNFTnMzMjBRdklXSU9Ec0w1ZEE3QlNMMzh1NTU5allKdlRFX3pPTi1EWWdSTjBjejEtSnFYOGxHME5ZcGNuQTBhSmRDX0NlakkxdER3a293X3g3QWc2T1ZMb1pzUkFOWGZpZlVIaHlzczFuU1hFX1g1bklMeGZUSG1XVWxWZGhEMEdIc1NrUFF6ODN4bzJVelFLUnNSUnB0a2tsaUtJSFlzcmRLUUhNaGU2SGd0UnJ2SjBjVTYzRENHbFlVRHRmUEFlVzl1cG04d1BiYkk4bDVZQXp1UENJWEJFQVlpV194VVc0X3VrUmFfSVVxXzFrYWVXckZfYzE2ZlNJYXJoUC0zTEQtaXJKemlSUnVZOG5oNHhhNVloVDgxbUFUNktkR3lDZUVKWkc2MERKZENTOVRPSDVHU1ZvbjVLWjRMdWVoRk55ZGRzODVqYVFSVV84UDBCbEs4OGxNS091VUN4T09PRm90N25SV0d1N205Q0RHazJLb2FUcWVOT0hxcmRyZ2NqbU5KSkloSVM2V25FTGc0a3Q2MUVkUkVuRmxKYkdCX2ZZZ19hWkZrNlRHRWxxTi12X0RSR25mY0xsUEhZcmNiQ0tNb29XUnVfd1VaMVdkWU1jZk9ZSjRoZw?oc=5",
+      "pub_time": "2026-12-28T17:50:00+08:00",
+      "tags": [
+        "重訊/異動",
+        "評級/目標價"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "3e59f6c1d6d39d80",
       "label": "總經／出口管制／關稅",
@@ -638,19 +652,6 @@
       "pub_time": "2026-12-25T15:44:56+08:00",
       "tags": [
         "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "54648e820e6e82fc",
-      "label": "2330 台積電",
-      "title": "木頭姐加碼台積電ADR近2,000萬美元 旗艦基金持股比重已超越輝達",
-      "source": "優分析 UAnalyze",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBReF9EMXB2OTJLV3J4XzNIbzEtWWVtZ0pmSTVFclRPell2RmxtWTRXU1h3Y2RzYzQ0QkJ4aUZEX2xNa084ZmZ2RS12TENGMkdpOFVEMXpR?oc=5",
-      "pub_time": "2026-12-25T15:22:18+08:00",
-      "tags": [
-        "股利/資本"
       ],
       "impact": "",
       "summary": ""
