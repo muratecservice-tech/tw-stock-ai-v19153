@@ -1,7 +1,47 @@
 {
-  "updated_at": "2026-12-28 15:22 CST",
-  "last_checked_at": "2026-12-28 15:22 CST",
+  "updated_at": "2026-12-28 16:59 CST",
+  "last_checked_at": "2026-12-28 16:59 CST",
   "alerts": [
+    {
+      "id": "3e59f6c1d6d39d80",
+      "label": "總經／出口管制／關稅",
+      "title": "川普稱晶片出口管制將致中國侵台 外交部駁斥不實言論 | 民視新聞網",
+      "source": "LINE TODAY",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nVlZmQnlFS1pQUHdQOEp3a2ViVUtCMFZmaHp5Q1ZXckgyTXRwMnVrQWZqUVAzY1RYWlBtOGdpMzg5SDZ1bVpGaFNxTkQ5VDJlSGpidFdEUlFaUW9ON0hGUFM3TTdNSVZpYWZfc0MxOGE?oc=5",
+      "pub_time": "2026-12-28T13:04:37+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "83ffaa9e947cfd39",
+      "label": "2330 台積電",
+      "title": "2330 台積電 - 高盛調高台積電目標價至3500元看好ADR上漲空間達120% - 股市爆料同學會",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PMmI4TDdid1EwQTMxYXdPTjVWYjJEUTg2Mlp4bXZXNzFvOXBQbnZzeExQeW5VUHJybExiaG5mSVUwcjY0bi1fMElfNm15QU9nWVItMGZvb2I?oc=5",
+      "pub_time": "2026-12-28T11:59:58+08:00",
+      "tags": [
+        "評級/目標價",
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "9c213c64d2a5c8b2",
+      "label": "5388 中磊",
+      "title": "中磊（5388）近五日飆漲逾40%，2027目標價上看127元！現在還能追嗎？",
+      "source": "TOP1markets",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWlRsT25UVFU4b0ZVWEpDYTVBTHlKeExjWklaelBfa2pwQkZMdzVKYUJFYmJIVlh1Znh1bHdEb1M1M3Iyb0x1UDhoMWVsRU1KQmV0UVktcmpuUVdpbWRjWW5UTXk4MXV6T2xVUGpXTW5pOFRSV2wxcGFIYTlfdkxvSHhIcVV6MmtGSGpqZFV2enEyZGQ1SzFCR2k0VWsyelE?oc=5",
+      "pub_time": "2026-12-28T11:48:00+08:00",
+      "tags": [
+        "評級/目標價"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "e59b1f23ac9cdc4b",
       "label": "2330 台積電",
@@ -611,45 +651,6 @@
       "pub_time": "2026-12-25T15:22:18+08:00",
       "tags": [
         "股利/資本"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "9ab793aa465f0666",
-      "label": "2330 台積電",
-      "title": "輝達Vera Rubin擬改只租不賣，台積電照樣認列3奈米營收-財經焦點情報站",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOHhYQmlaa28tcXFEWUlMank5WUY0Sjh1WEV4Z2RjdU9ETzlReHc3aHA2cnM4WnVrbGM0dENtQktLY3dIZWp6RXNGZ3lfN1VpWHFmSnVVczU4dmxiUTdmSVB3ODdjYXpsOVdtdHB1dHBWMWZNU1lONzd0ZFc4ZXBISUJR?oc=5",
-      "pub_time": "2026-12-25T15:06:42+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "64b98c492dfe6a6b",
-      "label": "2308 台達電",
-      "title": "AI缺電大戰開打！美國併網等5年、燃料電池3個月就能上線 高力、士電、台達電…法人點名6檔受惠股 它11月營收暴增158.9％",
-      "source": "旺得富理財網",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPakdvczh5RElmbldDek5HNkZGMWJhcDdTRHpMXzBrU1JOZDBVZDRoeTZ2Yl9DYjZVSFpKMWlIY2E4U1ZBSUJXMjJoUDVlVVk5SnNPU2V0Y2huczd0YkJlb1VITW1rSFVCQkE?oc=5",
-      "pub_time": "2026-12-25T15:03:27+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "0143fd35330ee2ae",
-      "label": "總經／出口管制／關稅",
-      "title": "30年盟友成輝達晶片走私隱患！紐時爆調查人員曾赴梁見後住家",
-      "source": "自由時報",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FZF9UVGg2cG9URmJURFE0V01kbGlQcEptc1U4cHkxVVM2SVFzcHU2cnFyVTFUQmhxdXFOSVdjdU1DWDc2eXB0NXZ1Sk0ybmpGaUhPNkQ2R2g?oc=5",
-      "pub_time": "2026-12-25T14:44:50+08:00",
-      "tags": [
-        "關稅/監管"
       ],
       "impact": "",
       "summary": ""
