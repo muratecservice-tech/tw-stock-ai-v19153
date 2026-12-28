@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-28 19:48 CST",
-  "last_checked_at": "2026-12-28 20:55 CST",
+  "updated_at": "2026-12-28 22:03 CST",
+  "last_checked_at": "2026-12-28 22:03 CST",
   "alerts": [
+    {
+      "id": "b34bc3ad474ee661",
+      "label": "總經／出口管制／關稅",
+      "title": "【即時新聞】美國擴大晶片出口管制恐引發台海衝突，輝達(NVDA)等半導體類股盤前走跌-川爺講美股",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQckUxVW1ER3RxQWwxVVVfQ0VITm1MN1UxU18xd3dOZzhwSm85UTBSNEV0bUNuTjFNTjZUTnZiQUJMUWdoTXhzRDB1RFpWMFExWEdmcmMtSFM5ZnFrNzdyM2NqSFBWekpvMDZ2d21lZDBjbWVRcTFSZGFFQVNtODVrMVZ0Yw?oc=5",
+      "pub_time": "2026-12-28T21:52:38+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "34b0e9eb29968180",
       "label": "總經／出口管制／關稅",
@@ -638,19 +651,6 @@
       "pub_time": "2026-12-25T18:10:00+08:00",
       "tags": [
         "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "c6bf0f57d06d76ef",
-      "label": "2330 台積電",
-      "title": "台積電第四季法說訂1月14日 同場公布2027年首季展望",
-      "source": "鉅聞天下",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIbEtVMmgxNTd0LUNDd0tfVTBRdEdhamJEREZHOWlNQklMVmcwZ0tUTnYyeC1lTnlRX3d3QThJVW5Da1NTb1o2cUp0cVM4b05pbzZ1Yzh1d0dESk5wbFE?oc=5",
-      "pub_time": "2026-12-25T18:00:00+08:00",
-      "tags": [
-        "財報/營收"
       ],
       "impact": "",
       "summary": ""
