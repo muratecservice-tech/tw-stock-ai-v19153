@@ -1,7 +1,46 @@
 {
-  "updated_at": "2026-12-28 22:56 CST",
-  "last_checked_at": "2026-12-28 22:56 CST",
+  "updated_at": "2026-12-28 23:49 CST",
+  "last_checked_at": "2026-12-28 23:49 CST",
   "alerts": [
+    {
+      "id": "bc9ceb41715ccbb7",
+      "label": "總經／出口管制／關稅",
+      "title": "【即時新聞】川普未否決出口管制致輝達(NVDA)跌2%，地緣風險夾擊美股年底行情",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZEQ1bmtrQUtPZjNBdlhUT0JnNzNDVVBkWHh6QUJPUW8wVXNEc3lkczZjVHBhVXlQWEE3N2dvbXpoR0w3N21VR0RId3ZReHpaSHlRb2I3V1RqRmNaN2JiWnIxZUhYMzQwc05VMG1VTHFaeTRxR3FvS1AwZTZtVEk1RzZfeUREelRFTDZkUVJ5OC0?oc=5",
+      "pub_time": "2026-12-28T23:12:05+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "0914a0bec9ae2d73",
+      "label": "總經／出口管制／關稅",
+      "title": "美空襲古巴加劇地緣緊張 全球股市重挫晶片禁令添憂",
+      "source": "民視財經網",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85RXZqUm92YWY2dm11RmVFQzFHUy1BMHpvRTBKa083M2pycGZ1SnV6a1cwblk5eERqbTNyRkhfVlVhajhPUnRmN3R5ZlVsckF2XzVvTXUzMjdvT3BSTFh5WVZDNHotdw?oc=5",
+      "pub_time": "2026-12-28T23:06:04+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "80c327759e84892f",
+      "label": "2330 台積電",
+      "title": "快訊／美軍空襲古巴震撼美股！四大指數全開黑「費半跌1%、輝達挫2%」 台積電ADR、聯電ADR齊跌",
+      "source": "Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOQjFqWU5PNE1vOVlIdkJ5SFJaWmdibG5Ed255RmZZUFFQRTZZS0R6ZDlFal9XZzlfVzhOdmsyMXJ1MGdLT3YzcVF6UElpeVhXRnB4OUIwaklvNE1pa01NZ1JGVzRvcGhFYmF2N3pycGZ2dkwzYVJfOUc2eDNrcnFKQ2Y3N1VnakFTLWZETC1FdlB6LUVSRU4zUE5DRHRYMXpsdTRyemdOd3R3YmpmMm13RmRBd2lEdFNnVnNBanBGVzJFcmpLOHRBUUhZck5VX2p0aXBDSXpfRFZrT0RpdDZ5X0N3MDhMSjFCWGcwMTdIZ0FrQXZOWExBbk9XdzdQalFOUmxYZVpUSW5zMkJmWHUwNnRMS1o1RGhMTVFxZ1RfNzNuY2JKU0MtenF4d1V1MHlGNnZGMTJyY3JJS3VzUnlRN2RMaUFydVc3dTl1dHU0UW1MTDM3VGxaZmZpczNwb0dRbzYzR1VsRjdJWnFmYTdYRy1VQUplLVgyTjBzYjdnRkVxQlVFSm9BY1FXLUNKeFU?oc=5",
+      "pub_time": "2026-12-28T22:51:00+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "f93c59a5cbcae7dd",
       "label": "2330 台積電",
@@ -613,45 +652,6 @@
       "pub_time": "2026-12-25T19:18:38+08:00",
       "tags": [
         "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "8c1df0e488c21b69",
-      "label": "總經／出口管制／關稅",
-      "title": "輝達高階晶片疑流向中國引關切 華府擴大審查出口管制機制",
-      "source": "商傳媒 - SUN MEDIA",
-      "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxPNFdTR0g5dnJSM2RSdGt3bEp4TEhGQzdpWm5fbzNiNFNIdzdtZU0tdF84RG9GMXk0ejQ3NDZkUXppU3FmNkJrZllvOGtUMzR2NmRVb0Q4ZDczUWgxSTZlaFJ4TFNEanl6Z3FWdHE0ZkhZN3YxWlc2dTZzZDVxSENuWFU3cUgwZ0YwVl9senRGVGRwb2pkeVVTSFAyem9FcjJWbldCRzZrLWxQYlFzTFZET29VaVVRZ05KOW5SdktoUVhCZ3Bqc2hnVmhpV1dHRXNjZGo5X1FvaEFvNjZDbmFMYWxXaW9XcVBXbnI0TWFxaXFnM0pNZFpMOGE0MlZDOFR5T1BwQ256bnJJRWRnTTFFTWNUenkyTkZocWU2dWdVMEpOSG5DOU0zRGNucmVMV3UzdUpuYXVNcEJPTllYUDg4ZTRxSERxbnBoZVBxaHE2THlPeFZ2Z2xKbUhKUDVBdVU1cV91S0Y4NFhIaV92UjFYdHlMbW9OUVIwVTRaVGtSRG5UWS1TeGNuWktzVXRRX0RyUzBsVGM2aE1DTEVIWGhibHM4dDlpRDVkS3NoSw?oc=5",
-      "pub_time": "2026-12-25T19:14:10+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "43f5df3c4abc28ca",
-      "label": "總經／出口管制／關稅",
-      "title": "美國國會通過《現代化出口管制法案》，輝達今年以來股價跌幅達23%-財經焦點情報站",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVV9fdUc0NnNNelBwdi1WM3AwQi0wbFhLZTdjd1pQX016SW0yVWNJMUh6ME43VjQ3TEhtcUtlenVYLWN6NWFWOFA2UTBnaGNuQ0oxRFpVRC1jeGdWNFdTQzE4NDFQTm92RWZ6LTJmakpkcUQ3b0FKWFpnR3VCTFhyVnZB?oc=5",
-      "pub_time": "2026-12-25T19:06:57+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "5a81756bf32e9950",
-      "label": "2330 台積電",
-      "title": "聯發科逆襲、台積電失靈！AI大單點火股價 權王財報創高卻被倒貨",
-      "source": "聚財網",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9iM3RPb3NyQ0ZnTm9OQXhtZzQ5MElCdHVTNF9PbU9CNWNEc1JOTG1RZW1RRm9nb2t1WTlkMWNVRVYzT0NZY0RpNlRMSU0?oc=5",
-      "pub_time": "2026-12-25T16:58:23+08:00",
-      "tags": [
-        "財報/營收"
       ],
       "impact": "",
       "summary": ""
