@@ -1,7 +1,59 @@
 {
-  "updated_at": "2026-12-28 18:52 CST",
-  "last_checked_at": "2026-12-28 18:52 CST",
+  "updated_at": "2026-12-28 19:48 CST",
+  "last_checked_at": "2026-12-28 19:48 CST",
   "alerts": [
+    {
+      "id": "34b0e9eb29968180",
+      "label": "總經／出口管制／關稅",
+      "title": "晶片戰升級！《出口管制現代化法案》上路在即 美中AI供應鏈全面重洗牌",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOVF6STdLNGNBUng4UXZSa3ZXeGttUVhONmplX0xsNFg2NDB6QllLRlhDSTNBWWowSGRvVXRXX1ZHcjE4bXF3YmFHMHNjUVdNNHY5a0dnYi11Szg1SC1tdHRkLWhhWXVxeW9JUmh2dHBqeUsxTGhWUzRrTDR2Y1pkZzFWcEduc1k3YTFzUFJR?oc=5",
+      "pub_time": "2026-12-28T19:00:20+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "b954ba71c32bb090",
+      "label": "總經／出口管制／關稅",
+      "title": "美空襲古巴加劇緊張！晶片禁令衝擊美股期指全面重挫",
+      "source": "民視財經網",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DZjhjdllFcE1qMkUtUzNpaFhkbWNVSjctbTZfUmFRLVdwYk5PUVplbElLaFJCbkhxODBOZG9SaEswOG9lRU4wM0FuVEY1czh4d3VwbGp5Qk9uWksxYThKcXlhNXJvQQ?oc=5",
+      "pub_time": "2026-12-28T18:55:43+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "4d8766667c53a38a",
+      "label": "總經／出口管制／關稅",
+      "title": "【即時新聞】輝達(NVDA)盤前下跌2.8%，美國緊縮晶片出口管制衝擊半導體類股！-川爺講美股",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWTN2clJyazg1ZU13S3Bmbng3Y19OY3BUZk5VLUJ4VktyU0o1Xzd3QmpQZWJsVEg2VTkxTXZfOGRRQUhrYkQwVlVTTVcxVHY2amJqcms1OVlhbGRxc1RIN1pGcjVZMzR4ZFVxNk94Rk9wVExpOTNZMUdvNEIwUmZPOEtDSQ?oc=5",
+      "pub_time": "2026-12-28T18:53:54+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "93dddcd04ddb28b9",
+      "label": "2330 台積電",
+      "title": "晶片管制恐砍輝達1成營收 專家：台積電穩、AI代工防殺價",
+      "source": "鏡新聞",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04Q3hkdUtCS3YybDJqc29wWEtoX2lPYUlfOHZFem9EMnNMTUJKRXNKR3g4RFV6Y3B3OVg0dk9QbmI1eFcwVXpCVjI0aWVZenJ0TFNRa3czcTE?oc=5",
+      "pub_time": "2026-12-28T18:50:00+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "ca85541ae115aa11",
       "label": "總經／出口管制／關稅",
@@ -599,59 +651,6 @@
       "pub_time": "2026-12-25T18:00:00+08:00",
       "tags": [
         "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "5f930d91b6026c94",
-      "label": "2330 台積電",
-      "title": "台積電法說會1/14下午2點！聽之前先記「4個數字」",
-      "source": "TEEPR 亮新聞",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RT0dqTFFOZE5QbXhMZzI2UDVrWndyQ3ZlZ1p6RVVZajVkYS13WWpCNWlhOVJRX19kd25tLXlsLTJscnRMN1NVa0M4N2RlZkdEbG1ySzlhQklSbFZtajYxdTQzaTZrLTVTWVpDY0JRZGppQVRU?oc=5",
-      "pub_time": "2026-12-25T14:16:35+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "6728d84e21858b49",
-      "label": "2330 台積電",
-      "title": "2330 台積電 - 川普要簽晶片禁令台指期夜盤翻黑台股下周警戒？郭哲榮喊話：... - 股市爆料同學會",
-      "source": "CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LbDFkLXdFLUtsbHd5VXFMM2UyTGJ5TEQzZEdPa3p5YzBmU25WdmxuS29RRHRBV3czZ21qRW56ZkZJdF9vR0JpeTF4OGI4YUpwZDg0VC1FaUg?oc=5",
-      "pub_time": "2026-12-25T17:01:44+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "c49ff81bd379a549",
-      "label": "總經／出口管制／關稅",
-      "title": "蔡明芳專欄》「出口管制現代化法案」對半導體廠商的影響大",
-      "source": "Rti 中央廣播電臺",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBaWZDNjJTWm5Sd0xWaFg3X2g2U21BNXlfbUFCTE1CdDhFRTFCcXJVMTgxUmlOR2FRczZjdnhScWhOb1pqM0E0SjFKNGNNa1RHQVdvRHFFNEM?oc=5",
-      "pub_time": "2026-12-25T16:21:03+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "e6ece8cbf1f8b9b3",
-      "label": "總經／出口管制／關稅",
-      "title": "輝達(NVDA)出口管制成法律，Blackwell全球銷售空間還有多少？-柏宇 KD 獲利模式",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMUdBWV9Pc1BfSm9fcUVBN1ZTY1ZKejJycS1sY2Q4Tmc2am5LOEhhMFFHbDNuLU4yZE9WV1NRR1VkVjJHQXdDU2N3TkxZcTl0Umk5dG1Db0NIMktTUXFzbU42dGNfd1F5cENtTm9BdmdOeWZHOEZjZ2VmY2Z2WmdyQw?oc=5",
-      "pub_time": "2026-12-25T16:07:03+08:00",
-      "tags": [
-        "財報/營收",
-        "關稅/監管"
       ],
       "impact": "",
       "summary": ""
