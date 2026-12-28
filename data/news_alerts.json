@@ -1,7 +1,33 @@
 {
-  "updated_at": "2026-12-28 17:58 CST",
-  "last_checked_at": "2026-12-28 17:58 CST",
+  "updated_at": "2026-12-28 18:52 CST",
+  "last_checked_at": "2026-12-28 18:52 CST",
   "alerts": [
+    {
+      "id": "ca85541ae115aa11",
+      "label": "總經／出口管制／關稅",
+      "title": "晶片股遭遇拋售潮！川普放行「晶片出口管制法案」成法 NVIDIA 黑井晶片對華禁售震撼市場",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcWxNeFpBN25SNXFFUUxUY2Y2T2R5RDRyVmd3bWUxb08xb0wtM1dZaGdHSlV5SE5KNUppcFdLV0hpM05IWG9yZHU5SGJBdlV2SXpXX1dXWU1oNnJQaS1IZmRHc01FX0RYOWNoRnFhbnlIRXgxNDlFYk9MQ09yQkNvMkVVYWVvb1lwSFdEdTd3?oc=5",
+      "pub_time": "2026-12-28T18:33:57+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "3feadf16da6b0b76",
+      "label": "2330 台積電",
+      "title": "【美股盤前】晶片禁令倒數計時，台積電供應鏈怎麼接招？（2026.12.28）",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdHp1LUlCT3dZNm1Jcm5ndWFTYXVxYmhhUjlRaUVZZWdOaUY5SWR3WEdWYlFjSFZKZ25OT2l4eXBDLUFtSTZwOHVFb05uclc4VG5jTmcyNmhQQ2tRS0RfZm9rYkhnRXFvQmt6UVNKNXFnSHl6bksyZkFFWU4wV1JmNDNYRnh4YmFHQzVLV3RR?oc=5",
+      "pub_time": "2026-12-28T18:02:51+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "f7ba1704f33dd4d0",
       "label": "2330 台積電",
@@ -625,32 +651,6 @@
       "pub_time": "2026-12-25T16:07:03+08:00",
       "tags": [
         "財報/營收",
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "3a5060a50c02c54d",
-      "label": "總經／出口管制／關稅",
-      "title": "川普承諾簽AI晶片出口管制法案中國警告將採取反制措施｜20261225 公視午間新聞｜ 公視新聞PNN",
-      "source": "公視新聞",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IV1lYX3dhYUlHYXdta09OeHMyR3pEZy16UnpmckttYS01Y2wwU3NVYVZkN3Z1eHJHOFZFLU1wMUdqTDBNV1lzVDQ0VQ?oc=5",
-      "pub_time": "2026-12-25T14:58:16+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "7b29583340cf69c7",
-      "label": "2317 鴻海",
-      "title": "2317 鴻海 - 川普要簽署，AI晶片禁令出口對中國法案。 - 股市爆料同學會",
-      "source": "CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXbGdvSlQ3ZVpzT0h6d3E0cEw4UTdfa0VMQU5IMVp2YUo1ZUFyNmlfcXZ4Z1lxOXpxbGt5bFNtRWUtUFNVMXFtVUdGNkNsd2ZZTmJ5eVNRT2o?oc=5",
-      "pub_time": "2026-12-25T15:44:56+08:00",
-      "tags": [
         "關稅/監管"
       ],
       "impact": "",
