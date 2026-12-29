@@ -1,7 +1,59 @@
 {
-  "updated_at": "2026-12-29 18:51 CST",
-  "last_checked_at": "2026-12-29 19:44 CST",
+  "updated_at": "2026-12-29 20:53 CST",
+  "last_checked_at": "2026-12-29 20:53 CST",
   "alerts": [
+    {
+      "id": "a1fd801fd679bc3c",
+      "label": "2317 鴻海",
+      "title": "鴻海股價229元外資買1.17萬張！鴻華法說拚2028損益兩平，封關衝230嗎？",
+      "source": "vocus.cc",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84cXVjMVdDUHVhTTF0d1gyaGN2c3FlcHIzRWxoZld2NW1xdW15RHNpd19PVzAzeW5ocXpmVThBMERwdG4wWUZ4RGhWRllyS2pSZUhWekdISlBnQ2ZGelHSAWNBVV95cUxPQTVnVnpOUUVZcEZWVWV2RGxkWDdlVHFZemt4bnE1LXJKdmRpaW1uMEhQRW8tQ2JjVE85dlRSU0hCbVFfSE5kZHViWHdidFZIcXRYcVZNcjRIbGJnX2tLWmFvSUk?oc=5",
+      "pub_time": "2026-12-29T20:22:39+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "6c9f104d8b35e868",
+      "label": "5388 中磊",
+      "title": "【即時新聞】中磊11月每股純益0.56元年增87%，受惠北美寬頻商機推升財報亮眼",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUC1CUkVsV1d4RzlPVlpIaFhjVS1SY0dIaW1oRFRzaEJPNm1LRlBIR1dDdnBWOVFEblNoN3hxSFlXVWduMm1qRTFEaGM4cHJvcDhKWG5nZE1GcFQxamM5X3lKbGFOMUhnOWVuWWlVTW8wY0EwclQ2QjZFT2dvT0kxM05BRUJDc1V4U0l0dWdOM1Y?oc=5",
+      "pub_time": "2026-12-29T19:45:06+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "2e1f432c4dc9d2fa",
+      "label": "5388 中磊",
+      "title": "5388 中磊- 台股7檔「抓去關」新名單中磊明起處置到1／8 - 股市爆料同學會",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1SUw0LVRoMGxMcDdRZzVWbnlPYjVkM0I3RFFGaE9fWE1YcmFoeHZtYnlSYlR6bjIyei1TakY0b3l0VlFfRjFIWmMtNDZZX1FWdXdGdzFIR3A?oc=5",
+      "pub_time": "2026-12-29T19:31:24+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "ff76bb0e542af3b8",
+      "label": "2330 台積電",
+      "title": "2330 台積電 - 整理法說會時程與四大觀察重點清單，方便提前掌握多空風球- 股市爆料同學會",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91ZEJVRlRIc3I4N1c0cjNoOW5OZTRiWDl5MmFaWHZBRGxRMmZpemRsdENraEpXb2d0Zm1XaEhBYXpkdVo5SUVRaThFNEtKWHlQYXVkQjBzak8?oc=5",
+      "pub_time": "2026-12-29T19:11:37+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "116fd93ed7274d30",
       "label": "5388 中磊",
@@ -599,60 +651,6 @@
       "pub_time": "2026-12-28T18:02:51+08:00",
       "tags": [
         "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "f7ba1704f33dd4d0",
-      "label": "2330 台積電",
-      "title": "女股神才砸近2千萬美元！台積電再獲高盛上調目標價3500元湧376億奪成交王「這檔載板廠」停工逾2月正式復工也入榜",
-      "source": "Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMihwVBVV95cUxNM0VpODJMOW9yd2NjZzVUMllxUnZyM1AxS2NRNFRVTW1nMjU2ZG0tV1kzRlJBVjVSRlhiSk40SWhueFVkRkZFLTh5TWtRWTBXS2lVV3BSWFRiODc3dl9ETUxEX0ZTN2NDSmJ0dUtjUi1ZY2ZJRC1aUmc5eWI1N0JxMHBlYzEzOXp2ajQ0YkRIQU9KajA1N0VlNlNSa2RUVS1jN2U5VFNVY3BleHA1NDNFTnMzMjBRdklXSU9Ec0w1ZEE3QlNMMzh1NTU5allKdlRFX3pPTi1EWWdSTjBjejEtSnFYOGxHME5ZcGNuQTBhSmRDX0NlakkxdER3a293X3g3QWc2T1ZMb1pzUkFOWGZpZlVIaHlzczFuU1hFX1g1bklMeGZUSG1XVWxWZGhEMEdIc1NrUFF6ODN4bzJVelFLUnNSUnB0a2tsaUtJSFlzcmRLUUhNaGU2SGd0UnJ2SjBjVTYzRENHbFlVRHRmUEFlVzl1cG04d1BiYkk4bDVZQXp1UENJWEJFQVlpV194VVc0X3VrUmFfSVVxXzFrYWVXckZfYzE2ZlNJYXJoUC0zTEQtaXJKemlSUnVZOG5oNHhhNVloVDgxbUFUNktkR3lDZUVKWkc2MERKZENTOVRPSDVHU1ZvbjVLWjRMdWVoRk55ZGRzODVqYVFSVV84UDBCbEs4OGxNS091VUN4T09PRm90N25SV0d1N205Q0RHazJLb2FUcWVOT0hxcmRyZ2NqbU5KSkloSVM2V25FTGc0a3Q2MUVkUkVuRmxKYkdCX2ZZZ19hWkZrNlRHRWxxTi12X0RSR25mY0xsUEhZcmNiQ0tNb29XUnVfd1VaMVdkWU1jZk9ZSjRoZw?oc=5",
-      "pub_time": "2026-12-28T17:50:00+08:00",
-      "tags": [
-        "重訊/異動",
-        "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "3e59f6c1d6d39d80",
-      "label": "總經／出口管制／關稅",
-      "title": "川普稱晶片出口管制將致中國侵台 外交部駁斥不實言論 | 民視新聞網",
-      "source": "LINE TODAY",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nVlZmQnlFS1pQUHdQOEp3a2ViVUtCMFZmaHp5Q1ZXckgyTXRwMnVrQWZqUVAzY1RYWlBtOGdpMzg5SDZ1bVpGaFNxTkQ5VDJlSGpidFdEUlFaUW9ON0hGUFM3TTdNSVZpYWZfc0MxOGE?oc=5",
-      "pub_time": "2026-12-28T13:04:37+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "83ffaa9e947cfd39",
-      "label": "2330 台積電",
-      "title": "2330 台積電 - 高盛調高台積電目標價至3500元看好ADR上漲空間達120% - 股市爆料同學會",
-      "source": "CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PMmI4TDdid1EwQTMxYXdPTjVWYjJEUTg2Mlp4bXZXNzFvOXBQbnZzeExQeW5VUHJybExiaG5mSVUwcjY0bi1fMElfNm15QU9nWVItMGZvb2I?oc=5",
-      "pub_time": "2026-12-28T11:59:58+08:00",
-      "tags": [
-        "評級/目標價",
-        "股利/資本"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "9c213c64d2a5c8b2",
-      "label": "5388 中磊",
-      "title": "中磊（5388）近五日飆漲逾40%，2027目標價上看127元！現在還能追嗎？",
-      "source": "TOP1markets",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWlRsT25UVFU4b0ZVWEpDYTVBTHlKeExjWklaelBfa2pwQkZMdzVKYUJFYmJIVlh1Znh1bHdEb1M1M3Iyb0x1UDhoMWVsRU1KQmV0UVktcmpuUVdpbWRjWW5UTXk4MXV6T2xVUGpXTW5pOFRSV2wxcGFIYTlfdkxvSHhIcVV6MmtGSGpqZFV2enEyZGQ1SzFCR2k0VWsyelE?oc=5",
-      "pub_time": "2026-12-28T11:48:00+08:00",
-      "tags": [
-        "評級/目標價"
       ],
       "impact": "",
       "summary": ""
