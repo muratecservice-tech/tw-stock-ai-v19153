@@ -1,7 +1,74 @@
 {
-  "updated_at": "2026-12-29 09:43 CST",
-  "last_checked_at": "2026-12-29 09:43 CST",
+  "updated_at": "2026-12-29 12:01 CST",
+  "last_checked_at": "2026-12-29 12:01 CST",
   "alerts": [
+    {
+      "id": "c8d722bbaf329f5d",
+      "label": "2454 聯發科",
+      "title": "台股大反彈逾900點！台積電炸167億成交額盤中漲破20元聯發科被「這檔逼漲停股」擊敗：…投信作帳行情發酵",
+      "source": "Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxNMGV3WnNzbjBkTXl2eG9mb2Y0aVpPbW8xNEJLOTNvWVJNWXJyQmxHX3FJSFA0X2Y0d1FHNUszT3lydkg4OG5MZ21Oek41c2NaNWo5M1c5bDF4SVU4WVNvSUNYQ3pLVnVjLU93eGlaTUV6Y2FxdFFUMkxpM2F6c3I3WWdsOXNhcEw3WGpUdUtOeDIyUVQtYkotTzBEUkhTYmE0b0VWbTJwQV9DSzdrcWdpVGNxT2xrRTM5RUhRRW80V0hOSHBNUlpfVUNKMVFJSU1xVm9ZaC1rTzc0eTJ2MnktSzB0V18wOXRiX2RoSTlDOTFMcmwydW5XV1JIVTEweGdoRDhSTnpISmVfc3k1ajRRbjV6MGdPNTY0cl9ibEpGcFJuNkNMamdtVWRVejdWR0tYUml2QU5SWkVOR0lPczlXQzNzaDYzMG13TkZIQzhCclU3Q29vY3FpeEJjZjFkaGFTd0k0c0thRmNOVF9YQnl4Q1lxRmxocURRZXVScjcxWEhTX1VVN0xzRkJQbHhVM1hZRE9mY0pTbmxSWTlsbXZhZmFfOENnVWxBdXJYVEltb19jYnY1NEFJQVhvVFQ2SW1HZjNDczBhN2hLWkxOMVhNRW5qd0NWby11LUtzZVg1WFdGZ0JFZ21EZW1JMA?oc=5",
+      "pub_time": "2026-12-29T11:07:53+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "0d78e77a5f2f443c",
+      "label": "總經／出口管制／關稅",
+      "title": "【即時新聞】晶片禁令掀轉單潮！穩懋逼近漲停，這「4檔概念股」大戶爆量卡位！",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNekZ5Z2plczMtS3BpbWN1T1BuWGtOc2haRk5GWjM3dkpIeGZ4UHRwTXlybVEyeDI1V1lMRXhnNldlZDdfcmNubF9iVDFtYkc3OF83dTE1cGc2VUZZNFpkeTY2M3RHYXhvWi0yMm16a1lJWXkzRHlyazY1SV9oMDhNWEhkQUJvbWZfOWhGMmhOS1Y?oc=5",
+      "pub_time": "2026-12-29T11:02:45+08:00",
+      "tags": [
+        "關稅/監管",
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "1307e8e56e8530e0",
+      "label": "總經／出口管制／關稅",
+      "title": "【即時新聞】美國空襲古巴與對中晶片禁令如何影響美股及輝達、台積電adr表現?，台積電逆勢漲20元！",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRFctRWoxUjRmVWVxTFFuS1JvREozdHV4Q3EyVEliQmtFLWdiTWd1TUZFZnUwV3FmampYejdhcVBHLTM3NnMtOWhqc0dIR0MtcmpXU3Q3VDd5MXFrTzJOcHVHT3N1WnZhNGZ6YVMxNmI5dUsydjhFR2pELUZnSVBNV0xfZVBSY002S1VrNmxhbm4?oc=5",
+      "pub_time": "2026-12-29T10:21:55+08:00",
+      "tags": [
+        "關稅/監管",
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "ce8c451e4e1b7756",
+      "label": "2454 聯發科",
+      "title": "聯發科2027年EPS挑戰152元！台灣IC設計三雄誰最具投資價值？",
+      "source": "www.yesmedia.com.tw",
+      "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQV1l1S1V0dnFZTGZHTU5qN0hUdk5RYW1hTmk0bExrTXpyQzI5LWpHa3EzVXFwYXZsdDM1NnhPM25IMTBCcHlVbHZTbkZ2d2d0RXBvYnhjNC1hOGZzVE5wc09yeG1sQ2N2SWdKdkZXeVBFMnhXbWR4TEdzYS1WaE9fdERJVFpQMXc1NGZKLVZtLXdheDhHNnhhRGc0S1NOZDRzbHJGak0tY3huYXlWOVJwdkg2NUNFOHBlYXlpTVM4eFFadmhLb25NWkJsWjh6YXBWb2FPeGZJZjJHZWVkNUZKZ1BCSW4ybGhtSTFYaVMwQVN2R0VVQVg1b0tQYm1QZlJPUkU1Z1NYN3FFelBWLVJKdjVJajRXd2Zyb0htWGFROGF3VWlhbGk1Y0Z4NmtVUThBUUpPQ0tseW9CVkNnMFhYXzlLbw?oc=5",
+      "pub_time": "2026-12-29T10:07:00+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "aecaa558880dd0c6",
+      "label": "總經／出口管制／關稅",
+      "title": "美股週一期指挫跌 空襲古巴疊加晶片出口新禁令重擊科技股",
+      "source": "商傳媒 - SUN MEDIA",
+      "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPVTVEMDQyUnBpZldZY0hidDVtYTBtMENsXzZicjdRY2VOVFd6M1RWc0F3YnM3aUN0WllOWHZNeE0wS2pEN3d0Rlh3b0dtSE9ZSWcteVFQYllIaS1wR252SVIxbllQQmlxbENUX05HaGRlQVc5WUVfWVJTYXczbTFhd1dUWWxqUXN4bVgxck5PUlctcF9FU0ZaYzZtTFNDWUdXRjRHZ2owS1QxbldVWmVuTnZBSDRjY0ZhLWZoRTNwaW1TREQwdm5ELXdzT2xTVVlTWXhuNTFnY1VjQUJvVEZYUWx2OEtpUkY4ZDhXZnZCcVpieXlES0lWSnI5YWFZM0ttbWNzWmF1cGRPdWpHbXdPRlppUElUeGVsZktmbFpBUUJaUWZuYkU0YjlpOGdTajNHeHh3V2FldlRKMy1tWjIzeWg4Y2Zxa0Fsak13TEdnU0NreC12aEpGaW1YcFhSd2x3TWpjOF92YUlzOFktcV9qNHlZSW85Y2w3WFRxMTFnM3BBRWRpY0NPWWJqVkZKc2lXa2NFc0FrNE5xUlU?oc=5",
+      "pub_time": "2026-12-29T06:55:19+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "79d38f7df19c3dd6",
       "label": "2330 台積電",
@@ -587,71 +654,6 @@
       "pub_time": "2026-12-28T09:09:21+08:00",
       "tags": [
         "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "66fe6552f76eae7f",
-      "label": "2330 台積電",
-      "title": "出口法案牽制！台股開低跌逾300點 台積電跌10元、和大逆勢漲停",
-      "source": "TVBS新聞",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YU1VXdDBxR1dRbG80TGswMWtzWDU2aTFiLTRCRERUbTVIQjA4VWhsZUdIS0FYLVlxbHBpT1VKLVc1V0wzQzllR0ltSmhhVVk?oc=5",
-      "pub_time": "2026-12-28T09:05:00+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "049f1a632f5393fd",
-      "label": "總經／出口管制／關稅",
-      "title": "【即時新聞】輝達(NVDA)高階晶片禁銷中國，川普拒簽出口管制法案仍將於元旦生效-川爺講美股",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV01Fb1ViS2szUTZ5RDJRWU5NSlphdUtWeGFQQjU2NGVlSWtTU2FXNkdpdlVMWDZRVnMtTUVhYUlFYkp5YU9OaTU5YTRhdGNqSkxLQ1J2VWw4alVqT0g2Rm80SVhhd3hiUFhEZUhQQl9hUzc4Q0VZSmQ4R1ZSaFZDLXNTbw?oc=5",
-      "pub_time": "2026-12-28T08:53:37+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "f18a193e8b737ece",
-      "label": "總經／出口管制／關稅",
-      "title": "川普不簽也放行！痛批「荒謬」晶片出口管制法 禁NVIDIA高階Blackwell對華引關切",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONmFzdkZqVFFMX2d4aHFQbXAxX25za0ZJbFkzVDl1QjhNa0Fua2RLaGwzV2k0bk81bzl4RTYyaGlCMGtkaU4tamNQZXozMHZKU2VoRkc2elJDaU8xZ2JvSDVFTDFoV09fSnE3dVp0RThpVTFKbm1Yek5nRk5aT0RPZENxbkQxMDJCaUI1dlJB?oc=5",
-      "pub_time": "2026-12-28T08:18:47+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "8e33a3579f701df2",
-      "label": "總經／出口管制／關稅",
-      "title": "【即時新聞】鎖定AI晶片禁令！川普放任出口法案生效，輝達(NVDA)恐遭禁售引爆貿易戰疑慮",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNODVfNC1DR2xSdWlQYzdGMDJ3YWgyVU9NNTR0YzY5dWdZV1VQOVNNaFFmbk5iREQ1S3VrWmpySUZaLW1Rc2tMMC04TVh4Q05SWnA5MFBtcXlkX2lhT05nRkswOTFFMk9uNHBFSUdDOFlXRmZvdGozZkdDNzVuRmhMS0VDRmNtNzItblRXWDNKZjY?oc=5",
-      "pub_time": "2026-12-28T08:16:20+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "756c53dc3354c254",
-      "label": "2330 台積電",
-      "title": "台積電ADR上週四收348.11美元，下跌1.74美元或0.5%，折合台幣每股約2300.51元",
-      "source": "富聯網",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZUhPLTFSaWZGVi1MOTB1SnJYRV9iMFhpWUN1ekVVeW9TUERIT0dhMWZQX2FKR2tvX1laNFMwWkRld2dfdnV3TFFJak1NMHVCSWVSODdla2Z3ZlZjSTlDd3hkd2lkVmt3VXJBN29HRWd3VndONHVwanVpM2R4NzlTWWUwNFZXU3dF?oc=5",
-      "pub_time": "2026-12-28T08:15:00+08:00",
-      "tags": [
-        "股利/資本"
       ],
       "impact": "",
       "summary": ""
