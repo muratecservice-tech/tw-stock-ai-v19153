@@ -1,7 +1,46 @@
 {
-  "updated_at": "2026-12-29 21:58 CST",
-  "last_checked_at": "2026-12-29 21:58 CST",
+  "updated_at": "2026-12-29 22:49 CST",
+  "last_checked_at": "2026-12-29 22:49 CST",
   "alerts": [
+    {
+      "id": "2cf98d9eef040404",
+      "label": "2330 台積電",
+      "title": "快訊／美股開盤費半、那指、台積電ADR小跌 台指期夜盤39K拉鋸戰",
+      "source": "三立新聞",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEZkd0VnF5dlFpZUUzZTN4Q0ozYjRBTEd6NVowWko5S21LX3ZqQnlBaDYtNFh5Z3JrTzNZZ012SC1rUVZkTmw0Q1BuYw?oc=5",
+      "pub_time": "2026-12-29T22:43:19+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "e9019352dd3ea3b6",
+      "label": "總經／出口管制／關稅",
+      "title": "南韓淪中國走私輝達RTX5090轉運站 首爾憂遭美國制裁報復",
+      "source": "自由時報",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9TRGRiRGswZGVWOUhFSmlnVUpYZWNZcGtvY0NTVUllUW5xbTlxSXA0WmhOcWdjRWlKWVFLdHE2dUwzVGJNQnNyeDdwN1gxaU1qNGNMekU3N0g?oc=5",
+      "pub_time": "2026-12-29T22:27:04+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "ecaa8bc7d62389b3",
+      "label": "總經／出口管制／關稅",
+      "title": "【即時新聞】輝達(NVDA)破除2500億美元晶片折價傳聞，地緣衝突與AI禁令壓抑美股",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbDNQV2ptSU5GTG9CZ0t5N3BzWWdQd05RSFplNEJ5TWNuNTFPU2FfSG5TZjZaNzJYQ1RJbHhaNzMwUTNBRTR0SkY1MW5iNHNQU2VvZ1V2S3JRczFLb3V5UVpRSHA4MWJsTV93WXJOR0ptRmJ2NlotVll0SVA2THJDd1ZRX3d1dEJJemVFeFJjWmo?oc=5",
+      "pub_time": "2026-12-29T22:10:43+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "010427c0c29edcd0",
       "label": "2382 廣達",
@@ -610,45 +649,6 @@
       "source": "民視財經網",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DZjhjdllFcE1qMkUtUzNpaFhkbWNVSjctbTZfUmFRLVdwYk5PUVplbElLaFJCbkhxODBOZG9SaEswOG9lRU4wM0FuVEY1czh4d3VwbGp5Qk9uWksxYThKcXlhNXJvQQ?oc=5",
       "pub_time": "2026-12-28T18:55:43+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "4d8766667c53a38a",
-      "label": "總經／出口管制／關稅",
-      "title": "【即時新聞】輝達(NVDA)盤前下跌2.8%，美國緊縮晶片出口管制衝擊半導體類股！-川爺講美股",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWTN2clJyazg1ZU13S3Bmbng3Y19OY3BUZk5VLUJ4VktyU0o1Xzd3QmpQZWJsVEg2VTkxTXZfOGRRQUhrYkQwVlVTTVcxVHY2amJqcms1OVlhbGRxc1RIN1pGcjVZMzR4ZFVxNk94Rk9wVExpOTNZMUdvNEIwUmZPOEtDSQ?oc=5",
-      "pub_time": "2026-12-28T18:53:54+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "93dddcd04ddb28b9",
-      "label": "2330 台積電",
-      "title": "晶片管制恐砍輝達1成營收 專家：台積電穩、AI代工防殺價",
-      "source": "鏡新聞",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04Q3hkdUtCS3YybDJqc29wWEtoX2lPYUlfOHZFem9EMnNMTUJKRXNKR3g4RFV6Y3B3OVg0dk9QbmI1eFcwVXpCVjI0aWVZenJ0TFNRa3czcTE?oc=5",
-      "pub_time": "2026-12-28T18:50:00+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "ca85541ae115aa11",
-      "label": "總經／出口管制／關稅",
-      "title": "晶片股遭遇拋售潮！川普放行「晶片出口管制法案」成法 NVIDIA 黑井晶片對華禁售震撼市場",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcWxNeFpBN25SNXFFUUxUY2Y2T2R5RDRyVmd3bWUxb08xb0wtM1dZaGdHSlV5SE5KNUppcFdLV0hpM05IWG9yZHU5SGJBdlV2SXpXX1dXWU1oNnJQaS1IZmRHc01FX0RYOWNoRnFhbnlIRXgxNDlFYk9MQ09yQkNvMkVVYWVvb1lwSFdEdTd3?oc=5",
-      "pub_time": "2026-12-28T18:33:57+08:00",
       "tags": [
         "關稅/監管"
       ],
