@@ -1,7 +1,46 @@
 {
-  "updated_at": "2026-12-29 16:54 CST",
-  "last_checked_at": "2026-12-29 16:54 CST",
+  "updated_at": "2026-12-29 17:51 CST",
+  "last_checked_at": "2026-12-29 17:51 CST",
   "alerts": [
+    {
+      "id": "37e25dd7109476a5",
+      "label": "2308 台達電",
+      "title": "AI股反攻！「這檔」3日漲逾千元、攜雙鴻、創意漲停 台達電、金像電漲半根",
+      "source": "Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOblV6eUc0bFNoYkFqZEx6MzFoRnU0a3FIaml4SEZaWlZObUYxZnlZQldReE5odjBXTENadHVIYXpUV2YyYno5U1U3dXhwc01yM0lnQTlxUWJpS1psZG5nNEdYbFJITUpZTlpwV1FES1doc3dlWnNZNFBlZGdsS0NrZ3NkYXBBMmVxWVZrQjVRSGl6clFzMGdnSHlidmV3UlhfeW9oZmNPazhQaW8yblMtUm9CdmNNQWJTWEE4bTdqeTFZMGs5bVJBUzhoQUw4Z3ZqejFjaEl4RmJ3Rkd3cGIxSFZvdkVxSHp0ci1hZ0RsN3dwNHVSQWhzTnViTGQtVWRwUVdnN3lPVE5TVEwwZWp6dmRsWUtBUEFEOTN6cUd5X1RTbXNUQnJ0TjBpYVNSbEZh?oc=5",
+      "pub_time": "2026-12-29T17:46:00+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "a4dbdfeb8b329102",
+      "label": "5388 中磊",
+      "title": "中磊獲利／自結11月每股純益0.56元",
+      "source": "UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1ZGsya0VLWXlNY0I0SWl4S2pFRG1FOXl3aVM2cENEYWp0aFViSXdxU0tYWHRKajFmV1Fncjl5Zlc4QU5YU3paOVduWWFHcjlr0gFWQVVfeXFMT3V5SVJkU2FQNXdaMkRCMGh4dm1NUHBOeGhYbExMZkw5NG9yNHowMHJQMXRkeUVIdFF1bENfRFdqdWdRdi1nY21QekZ3ZVk2R0kyQUNieHc?oc=5",
+      "pub_time": "2026-12-29T17:28:11+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "8cab2892c4729c7b",
+      "label": "2330 台積電",
+      "title": "傳台積電(TSM.US)明年先進製程報價調升最多一成財經新聞Financial News",
+      "source": "AASTOCKS.com",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOU5DZTZFbzhEelRYY2k4R0J0SEJyT1B2RGZNLTR5dks3YnluOTJROVdtNE1fbnBQc2Y0d2Y2TGplZk42Q0VLc21JY0FwczJ3OE5LTTE1cGlfMTBqaXBacmxDZWhkbnJyNVlpMTZ5cHJ5bjBfel9pamxadzF1cUdsTmprQzVJZw?oc=5",
+      "pub_time": "2026-12-29T14:36:00+08:00",
+      "tags": [
+        "評級/目標價"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "980ceec62fa3b855",
       "label": "總經／出口管制／關稅",
@@ -615,45 +654,6 @@
       "pub_time": "2026-12-28T13:34:43+08:00",
       "tags": [
         "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "67aa2bc66c98a7b2",
-      "label": "總經／出口管制／關稅",
-      "title": "川普不簽也不否決，先進晶片出口管制法1月1日成法！美聯社指他再度暗示台灣屬於中國| 國際中心| 新聞",
-      "source": "風傳媒",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qVHh0TTE0U3pLb0w5OGw1eDBJSnNoakw5WEhzeXZJY01MVWpoaEs4MC1SZGpEZFZfU1dwNFl0bldocEJ0VkRlWjRuMS0xdw?oc=5",
-      "pub_time": "2026-12-28T13:15:00+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "735b845626e6cb2a",
-      "label": "2330 台積電",
-      "title": "台積電1/14日法說登場！先進製程產能塞爆 報價傳上漲最高1成",
-      "source": "Newtalk新聞",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51dWVjZEVOcWphMXNVM2lmT01Zb29LR19kY0dUc0I1ZjZELUxWSldUTm11ckx4emdzSlNJQ0Z4UzB5dUhUYVY3cXhlSXE2VXhKWkJQN2tOYzRLN28?oc=5",
-      "pub_time": "2026-12-28T12:41:48+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "78e3cfc43787ec6b",
-      "label": "總經／出口管制／關稅",
-      "title": "川普改口不簽，AI晶片出口管制案仍可望元旦成法！台廠出貨第三地也受限嗎？",
-      "source": "maygoddejia.com.tw",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbkVHanZCeEpYRndBTVY1SXpyemxyZEN2XzhnZFJpdjk0VHdfVlBhSkVubUhYWndCVlpMQ3A3LWUzUHZWbE1ldEpBRXRjQlBPaHZSdUE0MnZ1WmF4ZWhhVHZONVhrUENTODNjTDM5cmZjUDZ0VlcwQWtySnY5ajA0TEdJVXZvLU1i?oc=5",
-      "pub_time": "2026-12-28T12:12:00+08:00",
-      "tags": [
-        "關稅/監管"
       ],
       "impact": "",
       "summary": ""
