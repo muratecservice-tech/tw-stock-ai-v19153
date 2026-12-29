@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-29 20:53 CST",
-  "last_checked_at": "2026-12-29 20:53 CST",
+  "updated_at": "2026-12-29 21:58 CST",
+  "last_checked_at": "2026-12-29 21:58 CST",
   "alerts": [
+    {
+      "id": "010427c0c29edcd0",
+      "label": "2382 廣達",
+      "title": "廣達量子運算夥伴Rigetti印度訂單完成驗收 全年營收估達去年2.8倍",
+      "source": "優分析 UAnalyze",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EbHRtd2REcmVpRUZUbDRaejN5ZW13eXBpSWpUcll2NFFwRG1IVUNtR2JsUDc5V20xRTJvbWNJd1ZicGFYdW5ISkxOZ3lCdndzZENWSWVn?oc=5",
+      "pub_time": "2026-12-29T21:44:00+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "a1fd801fd679bc3c",
       "label": "2317 鴻海",
@@ -636,19 +649,6 @@
       "source": "CMoney投資網誌",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcWxNeFpBN25SNXFFUUxUY2Y2T2R5RDRyVmd3bWUxb08xb0wtM1dZaGdHSlV5SE5KNUppcFdLV0hpM05IWG9yZHU5SGJBdlV2SXpXX1dXWU1oNnJQaS1IZmRHc01FX0RYOWNoRnFhbnlIRXgxNDlFYk9MQ09yQkNvMkVVYWVvb1lwSFdEdTd3?oc=5",
       "pub_time": "2026-12-28T18:33:57+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "3feadf16da6b0b76",
-      "label": "2330 台積電",
-      "title": "【美股盤前】晶片禁令倒數計時，台積電供應鏈怎麼接招？（2026.12.28）",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdHp1LUlCT3dZNm1Jcm5ndWFTYXVxYmhhUjlRaUVZZWdOaUY5SWR3WEdWYlFjSFZKZ25OT2l4eXBDLUFtSTZwOHVFb05uclc4VG5jTmcyNmhQQ2tRS0RfZm9rYkhnRXFvQmt6UVNKNXFnSHl6bksyZkFFWU4wV1JmNDNYRnh4YmFHQzVLV3RR?oc=5",
-      "pub_time": "2026-12-28T18:02:51+08:00",
       "tags": [
         "關稅/監管"
       ],
