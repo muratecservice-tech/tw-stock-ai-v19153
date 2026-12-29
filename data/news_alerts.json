@@ -1,7 +1,72 @@
 {
-  "updated_at": "2026-12-29 17:51 CST",
-  "last_checked_at": "2026-12-29 17:51 CST",
+  "updated_at": "2026-12-29 18:51 CST",
+  "last_checked_at": "2026-12-29 18:51 CST",
   "alerts": [
+    {
+      "id": "116fd93ed7274d30",
+      "label": "5388 中磊",
+      "title": "中磊、奧義賽博-KY創等9檔 12/30起打入處置",
+      "source": "自由時報",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mMzBfWEJRWmg3RnoxMnJpd243VXRWdHdlUTY1OGxMdW4tenhlQ2lsazNMTXV5RDVJeF84SFBkWFd1cVZRSU1KWjdfTmxDSC0tV3Y4R3RyQ0g?oc=5",
+      "pub_time": "2026-12-29T18:40:03+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "931fa2a3d2b369ee",
+      "label": "總經／出口管制／關稅",
+      "title": "史上最嚴晶片出口管制將上路 經長：對台影響中性、訂單仍看增",
+      "source": "自由時報",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OYmZwaDBTb0xCVlB5WEQxc3YwTG9VY1ljOVlzTENhWTd6SGlGRFBqQVhUNXdQUENKYXVuajNxUkJxcnRMbWIxUEtiTF9CYVRxVnU1T0w2b0M?oc=5",
+      "pub_time": "2026-12-29T18:36:05+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "0f9c7f6e7bd75d9d",
+      "label": "總經／出口管制／關稅",
+      "title": "輝達風暴引美中AI戰！出口管制升級，全球算力版圖將重組",
+      "source": "遠見雜誌",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUMVpYMGxDaDJMWE02cW5fYk5tQVB0aUUzd282dndNUXNObGNYNDU3Qy1LNUdMa1ZqSVVGSU1HZUVpM09XTjRDWlRWaG5KUQ?oc=5",
+      "pub_time": "2026-12-29T18:19:00+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "c1849b2f48272d89",
+      "label": "5388 中磊",
+      "title": "台股7檔「抓去關」新名單　中磊明起處置到1／8",
+      "source": "ETtoday財經雲",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MdmlpS3ByYUNPU2ZiSUZic2ZaTWI4aHVHRDRfR1luUVBzSnBIYVJPcHU4cXBFWGZVTHRvWnVtdlhvNUhTaFZIMDdKbGVJRzIwMXfSAVBBVV95cUxPbmNsV2p1R2Q4alhWT3RhN1lFVkJwdFpUWXVmaUUwMENqZVdudUN3aEFMWTh0OHFKVGZFaFJFcTNTSXNWeDRpbFVDVE80NWNfcA?oc=5",
+      "pub_time": "2026-12-29T18:17:00+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "3d24626d14d1ca34",
+      "label": "2330 台積電",
+      "title": "【美股盤前】晶片禁令再升級，台積電供應鏈首當其衝？（2026.12.29）",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUkNudHhndWFSZTQtQ3lKY3Q3YlROaGlpbUg0d1FwVEE5aEhCaGJGU04wM3p5QjNNbF9JLVdlSmd1RDMxRS05TEZmRTJVQjV6S1htZFlsYTBFRGlwV2VlbF9OV2phMXRiWHp5VGZWRGR3b3YtS3l1ZXp6OTZkdC0xbUxTS0VYZmlvWjE1OERn?oc=5",
+      "pub_time": "2026-12-29T18:02:36+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "37e25dd7109476a5",
       "label": "2308 台達電",
@@ -586,72 +651,6 @@
       "source": "TOP1markets",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWlRsT25UVFU4b0ZVWEpDYTVBTHlKeExjWklaelBfa2pwQkZMdzVKYUJFYmJIVlh1Znh1bHdEb1M1M3Iyb0x1UDhoMWVsRU1KQmV0UVktcmpuUVdpbWRjWW5UTXk4MXV6T2xVUGpXTW5pOFRSV2wxcGFIYTlfdkxvSHhIcVV6MmtGSGpqZFV2enEyZGQ1SzFCR2k0VWsyelE?oc=5",
       "pub_time": "2026-12-28T11:48:00+08:00",
-      "tags": [
-        "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "e59b1f23ac9cdc4b",
-      "label": "2330 台積電",
-      "title": "美國擴大晶片出口管制有利台積電，威盛與祥碩盤中一度觸及跌停-財經焦點情報站",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWmxsbVpvVlB1b1dHN0NONnFTSmJ3UE5fYkJNbEJBeEdvLW9QazIzMEJVd2x0bVpIRng4Qjh2OUNfaWJadHhkMks5bXdDcFlaVFpDMGR2c2trR3l2WTFveXg2R3FkY3J6ajVaUW1wMUY0ZEwwM2hsdUFNZWpDV2pySGJ3?oc=5",
-      "pub_time": "2026-12-28T15:07:28+08:00",
-      "tags": [
-        "關稅/監管",
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "bd3e256136adb94e",
-      "label": "2308 台達電",
-      "title": "獲利暴增64％、營收狂飆54％！「這檔AI電源大廠」搶攻整櫃商機 台達電也拚800V放量",
-      "source": "FTNN 新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJNXZTVGZ4bDlJRlo4V1RNRExoZEN6eUpONm5wR0JUckNBc1R2QnFNcmhRMHFQaEdVeTRCeWoxQkctRmQ0Q2N4eTBtRQ?oc=5",
-      "pub_time": "2026-12-28T14:05:00+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "60dcafe440935aa1",
-      "label": "2330 台積電",
-      "title": "2330 台積電 - 9945潤泰新EPS5.14低估或陷阱？ - 股市爆料同學會",
-      "source": "CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uZzM2N3dGejNraWlYSEFfWEJuSkxxZXNEVkdnRHN4dTFXdndTM1BTUzllR0hpWl95Z2YzSmxYWmxHUERBRkQ5bm5CSGtDVldMSjIyRmkzTUI?oc=5",
-      "pub_time": "2026-12-28T13:39:14+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "19c48106f88b61e6",
-      "label": "2454 聯發科",
-      "title": "2330 台積電 - 2454聯發科營收增52%被低估？ - 股市爆料同學會",
-      "source": "CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15TG1VS1RTTVV6VTJ3RmlxUnJIUTZBOWlFdTBqV0NIZWhHSU5scE1tN3BZUHNVOEpjYUdNVkxKRDJPbmlFaFdod2pCUFZHd2xiSW1feTFTd2c?oc=5",
-      "pub_time": "2026-12-28T13:35:41+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "e8649e8df24b91f3",
-      "label": "2330 台積電",
-      "title": "女股神砸2000萬美元加碼台積電！高盛目標價喊3500元 網質疑：喊得愈高摔得愈深",
-      "source": "Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxQbFRDOGN2WXRib1RjTk9CVGpMZWtSdTVucExzaDJ1RmhTWG5EZ2pDSWlrbU53N3NfUzFJT05jN0s0ckgwczN4WVp4bk9BU2IzMnJwREs3Zm9hdERkZWZNTVdkS2FyUG95STh1NFpiTzl4aGFHTGtuSGI0WnlEYnNKMnV0blRnVG13Smp5bld2WFZvNTB3TWhsWElWd1RsV3ZNai1TMzNvVHZEVHFLRS1PTEhrVWN2enhFdGJJMk9pSU05SEd6dGpiWmd5c3R0RjliSEVDdEJ0eTFQanc5X29ZUGNER0pMNDc4dnBBeF9Ob29FdTNOdGg1Z0ZHbjhkdTNGdXZSOUdSc3hiYkNzWHREUUNDNXI3blZXNUJyX19UR2JzT0VLTGl0QUZzMVFQRUh2QjlPRkxkV2JJeXRPQWlMT1RmT1VmUWZEbXpXNkFtVTVZc0VydHFKcmhqbzJjVkRGSnNwSzh3cUg1OEQteUlkTlk0SnVBdkxWVDFVMjRrVjVkV0xjZTZsNjZNLU9ua2hYcHZyZGRXZnVLUERiWDNDRnNobkJrUE4xSGxCU245SnlUWGQ5M093NkFQcmM0RHE1UmdMRmJMYlhEblppeWlzcDd3?oc=5",
-      "pub_time": "2026-12-28T13:34:43+08:00",
       "tags": [
         "評級/目標價"
       ],
