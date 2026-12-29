@@ -1,7 +1,46 @@
 {
-  "updated_at": "2026-12-29 22:49 CST",
-  "last_checked_at": "2026-12-29 22:49 CST",
+  "updated_at": "2026-12-29 23:47 CST",
+  "last_checked_at": "2026-12-29 23:47 CST",
   "alerts": [
+    {
+      "id": "9fd4475b482f37a4",
+      "label": "5388 中磊",
+      "title": "中磊11月 EPS 0.56元 衝刺北美市場",
+      "source": "經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPNmxrXzFOb3hWRElOYWRCNExWaDlQNEd3WC1ZdkJET1MtOW5PUEVTbzhYekFMQXJ6NEx1MVh4eHU0MUU4OVhaMkdjOVNFbWxCVWVJRmhUY0ptZ9IBX0FVX3lxTFBMOVgxcUE0NDhVbnRYOHZNdmltNTVrUDBwWHB3ZGxFalRySWh6ZjRQbHp6TmxNd3BIc21UOWNZc3ROOTh6aGZURVl6QXFDQzJwbE1zVTBaNV9ua2l0R013?oc=5",
+      "pub_time": "2026-12-29T23:25:51+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "17e74ea80152ee35",
+      "label": "總經／出口管制／關稅",
+      "title": "【即時新聞】輝達(NVDA)受晶片禁令衝擊，美債殖利率破5%壓抑這4檔AI股表現",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMF9QUHdYSFZpMVROdk1PMW9fMUloSlRJa2xobnV3WDBDRDQwXzNxS0hxY1U5UFlZbEczRXc4ZUN5c0xkRkhRcmhobzlPeS1OQ29NcV9uUTQ1Y0N5d0dqRlAwV1o0SXpvallDcHVXSHhMWUlxVGlvc3JwckhINnNqd2pCMldDTkx5R1l6cEFFcnA?oc=5",
+      "pub_time": "2026-12-29T23:06:53+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "228576ed6159fae3",
+      "label": "2330 台積電",
+      "title": "台指期夜盤崩跌近300點！美股4大指數開低狹幅震盪 費半跌1%、台積電ADR下滑0.46%",
+      "source": "Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQNDRSWVlYSHhOY0NCX2pUemlVUWluaC02cUdIN0tJeFMwT01pc0N0N0NEekdCMDZaUmtGaWNxMDZJQTZSRnh4eXVsaWl4M1pEelpvMWR3N0RRRnRibE1TQm14TldDTlVHR1Jlb0ZWdm5jVElZaXpCdVdZWEVQQ3dYZmttTkxPbXl1djhHQ21aRk9KTk9kUXhuMmc2RkUwX1FvNW9VX2pQQkNreGkzMDFLRnhJT3VVem1ld21wVmhlbnhhZnpDYzZuSGkzXzR4LW1rTlVmdnNxUEw2LXZQX0FLSVVZSHlwQUdIMnM2UEJpdUFZeU9pNXpkN0ZvUVJHdXpTblNURUY4LTJQcl92YWRTSF90NnVtcW84Tmc0R1ZzNm5iLTdpd29SbjE2Qy1nT3RnRjdCN3VsMzkwdUVnaVdJb2x0T0syUU1wdE5GWVlYVVdpOTNhSVZlS09Ed29aUUtqTmlhZXhtcHJxZGo0U3VmUUYzWVVDdXYyTUlJQnBDZVJXOWI0Qy1aU24wTFNkdGQ0bktWbkd2VHVfQXJLdHRQU3NKcE5JR1hFM1M0Vk01eXJHNU12T2x4ZlA5WEVwdGc?oc=5",
+      "pub_time": "2026-12-29T22:50:00+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "2cf98d9eef040404",
       "label": "2330 台積電",
@@ -612,45 +651,6 @@
       "pub_time": "2026-12-28T22:43:00+08:00",
       "tags": [
         "股利/資本"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "b34bc3ad474ee661",
-      "label": "總經／出口管制／關稅",
-      "title": "【即時新聞】美國擴大晶片出口管制恐引發台海衝突，輝達(NVDA)等半導體類股盤前走跌-川爺講美股",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQckUxVW1ER3RxQWwxVVVfQ0VITm1MN1UxU18xd3dOZzhwSm85UTBSNEV0bUNuTjFNTjZUTnZiQUJMUWdoTXhzRDB1RFpWMFExWEdmcmMtSFM5ZnFrNzdyM2NqSFBWekpvMDZ2d21lZDBjbWVRcTFSZGFFQVNtODVrMVZ0Yw?oc=5",
-      "pub_time": "2026-12-28T21:52:38+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "34b0e9eb29968180",
-      "label": "總經／出口管制／關稅",
-      "title": "晶片戰升級！《出口管制現代化法案》上路在即 美中AI供應鏈全面重洗牌",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOVF6STdLNGNBUng4UXZSa3ZXeGttUVhONmplX0xsNFg2NDB6QllLRlhDSTNBWWowSGRvVXRXX1ZHcjE4bXF3YmFHMHNjUVdNNHY5a0dnYi11Szg1SC1tdHRkLWhhWXVxeW9JUmh2dHBqeUsxTGhWUzRrTDR2Y1pkZzFWcEduc1k3YTFzUFJR?oc=5",
-      "pub_time": "2026-12-28T19:00:20+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "b954ba71c32bb090",
-      "label": "總經／出口管制／關稅",
-      "title": "美空襲古巴加劇緊張！晶片禁令衝擊美股期指全面重挫",
-      "source": "民視財經網",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DZjhjdllFcE1qMkUtUzNpaFhkbWNVSjctbTZfUmFRLVdwYk5PUVplbElLaFJCbkhxODBOZG9SaEswOG9lRU4wM0FuVEY1czh4d3VwbGp5Qk9uWksxYThKcXlhNXJvQQ?oc=5",
-      "pub_time": "2026-12-28T18:55:43+08:00",
-      "tags": [
-        "關稅/監管"
       ],
       "impact": "",
       "summary": ""
