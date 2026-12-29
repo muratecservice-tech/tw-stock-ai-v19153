@@ -1,7 +1,46 @@
 {
-  "updated_at": "2026-12-29 13:51 CST",
-  "last_checked_at": "2026-12-29 13:51 CST",
+  "updated_at": "2026-12-29 15:17 CST",
+  "last_checked_at": "2026-12-29 15:17 CST",
   "alerts": [
+    {
+      "id": "6bd453fd51513169",
+      "label": "總經／出口管制／關稅",
+      "title": "中國軍校採購輝達顯卡工作站 疑似鎖定改裝版規避美晶片禁令",
+      "source": "商傳媒 - SUN MEDIA",
+      "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxQSVJLR3RKS1hPLXJJVFBfTmRqUlp3dUJ5WDhCX25hYWgwTVZ3dzRTdjd0bVhyM3hMWFVNYWxEVTljYndYem1aaVhXWFVWZUxRVmt6clVZN2pxRWd1WTVHdTRKOTNmUVZ3WkNxUks4cjNMbkhrcVF2YzhaZTQwOWNhRUdmZU9mb21LWTJxUVJiZWtiMkJsdktYYl9KUGxKMVBRQklDcnR4RVJ1OHM1azFQeW9remUyRzc1Y2ZvTUNjbXBPZEZfUVlsRzI0YXpiRk9kV1dNQTVnVFNuTVF1NEZvVFR0NWFISEVfUUJmUVRzSXNJSk9PLUNWanlydHZIVWFRMl9oV3JrNXo4MGFVMjl6RkZmWHB0cE5xeDRQbTc4TGtQOTBvdDVZeDM0TnNrSnhaVXVxOWRoRGhwYmg5cFh1RkZvbVVEYmhfaUNOODZTblhuTzZYb2p4U1cxZVpDNHhXM1FNb18yRFA1V3dtR1dZUDZ3TmhTQ3c0NkxFLWVTZ1AyZjRZR0d2MmNJcWEwSWdjVFRZcEZ0Qm1TQ1VKdnRjS01NaW9iN3l4ckhN?oc=5",
+      "pub_time": "2026-12-29T14:49:23+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "fff598243a226ec3",
+      "label": "2330 台積電",
+      "title": "00929大換股會影響配息嗎？台積電、半導體股入列成關鍵！最新持股與收益策略一次看",
+      "source": "vocus",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJYkoxcVBUYVcwU2liajVaUkJQT2lFNVdyU0thZzhWbkhTdEQ0UnZLVDN0RUNVTVZaYjZVdUh5dGhYbzBKdHJQLVNTRUdyT1VnTW8tOHVCUE02Z2lFa2fSAWNBVV95cUxNR0FQeTZSaF9vU184NnJQOHAyRnY0VUR4VDRjbDZVRnZQcGVLOHNDNU40LWtsVlVsMVdWbmR5UGo2SXZLaDZqWjFiZGNPMk54X2l0eUI2Z0FicWZ5MGxaZ0M2ZzQ?oc=5",
+      "pub_time": "2026-12-29T14:26:39+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "578baecf85a905ba",
+      "label": "總經／出口管制／關稅",
+      "title": "討論牆 | 輝達無懼AI晶片出口管制法案利空，週一開低收升0.01%為科技七雄唯一紅",
+      "source": "LINE TODAY",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14YTNONHJOa09RS29TY2hCcFBIMEE3VjA3c0EzQUs5Y3IwUDFhUmk4SFdrQU5XYmhTNHpPWmk2eE15dllFeklIYWZSTmQtMDhXQU5OYWhXMF9rZDNDZXMwV0hKT2Y?oc=5",
+      "pub_time": "2026-12-29T12:36:16+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "806d2f633907b8af",
       "label": "總經／出口管制／關稅",
@@ -615,45 +654,6 @@
       "pub_time": "2026-12-28T11:12:12+08:00",
       "tags": [
         "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "3113170310bfc05a",
-      "label": "總經／出口管制／關稅",
-      "title": "特朗普稱不會簽署晶片出口管制法案「免損中美關係」",
-      "source": "BBC",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GMHV0RHNDaDdnOVdmZEhBcTZwREJ2VzdaSm9CdldZZFNpUWZycmxBU2JPU0ZFa0k1SVZyZDVLenI2QWFLbHotYklnQUNIN0hqWENQTm55SEdmd1ZUd0I0UFVaVUlRN2PSAWxBVV95cUxNMnFQQlhoVFNtTDlsVHU3TzlXV1RtdDBIQ1B3N0dnNmMyM05nNDVoNnpGY1JVQ0puY0JSWm1TZXhIVUJ5ZkJLUWpUd2JmeXljY082R1dRLXZyay1nUzA1alFtWElQb0tBakFBM3M?oc=5",
-      "pub_time": "2026-12-28T11:04:39+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "5a70b367713973fc",
-      "label": "總經／出口管制／關稅",
-      "title": "川普大轉彎！宣布拒簽晶片出口管制法案 若未否決明年元旦仍生效",
-      "source": "FTNN 新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jRTNtWFpWdW10Ym52U290YVVZcmhwLTNKd3hQb2tFa0d2NWxaUktWeHMyN1dpaktNYmN4Rm5uVmI1NDRveFZhazFRQQ?oc=5",
-      "pub_time": "2026-12-28T10:56:00+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "3771527bece7fbb2",
-      "label": "總經／出口管制／關稅",
-      "title": "川普再改口不簽晶片出口管制法案 不否決讓其自動生效、稱傷美中關係",
-      "source": "商傳媒 - SUN MEDIA",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcHcxZkxPNGdxWWlLb1o2ZmFjZXRIclU1V05EcWlOOUFyYU4wajlzZTM3MU4xTXVBSGlBaHpFUEo2RUxTaEpEZVlhNHZkazM5TmdNUXIycDZMTzVlc1FXODhaMzVrVW5vQU9UM24xVUx0aENTdDJsQ2YwU0tDbTIzeFdJSExOM2pVQzVSU1dxRGI5dVJZcTFUYXNRTGdHM2p5R05DYzFuZw?oc=5",
-      "pub_time": "2026-12-28T10:53:41+08:00",
-      "tags": [
-        "關稅/監管"
       ],
       "impact": "",
       "summary": ""
