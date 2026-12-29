@@ -1,7 +1,85 @@
 {
-  "updated_at": "2026-12-29 15:17 CST",
-  "last_checked_at": "2026-12-29 15:17 CST",
+  "updated_at": "2026-12-29 16:54 CST",
+  "last_checked_at": "2026-12-29 16:54 CST",
   "alerts": [
+    {
+      "id": "980ceec62fa3b855",
+      "label": "總經／出口管制／關稅",
+      "title": "台灣晶片送中國封裝就變中國製？川普說法引爭議，美國海關2案看懂產地與50%關稅",
+      "source": "maygoddejia.com.tw",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdThjWEE1YnlpWVJ4cTRZLW5QUkw2VGg0YTlpWFNGOHI2ZmNHS0h0UGE1a19hRl85RHpwU0l2aHI5emtySEdoV0hCQ1RDLXE2eFB1VEVrcndDa29PTnJNV1plVXRnMUxMQ0V3MFU1V29vdlVQMUthNXRwSGtxbmg2OUZ1VQ?oc=5",
+      "pub_time": "2026-12-29T16:16:51+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "e1ea9c102ccc71f5",
+      "label": "總經／出口管制／關稅",
+      "title": "切勿輕忽美國《出口管制現代化法案》對台灣「受管制」晶片供應鏈的影響 | 科技新報",
+      "source": "LINE TODAY",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zbE9YZ3V1c3FkeVV5MllTTW9oaEpjNElCM21GRTVjZ29lSjlFdkdvVnNURDFBNlNvbVRHUGRoNURjb0NteF85cDltUjRRX2FYWFhkWWFR?oc=5",
+      "pub_time": "2026-12-29T16:01:41+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "8ac94d26c3152d08",
+      "label": "2330 台積電",
+      "title": "2330 台積電 - 狂飆 904 點、86 檔漲停！量沒跟上，你敢追嗎？ - 股市爆料同學會",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvcUcyN0tHdXBXY2xXNnZlblRzT0lROUVVNGI2ZjkySXdpUkV2NVc5UXRndHpqaC1ybE5na0JtV1U5VktKNl8ydWE4blMyNkx1NUlfaWpGN1c?oc=5",
+      "pub_time": "2026-12-29T15:42:07+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "ba302f6433aad9c4",
+      "label": "2330 台積電",
+      "title": "研調：台積電今年美元營收衝新高 第4季占市場九成新增業績",
+      "source": "UDN",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HQXdnTFpJNHAzbVJydTZCUkdGckhRbDJSb3ZNRmhCWWJrX1NmNmZjNVIzcG9iMTVITzZ1VjRfRWlBNnh6ZnE2d0Rxb3kzS3E0aFkwOVZB0gFWQVVfeXFMUFN2c2puWVBibVZXMFN6WEtRdHZKRUE3VzVJUy1jVWpHMTBMNmUzTzN5dm12T28teXkzWHZWeDVhYUVnNmxId1VoYTlCOTRiSTdyN0gyeVE?oc=5",
+      "pub_time": "2026-12-29T15:33:24+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "adf72a69675d12c4",
+      "label": "1229 聯華",
+      "title": "今日漲停股｜台股強彈904點收復38K，ABF載板、矽光子與矽晶圓領漲1229｜豐雲學堂2026 年 12 月",
+      "source": "永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxORHBCeVZIQmpSd2J3UEJuM3Y1ckU2UW5pNXlIaVlnNjhGMlpFYXFqenFwRFlJNXVZXzBfUV9famNOR2FNWXdlazNNRjU0b2o2UFZLdmFxN1NUYk92VlllSVVKMWpJTm9yV0hSZWllTTFaYnRiM25qVzZXeVhEZE5CSHJHOW5ybnZrNEtCS21LRVZ1SkVoNkVBanhkYkJyYXFyemgzLThrRFMyWVdTSU9GVnYweXpIWHMzVGswUVZDdTFGelhyaFY2SVNvNjMyNUtpYWw0UzdxSkNLb2pqMjk3Q0FJcXVrWXY1dVV5M3BleVFnUmJvX3VfTG1kdEo3VEdFUy1WSmVLSjh2LU9hX1kwMkJJTklNYzA5OEhLQUsxWDdPempxby1KM040YkhzVXQ1a3lKSDVndElIMklJQTkwNlZPQ21sUHZHelJiVFIwamxPWFFXYl9vMllIekNhclZUNDV3bl9fanNYNnFXWDNxSmVOQkpBVXNHZEg0T2dFUXlnbWRBV0h5bVc4WFNoTVhIOHhIdXFfSGRLNXhhaTVVTFFlZTNEZjlYTXV3Tw?oc=5",
+      "pub_time": "2026-12-29T15:30:00+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "84beb50ce9b5dc28",
+      "label": "2330 台積電",
+      "title": "傳台積電(TSM.US)明年先進製程報價調升最多一成美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "source": "AASTOCKS.com",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUFpENGFwVzBUMC02ZUROYnhQRTg3RjNESjBuVW44MFZFa2xfaFBTZHNFUmgxZjBXcUo5djF6dktWbnhpM1BWbC1sbXNpNGdGdWFiSlBWTngwZjdTU3E3VG0xWVdpclh1YzFMbkVMZGo4SmpVUlRBRDJLbmpOSm56aXlrTTJka3E1ak5V?oc=5",
+      "pub_time": "2026-12-29T14:36:00+08:00",
+      "tags": [
+        "評級/目標價"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "6bd453fd51513169",
       "label": "總經／出口管制／關稅",
@@ -576,84 +654,6 @@
       "pub_time": "2026-12-28T12:12:00+08:00",
       "tags": [
         "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "5355b6ad908d553a",
-      "label": "總經／出口管制／關稅",
-      "title": "川普「不簽也不否決」晶片法案、驚語台灣屬中！輝達財測早剔除中國為何市場仍怕？",
-      "source": "蕃新聞",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51ZDViQjFoNEExWWVQYzJtSUpNaVpQTWtGUkI4azF3N0ZnMTI0bVdTTnJTay1iblFPc0psdk1OSldOWUF2Vlo0M29WT2JQeTh2aGc?oc=5",
-      "pub_time": "2026-12-28T11:31:43+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "526092a4ce9faa33",
-      "label": "總經／出口管制／關稅",
-      "title": "我不會簽! 川普對出口管制晶片法案變臉 稱損害美中關係 還批會危及台灣",
-      "source": "Newtalk新聞",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tUTVIa1pUYXl5bDJESXV1VmhXSEh3SXFVNkpoYTh0ZGlOc2hscDJ4YTY1YS1FU1oyd1c1Wm9IS1pWNjRXVWlUUDA1S0VtWmFHYk9GaTlmRFlrU1U?oc=5",
-      "pub_time": "2026-12-28T10:44:33+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "fbede02c85b36391",
-      "label": "5388 中磊",
-      "title": "【即時新聞】中磊最新營收大增55%，外資爆量掃貨2.2萬張還能追？",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZGRRQWFmeDFEcXg4X3ZuR3NrSm5sd2xnQ0RkSmdqSGxxSlV0TS1RSE14VkhiRVZPVzFaR0dnYThBaDBqejNFX3MtS1RURWVQalhiSDB2QUo1LUl5dHlFTk83dzVzN3ZnbnpSQVQzN0FkX0tiWlE0enp4Qm9TcFAxZmsyWlFQRGtucEZQR2FxMDc?oc=5",
-      "pub_time": "2026-12-28T10:23:02+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "df0f28909688c75f",
-      "label": "總經／出口管制／關稅",
-      "title": "降低對輝達依賴 DeepSeek聯手月之暗面導入華為晶片訓練AI",
-      "source": "蕃新聞",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xbzlMZzFSeGZvQk5IQ3pMRkNNUGVDSnp5QTZHdHUwOEVDc3Zpdlh5eFlCbVBkNU1Tdk84Wk9FZ0I3NmxfSEVpOGJNbUd4MlUtelE?oc=5",
-      "pub_time": "2026-12-28T10:09:38+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "1cacfc0d9773d4f3",
-      "label": "2330 台積電",
-      "title": "獲女股神、外資雙重加持！台積電獲喊3500元目標價湧224億奪成交王「這檔」即將參加CES大秀AI布局成焦點",
-      "source": "Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMiuARBVV95cUxOYWktRWJOS1d1RXZLOUVtNFkxV3lfOVkxSXRkSXBQcEsyVGh2clFIblNkTUpRRHNQejFBV05qSnBrV0FTcFlQSVBUX1hwVmRzV3NFbHNfSm03Tk1FSEdzR19NMkVmdFpOa3kwbEJzQWtVS250MllRZ1gxWllVZWdZdE5kVjg1Ul9sd2xpM0FIOXcyQTlzRFVUT1E2U2hKbnlSVy1aaGt0TnY0RUYzQm1QTEpTd0p6ekpad3RIdzRjeWNPWWtpb3JWU2k3NXNaU2l4SWdzRHFQdlZJY3E5aWhIbkNMdHgybDY1bTE0OU1GcElsbW5fbzh4YWc0SE9uRmo3dDFmUkhhNFB2Rk5MRmY2aXE3NnZQMVliRWRoRE9BdE9raDhpZmJXUy1FYVY5ampUOTJBTlpEUGtBdTZ4QjdvUHUwdTVZOG1jVFg4c3RiTWJpeWFXOURXMkFxUWQ4TERWSjZOODM4ZEl6N3QtYzEzeWtVTWNXbHU3eDI4cXBRM1llMXFXdURJWFZVMGxvYlRSSlc0VHFxYXg4ekVqb0FMTlhsRGNEc1psUzJIVFZjUmZ2QkNoTTZKa2dwc2ZoY290TE95R3Qtcmx4RGFZZmpoUENHWm84anBrby1wZW9ieTczTHdrR2RDTkZzZDdqNk40N2NRYTBEODdrQlJ6UkpRaGhtaEMwd2s0MEZoSUxGWHF5RVAyR2pfeTcyeTNUYlhkcGVVZ21DVmdqZ1NTZ05DRkoyeEtVZWN3?oc=5",
-      "pub_time": "2026-12-28T11:46:24+08:00",
-      "tags": [
-        "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "e4cb0cc95d3a9009",
-      "label": "2330 台積電",
-      "title": "美封鎖晶片！ 胡錫進暗示「斷鏈就是逼戰」 台積電將是最後戰場",
-      "source": "Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQRTU3cllrN1ZqR0VfZGhPSWU4WlRidThwMG1FVkMzODB2STlUY1pnZVI4VVY4YmRhQkVMdFJEYWJVQ0lzLUx6NkI0MDA0M1ZYSUpaRGEySFdTb2RsQWd6WGEyaUVCNUVTWlJWd0VHcFFfWEdQbXF2MDdLSXloWVFkVzlqcUdwVy1GcWt2VmVCVkdhaTMteUN1RzI3Z09UZVgxOXNHWXUyenVEdFFsTWZ1ckRPWEVQZDhvTWtvRENhb1g1TXJvdDhVSlpwTGpSSURXY2VHcXlEOEtvY1NoSW9Sazk3TFdoRzNNcmUyMEhtTE9DQWpNU0swa19pcVhVSktRNXI4dlJLaldjUGJYQTdpcDNsbVNLdjZpRVRueWs0LVgycjVURmJPS2ltYl9hQ1RfQkRUVGYzbGN2UjBhc3JXQlQxM0ZWQ2ZZZzhzSHRIbG55eUUyZ052ZnhNbjJaMU5ib2hET0N2LUltZDZRWC01a1U3c2NRd3NadzNlelJrX3RtOTd1dmdwUXp4WQ?oc=5",
-      "pub_time": "2026-12-28T11:12:12+08:00",
-      "tags": [
-        "重訊/異動"
       ],
       "impact": "",
       "summary": ""
