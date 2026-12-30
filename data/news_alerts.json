@@ -1,7 +1,85 @@
 {
-  "updated_at": "2026-12-30 15:01 CST",
-  "last_checked_at": "2026-12-30 15:01 CST",
+  "updated_at": "2026-12-30 16:08 CST",
+  "last_checked_at": "2026-12-30 16:08 CST",
   "alerts": [
+    {
+      "id": "9721642b8c83aa6e",
+      "label": "2317 鴻海",
+      "title": "鴻海11月營收狂飆49％、前11月突破10兆！緯創砸逾百億擴產又獲ETF青睞 外資卻示警1風險",
+      "source": "Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxOR2JWQ093UjJXaGRPb2xBaXdqMkRIZ2VxZkpxZGVwblhhdkFtYmEwTUpUYmFQQ0hHa2pCRk9FV3gxM0JxcllSX01xcnZNVUc4OU9JVTgwZkVVRGI3WDlNZzhFVVlZeF9pdGpkWEo3WXNVSUxDUGJpV2U5QThTVTdIUjFLRHhYeWVZcmxSWjdlY2VTcGsyc214bk83ckNuNmVFMzFSQWhVOGxyeHFjVjRNQklEYU1ac2JMbWFDVExpbzU3MXdRaUtjTWNDdVM5YmRzSmxnQU4tOVB1d2h0WVR3Slc0aDB6RmVtR1h1M2xLR3BYbFdpRVhwU3JENXpWY0tRbHVPMkZ0U2VMclFzYmpfY0xpb0FXOXZUMXBKUEdvQkc5QWxOSnJ6Z0VkOFhycjVsVzVaeFc0a2dQem9TZ1B0SHo2eENPRk9iWkJrWlE3cFZrQ3JlUGphM2dqMURyazZnLTJ1cEQ2MDlLOW1QUUtpRHgxSW94WFpjX3dJNTJ1VDZiSGV1R0NEeXZVenU5UUt1WmJmTUpnOGdPQ25uanE4MUR4UjVNQjc4Qjl6MGpoOVhhb0dZNmlzb3ZENGhfTnNaSGg2alhhdmlQU2tmc2xkUVNobHRpcjFiMnBkR0xwUFhBZ00?oc=5",
+      "pub_time": "2026-12-30T15:50:05+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "b3c3a794d59fdce9",
+      "label": "2330 台積電",
+      "title": "台股翻紅漲301點收39,075點！熱錢衝資安、航運，台積電尾盤撐盤",
+      "source": "理財周刊",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPOU40NzU1Zk1nMUxUaTJyX2ltMHBiTnY5a0xzZDB1RE5CVWF3Qy11V1JobTlSZmotOWdMVjZobVdiUEUyRkR6Y2FOcTRiMXYtWjJZMy1rMmM4NWlvX0VFTThBV0NVODd3ZWRTSTFqcw?oc=5",
+      "pub_time": "2026-12-30T15:18:34+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "48193e756bc4d621",
+      "label": "總經／出口管制／關稅",
+      "title": "專訪》哈佛教授史兆威：晶片不像飛彈，美國出口管制恐適得其反！",
+      "source": "遠見雜誌",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VbU5QR2NKUGItbEZVRlBJX2NZalRyUVNOblBKdUE5WHBILW42QVVHeVgzY0ZmdGRnQjYxeUIzR2VoNWNSbDFGeUctUVpRQQ?oc=5",
+      "pub_time": "2026-12-30T15:10:00+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "2fa0b4327790f6f9",
+      "label": "2330 台積電",
+      "title": "聯電ADR轉折價 台積電ADR跌1.6%",
+      "source": "Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcUVuSFZCVjVrUC15VVZaLVhRSXZ5NUpwQmtLLXljLV9EMmNJdVN3anctX2o4NllISjFrakFNaUFrTXl6OXlsZUxtUm9takliN2xYY2hteU1hVGNkMFZ6SzJRbGVDRWNhU1ZKTXRwZzFxQVlDZDA4djZHbHd4aTZVVy1ObHMzODFzTkpSZWl1MFBLR194eVBod3Y2aWdRc3VIZTJrWndGaFJ1ZUkwODNsVjZYaC03dUlzRmF6UWk0N25sUDdMQUNpaDJiaWE?oc=5",
+      "pub_time": "2026-12-30T15:00:00+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "95ebdec84ae6bffe",
+      "label": "2330 台積電",
+      "title": "台積電尾盤急拉助台股翻紅漲301點 成交量急凍創今年次低",
+      "source": "BigGo 財經",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0azRCSlE4Wm50dTM0SVNwcmlINm51emE2X2ZzbkNzaXplR3g1bVUtdGszVDZ5SGpDRlNoSTl2cFZJZTdFMGo5TWhJdXBETUVoX3FkdmZ0eHl2NTIyaDlaeEFmVGlFV3RSNWRXM29FMGFZT1ZyMU4wb3BR?oc=5",
+      "pub_time": "2026-12-30T14:55:00+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "c2095899c5518ae1",
+      "label": "總經／出口管制／關稅",
+      "title": "【即時新聞】輝達(NVDA)晶片禁令前夕股價跌逾1%，高點回跌約25%關注後市",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeTRQN0xTajk4VUxnc1pwbUFhV0c1bHA3Z1JiVkJULXNGVXVHUkp4dFhxOFFuMlJuZ01nRjJSbzhrbV8zWUw3b1JJXzhmeU45VjdSRWs3NE9KeXdfLVlRYVlVaGZaaDRfdVVvZ005ckhuaUdfRE84UFpEWngzbzd5U05XNXlmNjJKM2ZacU5FdF8?oc=5",
+      "pub_time": "2026-12-30T14:07:30+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "6a6942899ef889ce",
       "label": "2330 台積電",
@@ -574,84 +652,6 @@
       "pub_time": "2026-12-29T20:22:39+08:00",
       "tags": [
         "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "6c9f104d8b35e868",
-      "label": "5388 中磊",
-      "title": "【即時新聞】中磊11月每股純益0.56元年增87%，受惠北美寬頻商機推升財報亮眼",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUC1CUkVsV1d4RzlPVlpIaFhjVS1SY0dIaW1oRFRzaEJPNm1LRlBIR1dDdnBWOVFEblNoN3hxSFlXVWduMm1qRTFEaGM4cHJvcDhKWG5nZE1GcFQxamM5X3lKbGFOMUhnOWVuWWlVTW8wY0EwclQ2QjZFT2dvT0kxM05BRUJDc1V4U0l0dWdOM1Y?oc=5",
-      "pub_time": "2026-12-29T19:45:06+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "2e1f432c4dc9d2fa",
-      "label": "5388 中磊",
-      "title": "5388 中磊- 台股7檔「抓去關」新名單中磊明起處置到1／8 - 股市爆料同學會",
-      "source": "CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1SUw0LVRoMGxMcDdRZzVWbnlPYjVkM0I3RFFGaE9fWE1YcmFoeHZtYnlSYlR6bjIyei1TakY0b3l0VlFfRjFIWmMtNDZZX1FWdXdGdzFIR3A?oc=5",
-      "pub_time": "2026-12-29T19:31:24+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "ff76bb0e542af3b8",
-      "label": "2330 台積電",
-      "title": "2330 台積電 - 整理法說會時程與四大觀察重點清單，方便提前掌握多空風球- 股市爆料同學會",
-      "source": "CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91ZEJVRlRIc3I4N1c0cjNoOW5OZTRiWDl5MmFaWHZBRGxRMmZpemRsdENraEpXb2d0Zm1XaEhBYXpkdVo5SUVRaThFNEtKWHlQYXVkQjBzak8?oc=5",
-      "pub_time": "2026-12-29T19:11:37+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "116fd93ed7274d30",
-      "label": "5388 中磊",
-      "title": "中磊、奧義賽博-KY創等9檔 12/30起打入處置",
-      "source": "自由時報",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mMzBfWEJRWmg3RnoxMnJpd243VXRWdHdlUTY1OGxMdW4tenhlQ2lsazNMTXV5RDVJeF84SFBkWFd1cVZRSU1KWjdfTmxDSC0tV3Y4R3RyQ0g?oc=5",
-      "pub_time": "2026-12-29T18:40:03+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "931fa2a3d2b369ee",
-      "label": "總經／出口管制／關稅",
-      "title": "史上最嚴晶片出口管制將上路 經長：對台影響中性、訂單仍看增",
-      "source": "自由時報",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OYmZwaDBTb0xCVlB5WEQxc3YwTG9VY1ljOVlzTENhWTd6SGlGRFBqQVhUNXdQUENKYXVuajNxUkJxcnRMbWIxUEtiTF9CYVRxVnU1T0w2b0M?oc=5",
-      "pub_time": "2026-12-29T18:36:05+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "0f9c7f6e7bd75d9d",
-      "label": "總經／出口管制／關稅",
-      "title": "輝達風暴引美中AI戰！出口管制升級，全球算力版圖將重組",
-      "source": "遠見雜誌",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUMVpYMGxDaDJMWE02cW5fYk5tQVB0aUUzd282dndNUXNObGNYNDU3Qy1LNUdMa1ZqSVVGSU1HZUVpM09XTjRDWlRWaG5KUQ?oc=5",
-      "pub_time": "2026-12-29T18:19:00+08:00",
-      "tags": [
-        "關稅/監管"
       ],
       "impact": "",
       "summary": ""
