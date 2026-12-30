@@ -1,7 +1,87 @@
 {
-  "updated_at": "2026-12-30 13:52 CST",
-  "last_checked_at": "2026-12-30 13:52 CST",
+  "updated_at": "2026-12-30 15:01 CST",
+  "last_checked_at": "2026-12-30 15:01 CST",
   "alerts": [
+    {
+      "id": "6a6942899ef889ce",
+      "label": "2330 台積電",
+      "title": "台股漲301點收復39000點關卡 台積電撐盤、資安股多檔漲停",
+      "source": "Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOb0VOR0dMY3NBTWtKU1dqdTkyZjI3dFRRaUU2ZVJESFhuWmlWX3VZNExxemYyREU5SUVQbWgySk1GVW0wSnM2RGVTVWgya1lNV3hKcUVxc0lSRXJyQXVxem0tNnBSczhPb3dycXV2UDh4eHAxWjNTaWlvQXNRTWZqN0ppV0I4QzJTdmVUSEFYNVBmeDh1VmZqLXBzaXJPUnRiVlBEOHpuT2N5bzh0TUJCOUN6eEItSGRGT2xXRndIQWN1R2JWZWZTMXk1aWdITkE5OUVSbjJXcldONk5QR0V4aDNSVGJuSHV3blFmZlR5dWg0SUszSGtlQUdfazMzZ3lWSE41SUt4bjRrODVBNXNvbUVGdmxEQnQ0TXFud0JJaFVjYVRWNTN2ZXJpTkhaeHRZa3laVm8xczlpZ3A3VFkwMUdJRk5HT0NmZUE5XzJwSWtJOXRxNHVEcGExek01ZW40Y28wWVlRQQ?oc=5",
+      "pub_time": "2026-12-30T14:49:33+08:00",
+      "tags": [
+        "關稅/監管",
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "d39e57816f703e68",
+      "label": "2330 台積電",
+      "title": "台積電反彈近11％還便宜？大摩最樂觀上看3,720元法說會前拋4大提問- 證券",
+      "source": "工商時報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVMXg1N2tLaklnOXRURXNZeGFPdnRYTERGZ0VEVnA4T1I4OTlobFQtaEU1aWhrbXloYlNWS04wWi1XYzdSYmI3MUlWc1NVNHdFWHJyU2lnNlFSbHBKaG9F?oc=5",
+      "pub_time": "2026-12-30T14:45:00+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "9862032865c9fccc",
+      "label": "2330 台積電",
+      "title": "【即時新聞】台積電季配息逾1815億即將入帳，下次除息調升至9元引關注",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ3d0cWR0V2hOcGFlNkg0RlVhQW81TzdQU1hpTDlQNFhlakZPWXZtX243Q2w0Qlc3MjF4ZjJtQVdrS2xtUXg2UlNCYUhPRzdGTFVWcklQbFp0clB2UFgxcWt1RWJ0bG5Xb3R5c05YUE9id2o3Nl9iN3FBNEdiQWpxUU04aWFoS1RNWU9XeExKTGU?oc=5",
+      "pub_time": "2026-12-30T14:43:19+08:00",
+      "tags": [
+        "評級/目標價",
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "c11abe4fe4bc9d9b",
+      "label": "2317 鴻海",
+      "title": "鴻海新加坡子公司增資越南電動車零件廠 投入3.7億美元、持股維持100%",
+      "source": "鉅聞天下",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wYnIzR2FyV3ZXRXFxTHNWSDZ2WnI0M3BFRDJibURxNEZZU2JyQkdoM0lXdGZ3X3dnRWM0SlVPVklPSy1VNndaX25ObUVaVllkc3lVZDdhd29yaTFoRkE?oc=5",
+      "pub_time": "2026-12-30T14:26:00+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "16525ae27471871e",
+      "label": "2330 台積電",
+      "title": "台積電尾盤發動了！台股收漲301點 站回39K",
+      "source": "東森電視",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HTkhLNGM3VGI0aHhrLXpPbTZGbmFLVG9scXcyQks5VnpneGxsOGZVS1p6MkpWa1d4emdsMllIMThsY3VHdUtQZXM3SFpadURxbzdNVEV3?oc=5",
+      "pub_time": "2026-12-30T14:14:00+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "35a3cdefb9f2b198",
+      "label": "2330 台積電",
+      "title": "台股開低走高漲301點 台積電領軍資安股強勢",
+      "source": "美麗島電子報",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HTC1NMU96a3g0cE0wRjliODNOaE9Mc21yeEFSa1h3Mlc4b2p6V3VoMkMtVzBWZWhzQlFsQzdxcmpUNGk5X0lMQ2VuWW5lQVBMbEZLaUxQb1V2ZVhaNE9MQVlobUcyVWZlRTlFT2EtWXZmbzBBVXllQmJR?oc=5",
+      "pub_time": "2026-12-30T14:10:20+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "9a2aa426dac36307",
       "label": "2330 台積電",
@@ -570,84 +650,6 @@
       "source": "遠見雜誌",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUMVpYMGxDaDJMWE02cW5fYk5tQVB0aUUzd282dndNUXNObGNYNDU3Qy1LNUdMa1ZqSVVGSU1HZUVpM09XTjRDWlRWaG5KUQ?oc=5",
       "pub_time": "2026-12-29T18:19:00+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "c1849b2f48272d89",
-      "label": "5388 中磊",
-      "title": "台股7檔「抓去關」新名單　中磊明起處置到1／8",
-      "source": "ETtoday財經雲",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MdmlpS3ByYUNPU2ZiSUZic2ZaTWI4aHVHRDRfR1luUVBzSnBIYVJPcHU4cXBFWGZVTHRvWnVtdlhvNUhTaFZIMDdKbGVJRzIwMXfSAVBBVV95cUxPbmNsV2p1R2Q4alhWT3RhN1lFVkJwdFpUWXVmaUUwMENqZVdudUN3aEFMWTh0OHFKVGZFaFJFcTNTSXNWeDRpbFVDVE80NWNfcA?oc=5",
-      "pub_time": "2026-12-29T18:17:00+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "3d24626d14d1ca34",
-      "label": "2330 台積電",
-      "title": "【美股盤前】晶片禁令再升級，台積電供應鏈首當其衝？（2026.12.29）",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUkNudHhndWFSZTQtQ3lKY3Q3YlROaGlpbUg0d1FwVEE5aEhCaGJGU04wM3p5QjNNbF9JLVdlSmd1RDMxRS05TEZmRTJVQjV6S1htZFlsYTBFRGlwV2VlbF9OV2phMXRiWHp5VGZWRGR3b3YtS3l1ZXp6OTZkdC0xbUxTS0VYZmlvWjE1OERn?oc=5",
-      "pub_time": "2026-12-29T18:02:36+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "37e25dd7109476a5",
-      "label": "2308 台達電",
-      "title": "AI股反攻！「這檔」3日漲逾千元、攜雙鴻、創意漲停 台達電、金像電漲半根",
-      "source": "Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOblV6eUc0bFNoYkFqZEx6MzFoRnU0a3FIaml4SEZaWlZObUYxZnlZQldReE5odjBXTENadHVIYXpUV2YyYno5U1U3dXhwc01yM0lnQTlxUWJpS1psZG5nNEdYbFJITUpZTlpwV1FES1doc3dlWnNZNFBlZGdsS0NrZ3NkYXBBMmVxWVZrQjVRSGl6clFzMGdnSHlidmV3UlhfeW9oZmNPazhQaW8yblMtUm9CdmNNQWJTWEE4bTdqeTFZMGs5bVJBUzhoQUw4Z3ZqejFjaEl4RmJ3Rkd3cGIxSFZvdkVxSHp0ci1hZ0RsN3dwNHVSQWhzTnViTGQtVWRwUVdnN3lPVE5TVEwwZWp6dmRsWUtBUEFEOTN6cUd5X1RTbXNUQnJ0TjBpYVNSbEZh?oc=5",
-      "pub_time": "2026-12-29T17:46:00+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "a4dbdfeb8b329102",
-      "label": "5388 中磊",
-      "title": "中磊獲利／自結11月每股純益0.56元",
-      "source": "UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1ZGsya0VLWXlNY0I0SWl4S2pFRG1FOXl3aVM2cENEYWp0aFViSXdxU0tYWHRKajFmV1Fncjl5Zlc4QU5YU3paOVduWWFHcjlr0gFWQVVfeXFMT3V5SVJkU2FQNXdaMkRCMGh4dm1NUHBOeGhYbExMZkw5NG9yNHowMHJQMXRkeUVIdFF1bENfRFdqdWdRdi1nY21QekZ3ZVk2R0kyQUNieHc?oc=5",
-      "pub_time": "2026-12-29T17:28:11+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "8cab2892c4729c7b",
-      "label": "2330 台積電",
-      "title": "傳台積電(TSM.US)明年先進製程報價調升最多一成財經新聞Financial News",
-      "source": "AASTOCKS.com",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOU5DZTZFbzhEelRYY2k4R0J0SEJyT1B2RGZNLTR5dks3YnluOTJROVdtNE1fbnBQc2Y0d2Y2TGplZk42Q0VLc21JY0FwczJ3OE5LTTE1cGlfMTBqaXBacmxDZWhkbnJyNVlpMTZ5cHJ5bjBfel9pamxadzF1cUdsTmprQzVJZw?oc=5",
-      "pub_time": "2026-12-29T14:36:00+08:00",
-      "tags": [
-        "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "980ceec62fa3b855",
-      "label": "總經／出口管制／關稅",
-      "title": "台灣晶片送中國封裝就變中國製？川普說法引爭議，美國海關2案看懂產地與50%關稅",
-      "source": "maygoddejia.com.tw",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdThjWEE1YnlpWVJ4cTRZLW5QUkw2VGg0YTlpWFNGOHI2ZmNHS0h0UGE1a19hRl85RHpwU0l2aHI5emtySEdoV0hCQ1RDLXE2eFB1VEVrcndDa29PTnJNV1plVXRnMUxMQ0V3MFU1V29vdlVQMUthNXRwSGtxbmg2OUZ1VQ?oc=5",
-      "pub_time": "2026-12-29T16:16:51+08:00",
       "tags": [
         "關稅/監管"
       ],
