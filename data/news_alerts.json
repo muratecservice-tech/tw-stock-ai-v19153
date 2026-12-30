@@ -1,7 +1,33 @@
 {
-  "updated_at": "2026-12-30 22:52 CST",
-  "last_checked_at": "2026-12-30 22:52 CST",
+  "updated_at": "2026-12-30 23:48 CST",
+  "last_checked_at": "2026-12-30 23:48 CST",
   "alerts": [
+    {
+      "id": "ddc032da156dc8af",
+      "label": "2330 台積電",
+      "title": "美股早盤狹幅震盪、台積電ADR漲逾1% 市場聚焦Fed會議紀錄",
+      "source": "知新聞",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YbUVkRzNQcFE0MjU2RU81YW5NUDdxUWt6ZEhZcVprdVQ5YjFFVkVlT1RiUzc5UnRPU3puNzZ1ZmZQU3NPTkJSRVh4MHF6Y25DUjZtX0g4WGJpZC1ib2dmdU5sb0RkRW5BWEdKejZwMA?oc=5",
+      "pub_time": "2026-12-30T23:05:00+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "4e289d0ad7a66a87",
+      "label": "2330 台積電",
+      "title": "晶圓代工Q4每多10美元營收 台積電吃走近9美元",
+      "source": "BigGo 財經",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53UmhHZC10ZXcxOWgxWU5sY0RGU2Z0SUtBTGxfdUx1SExfaERhQ1ZLeHFQR29LdXlabExmYXZVc1BUT3ZGcGotN3BMRFd0eG9TUUFfRHhUZmhES0dSUk5xZWFlWGZUXzg5Q0c0bUI2a19SWjRQNUNMWFBB?oc=5",
+      "pub_time": "2026-12-30T20:55:00+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "9f9670f021f9e863",
       "label": "2330 台積電",
@@ -624,32 +650,6 @@
       "pub_time": "2026-12-30T08:22:27+08:00",
       "tags": [
         "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "680fecb3e69ff0d0",
-      "label": "2330 台積電",
-      "title": "擔心中國攻台影響半導體供應！美機構示警「台積電斷鏈」可怕後果",
-      "source": "Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNNmhJcnVxX0s2UWFEYVItTXByTnUxektqS1gyekZKRk9zWVN4TkdmTjJYWnFPc0Z4YUJnZ21WMjBBQV9OakR1eEdEcFJOVjM4U29pLTBWM1RPMzhoWHd1RkJjRk85WHo5ZXFBaUpQeGZxWkllMGtSZFFPcDhETXRmcW1QMGN0aVZCZW1vUFZkQXlXcTlkTHo4NzdKSnpraHQxanE5ZHU4UVdQdVZsN0xhazl6TzBwcDV5WHpVa2FyUXd5VlJhbXYzeTRUVkc3WHdKa0FfTko1UDExdHFlM21PM04ycEtLeXRfVFZ4QjRqYlE4TWp0aXZhM2gzbGx4cUtvQ2RScmFOVjdKWXI1X2JXZkdRRVYyS2M1ZHBzRzdZVlNQLUJJQnVpZHhJa2ctRXVwclFxOWc2WUQyUU9LOUZXN3EwNzM5cEFUdTh0ZHRaZWJKa0pheGN1V2NkckZuMXdWclJLRVFGbnpuUWNCRnp1UDNoVWVZeVY5dUQtVk9DSGRUYW9ielJ4NnREUWYtMk83MVNEY2xrNlREZTZFdHhaVjVXdw?oc=5",
-      "pub_time": "2026-12-30T12:41:53+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "ff2e9b9e067f9969",
-      "label": "2330 台積電",
-      "title": "台積電1815億股息下周入帳！334萬股東迎紅包，美系外資喊目標價樂觀上看3720元 | 下班經濟學 | 財經",
-      "source": "風傳媒",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1UNDgyNm45eS03TGoxS1JjUUFJNVFjNlpDbWQ3WnFPLUhTT1M2MzhyeHgwWmRZcENsOHZhR0tlT2FiV3ZuWnZxc1hsY3N2QQ?oc=5",
-      "pub_time": "2026-12-30T12:24:00+08:00",
-      "tags": [
-        "評級/目標價"
       ],
       "impact": "",
       "summary": ""
