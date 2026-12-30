@@ -1,7 +1,59 @@
 {
-  "updated_at": "2026-12-30 20:52 CST",
-  "last_checked_at": "2026-12-30 20:52 CST",
+  "updated_at": "2026-12-30 21:58 CST",
+  "last_checked_at": "2026-12-30 21:58 CST",
   "alerts": [
+    {
+      "id": "78d7e53a6d6e4069",
+      "label": "總經／出口管制／關稅",
+      "title": "中國揭2027關稅方案！ECFA部分續免稅 陸委會轟：當政治籌碼",
+      "source": "TVBS新聞",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rOG1jeGlIbFJ1RnE3ZFl6S3lKNWdZOVhfQ0JvUVM3ZU96V2xabzdkaDdBNlltd1I3dFZnTDl4emRQeXJ3T2poOFJ3aU93Qnc?oc=5",
+      "pub_time": "2026-12-30T21:48:00+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "d468ea31623a738b",
+      "label": "2330 台積電",
+      "title": "台積電神龍擺尾拉！台股收漲301點站穩39K",
+      "source": "東森新聞",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54UmtiakRBWHU2ZGVPcmFEeEpKUmtoeHlrVDVLbWJYb2h0RUJTLVI0XzhuT1ZEOWZWeUtucjRxQlJUaFRBb2tCMHVwdWVkbGVYZzVSX3JVVQ?oc=5",
+      "pub_time": "2026-12-30T21:43:00+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "4ed6b4c1ae3719d6",
+      "label": "2330 台積電",
+      "title": "稀土還不是最大王牌？中國醞釀反擊美晶片禁令 有人提議從台積電下手",
+      "source": "鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mME1LNEt5VHNObEoydWlmQVlmVWpBUDMxOGZMVkw2V2dBaG00WE1BVEYxZjVpQy1PN0Q2NEFudG5sVDd2dkVHc290dU1OVjg?oc=5",
+      "pub_time": "2026-12-30T21:00:06+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "aa5ba66ef398cb7d",
+      "label": "2330 台積電",
+      "title": "台積電訂單旺也難逃砍價！「半導體材料大廠」逆勢收黑 目標價下修至672元、9分析師估值也降",
+      "source": "FTNN 新聞網",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DRmcyRlc2QUcyb0FPY1hKWlNyNjBGb0FkcmVJeVlqVFVRQkhjZWNGMmNzLUZFRjV2aEp5Q3NjbDhIOExmYms0Tl9JNA?oc=5",
+      "pub_time": "2026-12-30T20:26:00+08:00",
+      "tags": [
+        "評級/目標價"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "da867b2fceab206b",
       "label": "2317 鴻海",
@@ -598,58 +650,6 @@
       "pub_time": "2026-12-30T11:46:00+08:00",
       "tags": [
         "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "9c77f6ddfb4a0a1d",
-      "label": "2454 聯發科",
-      "title": "台股今年最大韭菜？皇翔賣聯發科慘賠近1億、國巨又爆4億潛在虧損",
-      "source": "FTNN 新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ERU56RUs3TzhnQUlYa0NJTjR3czNjOVFGZUdJOFUyU1ZSUW9JZmhlNndEWVBtN0Y1Uy1BVnM4bE5TeHlESTBPNVBXYw?oc=5",
-      "pub_time": "2026-12-30T11:45:00+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "51b56ebd7d7f81cd",
-      "label": "2454 聯發科",
-      "title": "皇翔（2545）賣聯發科和國巨兩筆虧近 3.7 億元，國巨帳面虧損怎麼算？",
-      "source": "口袋證券",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMOG0xc0MzeEk4WUE1czVxSjJFYzNPWmVoSUpIUEstSndzRUl5R2FFRkF4anNJRlBnTjVvbHp5WEdSR0lhT0ZfWE8yZFRhQXFHbU9LRjQ3eHJTOWZBdkFFV044NkZBdw?oc=5",
-      "pub_time": "2026-12-30T11:41:40+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "a3eced2b8b9b458a",
-      "label": "總經／出口管制／關稅",
-      "title": "輝達RTX 5090遭走私中國！南韓成轉運管道、顯卡狂飆40萬天價 恐遭美國祭出口管制",
-      "source": "FTNN 新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE56NlB4YnJKdDhEd3BPZllLVkdBVHhuMWM4NWExTTNmZHFWY0Y1SkwyVzVrenlXZjE0aDkzdS1mbjlTSTVuRllETFpCQQ?oc=5",
-      "pub_time": "2026-12-30T11:30:00+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "8d4f8038ff0fc0f0",
-      "label": "2330 台積電",
-      "title": "台積電逾1,815億元季配息將於1月7日入帳 下次除息拉升至9元",
-      "source": "UDN",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kcVUtaHRjYWVjZHFqUjAzekZ2R1FFRzh3eTY2MU1tUzRtMV9OZ1A2UDVPT05JNTJ5NWl1RnBlSExRX1pXd3drZEJvQk1wM0s1cEI4TGkzeGVXTDM1NWgyWTUwbWFkdXFiV1Z3dEJaMUxYRmFsZWVTeTVkeEfSAVZBVV95cUxQU05XaGM3b0F1X0hMc2FjN1luOF9CS2ctWXhpQmpsempoVkZsWHJYSFB6TTlZeURCMjcwVWF5dkZ4WmEwT0V4dnBGR0xZakdKeUdDWWkyQQ?oc=5",
-      "pub_time": "2026-12-30T11:29:45+08:00",
-      "tags": [
-        "股利/資本"
       ],
       "impact": "",
       "summary": ""
