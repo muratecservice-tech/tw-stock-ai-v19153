@@ -4,7 +4,7 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#14243a"><meta name="description" content="台股 AI 智慧投資儀表板 V1.9.15.2 手機與桌面雙介面｜GitHub 雲端更新、上市股票 TOP 10">
   <link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
-  <title>台股 AI 智慧投資｜V1.9.17 ＋ V2.0 整合版</title>
+  <title>台股 AI 智慧投資｜V1.9.17 ＋ V2.0 ＋ 決策儀表盤整合版</title>
 <style id="v2-addon-styles">
 .v2-section { margin: 14px 0; display: grid; gap: 12px; }
 .v2-card {
@@ -68,10 +68,12 @@
 .v2-btn-danger:hover { background: #fee2e2; border-color: #fca5a5; color: #b91c1c; }
 .v2-btn-accent { background: #0369a1; border-color: #0369a1; color: #ffffff; }
 .v2-btn-accent:hover { background: #025481; }
+.v2-grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
 .v2-grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
 .v2-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 .v2-grid-macro { display: grid; grid-template-columns: minmax(210px, 1fr) minmax(0, 2fr); gap: 12px; align-items: stretch; }
 @media (max-width: 720px) {
+  .v2-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .v2-grid-3, .v2-grid-2, .v2-grid-macro { grid-template-columns: minmax(0, 1fr); }
 }
 .v2-stat-box {
@@ -198,6 +200,42 @@
   padding: 6px 2px 0;
 }
 .v2-expand-wrap { text-align: center; margin-top: 8px; }
+.dsa-card { border-left: 4px solid #94a3b8; }
+.dsa-card-green { border-left-color: #16a34a; }
+.dsa-card-yellow { border-left-color: #d97706; }
+.dsa-card-red { border-left-color: #dc2626; }
+.dsa-action-bar {
+  background: #f4f7fb;
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 12px;
+  color: #14243a;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+}
+.dsa-comment {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 12px;
+  color: #334155;
+  line-height: 1.5;
+}
+.dsa-summary-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  background: #f4f7fb;
+  border: 1px solid #d7e1ec;
+  border-radius: 12px;
+  padding: 10px 14px;
+}
 .v2-modal {
   position: fixed;
   inset: 0;
@@ -240,46 +278,12 @@
 }
 .v2-toast[hidden] { display: none; }
 </style>
-
-<style id="dsa-decision-styles">
-.dsa-wrap { background:#0f172a; color:#f8fafc; border-radius:16px; padding:18px; margin:12px 0; box-shadow:0 8px 24px rgba(15,23,42,0.18); }
-.dsa-header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; border-bottom:1px solid #1e293b; padding-bottom:12px; margin-bottom:14px; }
-.dsa-title { margin:0; font-size:20px; font-weight:800; color:#ffffff; letter-spacing:0.5px; }
-.dsa-sub { margin:4px 0 0; font-size:12px; color:#94a3b8; }
-.dsa-controls { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
-.dsa-pill { background:#1e293b; color:#cbd5e1; border:1px solid #334155; border-radius:999px; padding:5px 12px; font-size:12px; cursor:pointer; }
-.dsa-pill.active { background:#2563eb; color:#ffffff; border-color:#3b82f6; font-weight:700; }
-.dsa-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(290px, 1fr)); gap:12px; }
-.dsa-card { background:#1e293b; border:1px solid #334155; border-radius:12px; padding:14px 16px; transition:transform .15s, border-color .15s; cursor:pointer; }
-.dsa-card:hover { transform:translateY(-2px); border-color:#60a5fa; }
-.dsa-card-top { display:flex; align-items:center; justify-content:space-between; gap:10px; }
-.dsa-left { display:flex; align-items:center; gap:12px; }
-.dsa-dot { width:16px; height:16px; border-radius:50%; flex-shrink:0; }
-.dsa-dot.green { background:#4ade80; box-shadow:0 0 10px rgba(74,222,128,0.6); }
-.dsa-dot.yellow { background:#facc15; box-shadow:0 0 10px rgba(250,204,21,0.5); }
-.dsa-dot.red { background:#f87171; box-shadow:0 0 10px rgba(248,113,113,0.6); }
-.dsa-name { font-size:17px; font-weight:700; color:#ffffff; }
-.dsa-meta { font-size:13px; color:#94a3b8; margin-top:3px; }
-.dsa-price { text-align:right; }
-.dsa-close { font-size:16px; font-weight:700; color:#f8fafc; }
-.dsa-chg { font-size:12px; font-weight:600; margin-top:2px; }
-.dsa-chg.up { color:#f87171; }
-.dsa-chg.down { color:#4ade80; }
-.dsa-detail { margin-top:10px; padding-top:10px; border-top:1px dashed #334155; font-size:12px; color:#cbd5e1; line-height:1.5; display:none; }
-.dsa-card.open .dsa-detail { display:block; }
-.dsa-levels { display:grid; grid-template-columns:repeat(3, 1fr); gap:6px; margin:8px 0; }
-.dsa-lv { background:#0f172a; border-radius:8px; padding:6px 8px; text-align:center; }
-.dsa-lv span { display:block; font-size:10px; color:#94a3b8; }
-.dsa-lv strong { font-size:12px; color:#e2e8f0; }
-.dsa-tag { display:inline-block; font-size:11px; padding:2px 7px; border-radius:999px; background:#334155; color:#facc15; margin:4px 4px 0 0; }
-</style>
-
 </head>
 <body>
-<header class="topbar"><div><div class="eyebrow">PERSONAL STOCK WORKSTATION</div><h1>台股 AI 智慧投資</h1><p id="subtitle">V1.9.17 ECC 籌碼精選版｜已整合 V2.0 指數・籌碼・新聞哨兵・ETF</p></div><button id="installBtn" class="ghost hidden">安裝</button></header>
+<header class="topbar"><div><div class="eyebrow">PERSONAL STOCK WORKSTATION</div><h1>台股 AI 智慧投資</h1><p id="subtitle">V1.9.17 ECC 籌碼精選版｜已整合 V2.0 指數・新聞哨兵・ETF・紅黃綠燈決策儀表盤</p></div><button id="installBtn" class="ghost hidden">安裝</button></header>
 <section class="status-strip"><span id="dataStatus">本機資料庫尚未建立</span><span id="todayLabel"></span></section>
 <nav class="tabs" id="tabs">
- <button class="tab active" data-view="home">總覽</button><button class="tab" data-view="decision" id="dsaDecisionTabBtn">決策儀表盤</button><button class="tab" data-view="market">全市場</button><button class="tab" data-view="entry">進場決策</button><button class="tab" data-view="chart">K線工作台</button><button class="tab" data-view="watchlist">我的追蹤</button><button class="tab" data-view="etf" id="v2EtfTabBtn">ETF 追蹤</button><button class="tab" data-view="backtest">三年回測</button><button class="tab" data-view="more">其他分析</button><button class="tab" data-view="global">美股／產業輪動</button><button class="tab" data-view="settings">設定</button>
+ <button class="tab active" data-view="home">總覽</button><button class="tab" data-view="dsa" id="v2DsaTabBtn">決策儀表盤</button><button class="tab" data-view="market">全市場</button><button class="tab" data-view="entry">進場決策</button><button class="tab" data-view="chart">K線工作台</button><button class="tab" data-view="watchlist">我的追蹤</button><button class="tab" data-view="etf" id="v2EtfTabBtn">ETF 追蹤</button><button class="tab" data-view="backtest">三年回測</button><button class="tab" data-view="more">其他分析</button><button class="tab" data-view="global">美股／產業輪動</button><button class="tab" data-view="settings">設定</button>
 </nav>
 <main>
 <section class="view active" id="view-home">
@@ -298,11 +302,21 @@
 
  <div class="v2-section" id="v2-home-module">
   <div class="v2-divider-bar">
-   <span class="v2-badge v2-badge-navy">V2.0 擴充監控</span>
+   <span class="v2-badge v2-badge-navy">V2.0 ＋ 決策儀表盤擴充</span>
    <div class="v2-chips">
-    <span class="v2-note" id="v2-updated-label">讀取 data/market_v2.json 中…</span>
-    <button type="button" class="v2-btn" id="v2-refresh-btn">重整 V2.0 數據</button>
+    <span class="v2-note" id="v2-updated-label">讀取 V2.0 數據中…</span>
+    <button type="button" class="v2-btn" id="v2-refresh-btn">重整全部數據</button>
    </div>
+  </div>
+  <div class="dsa-summary-banner">
+   <div class="v2-chips">
+    <strong style="font-size:13px;color:#14243a;">每日紅黃綠燈決策：</strong>
+    <span class="v2-badge v2-badge-green" id="v2-home-dsa-g">🟢 0</span>
+    <span class="v2-badge v2-badge-amber" id="v2-home-dsa-y">🟡 0</span>
+    <span class="v2-badge v2-badge-red" id="v2-home-dsa-r">🔴 0</span>
+    <span class="v2-note" id="v2-home-dsa-date">等待 daily_signals.json</span>
+   </div>
+   <button type="button" class="v2-btn v2-btn-primary" data-v2-goto="dsa">開啟決策儀表盤</button>
   </div>
   <div class="v2-card">
    <div class="v2-head">
@@ -368,24 +382,37 @@
  <div class="card"><h3>資料保存提醒</h3><p class="muted">資料只存在目前手機、目前瀏覽器的 IndexedDB。清除瀏覽資料、移除網站資料或更換手機可能造成資料遺失。請定期使用「匯出完整備份」。</p></div>
 </section>
 
-<section class="view" id="view-decision">
-  <div class="dsa-wrap">
-    <div class="dsa-header">
-      <div>
-        <h2 class="dsa-title">每日股票分析｜決策儀表盤</h2>
-        <div class="dsa-sub" id="dsaDateSub">載入每日決策資料中...</div>
-      </div>
-      <div class="dsa-controls">
-        <button class="dsa-pill active" data-dsa-filter="all">全部標的</button>
-        <button class="dsa-pill" data-dsa-filter="watchlist">核心自選</button>
-        <button class="dsa-pill" data-dsa-filter="buy">買入 / 偏多</button>
-        <button class="dsa-pill" id="dsaExcludeLimitBtn">排除漲停：開</button>
-      </div>
-    </div>
-    <div class="dsa-grid" id="dsaCardGrid"></div>
+<section class="view" id="view-dsa">
+ <div class="page-title"><span class="pill">DAILY DECISION DASHBOARD</span><h2>每日紅黃綠燈決策儀表盤</h2><p>嚴守乖離防追高與漲停不追紀律，每日盤後自動評分、計算參考買點／停損／目標價，並自動排除 ETN 與 DR。資料來源：data/daily_signals.json（由 daily-twse.yml 每日 21:30 CST 產生）。</p></div>
+ <div class="v2-section">
+  <div class="v2-grid-4">
+   <div class="v2-stat-box"><div class="v2-stat-label"><span>🟢 綠燈可留意</span></div><div class="v2-stat-value v2-down" id="dsa-cnt-green">0</div><div class="v2-stat-foot">多頭排列且低乖離</div></div>
+   <div class="v2-stat-box"><div class="v2-stat-label"><span>🟡 黃燈觀望</span></div><div class="v2-stat-value" style="color:#b45309;" id="dsa-cnt-yellow">0</div><div class="v2-stat-foot">偏熱不追／等回檔</div></div>
+   <div class="v2-stat-box"><div class="v2-stat-label"><span>🔴 紅燈警戒</span></div><div class="v2-stat-value v2-up" id="dsa-cnt-red">0</div><div class="v2-stat-foot">跌破月線／賣壓重</div></div>
+   <div class="v2-stat-box"><div class="v2-stat-label"><span>已排除標的</span></div><div class="v2-stat-value" id="dsa-cnt-excluded">0</div><div class="v2-stat-foot">自動排除 ETN／DR</div></div>
   </div>
+  <div class="v2-card">
+   <div class="v2-head">
+    <div class="v2-head-left">
+     <h3 class="v2-title">個股決策訊號卡</h3>
+     <span class="v2-note" id="dsa-meta-label">讀取 data/daily_signals.json 中…</span>
+    </div>
+    <button type="button" class="v2-btn" id="dsa-refresh-btn">重新載入決策</button>
+   </div>
+   <div class="v2-toolbar" id="dsa-filter-bar">
+    <button type="button" class="v2-btn v2-btn-active" data-dsa-filter="all">全部</button>
+    <button type="button" class="v2-btn" data-dsa-filter="green">🟢 綠燈</button>
+    <button type="button" class="v2-btn" data-dsa-filter="yellow">🟡 黃燈</button>
+    <button type="button" class="v2-btn" data-dsa-filter="red">🔴 紅燈</button>
+    <button type="button" class="v2-btn" data-dsa-filter="watch">僅 V2.0 自選股</button>
+    <input id="dsa-search-input" class="v2-input" type="text" placeholder="搜尋代號或名稱…" />
+   </div>
+   <div id="dsa-cards-container" class="v2-grid-2"><div class="v2-empty" style="grid-column:1/-1;">讀取每日紅黃綠燈決策中…</div></div>
+   <div id="dsa-excluded-note" class="v2-note" style="margin-top:10px;" hidden></div>
+   <p class="v2-note" style="margin:10px 0 0;">提醒：點位與燈號為規則式技術／籌碼模型計算結果，僅供研究與紀律參考，不構成投資建議或自動下單指令。</p>
+  </div>
+ </div>
 </section>
-
 <section class="view" id="view-market">
  <div class="page-title"><span class="pill">SCREENER</span><h2>起漲型短線 TOP 10</h2><p>只分析 TWSE 上市股票；依短線綜合評分顯示前十名。</p></div>
  <div class="grid metrics"><article class="metric"><label>有效分析</label><strong id="sAnalyzed">0</strong></article><article class="metric"><label>低流動性</label><strong id="sLow">0</strong></article><article class="metric"><label>突破觀察</label><strong id="sBreak">0</strong></article><article class="metric"><label>追高警示</label><strong id="sHot">0</strong></article></div>
@@ -511,7 +538,8 @@
   "use strict";
 
   var WATCH_KEY = "tw_stock_watchlist_v2";
-  var DEFAULT_WATCH = ["2330", "2308", "2454", "3703", "2548"];
+  var DEFAULT_WATCH = ["2330", "2308", "2383", "3017", "2454", "00881"];
+  var CUSTOM_VIEWS = { dsa: "v2DsaTabBtn", etf: "v2EtfTabBtn" };
 
   function readWatchlist() {
     try {
@@ -526,12 +554,16 @@
     marketStatus: "loading",
     news: { updated_at: "", last_checked_at: "", alerts: [] },
     newsStatus: "loading",
+    dsa: null,
+    dsaStatus: "loading",
     watchlist: readWatchlist(),
     stockTabs: {},
     indexFilter: "all",
     newsFilter: "all",
     newsExpanded: false,
-    etfFilter: "ALL"
+    etfFilter: "ALL",
+    dsaFilter: "all",
+    dsaQuery: ""
   };
 
   function byId(id) { return document.getElementById(id); }
@@ -585,27 +617,151 @@
     return "";
   }
 
-  function deactivateEtfTab() {
-    var etfBtn = byId("v2EtfTabBtn");
-    var etfView = byId("view-etf");
-    if (etfBtn) etfBtn.classList.remove("active");
-    if (etfView) etfView.classList.remove("active");
+  function deactivateCustomTabs() {
+    Object.keys(CUSTOM_VIEWS).forEach(function (v) {
+      var btn = byId(CUSTOM_VIEWS[v]);
+      var sec = byId("view-" + v);
+      if (btn) btn.classList.remove("active");
+      if (sec) sec.classList.remove("active");
+    });
   }
 
-  function activateEtfTab() {
+  function activateCustomTab(viewName) {
+    if (!CUSTOM_VIEWS[viewName]) return;
     var tabs = document.querySelectorAll("#tabs .tab");
     for (var i = 0; i < tabs.length; i++) {
-      tabs[i].classList.toggle("active", tabs[i].getAttribute("data-view") === "etf");
+      tabs[i].classList.toggle("active", tabs[i].getAttribute("data-view") === viewName);
     }
     var views = document.querySelectorAll("main .view");
     for (var j = 0; j < views.length; j++) {
-      views[j].classList.toggle("active", views[j].id === "view-etf");
+      views[j].classList.toggle("active", views[j].id === "view-" + viewName);
     }
     try {
-      var btn = byId("v2EtfTabBtn");
+      var btn = byId(CUSTOM_VIEWS[viewName]);
       if (btn && btn.scrollIntoView) btn.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
       window.scrollTo({ top: 0, behavior: "smooth" });
     } catch (e) {}
+  }
+
+  function renderDSA() {
+    var box = byId("dsa-cards-container");
+    var metaEl = byId("dsa-meta-label");
+    var exclEl = byId("dsa-excluded-note");
+    if (!box) return;
+
+    var d = state.dsa;
+    var sum = (d && d.summary) ? d.summary : { total: 0, green: 0, yellow: 0, red: 0, excluded: 0 };
+
+    if (byId("dsa-cnt-green")) byId("dsa-cnt-green").textContent = sum.green || 0;
+    if (byId("dsa-cnt-yellow")) byId("dsa-cnt-yellow").textContent = sum.yellow || 0;
+    if (byId("dsa-cnt-red")) byId("dsa-cnt-red").textContent = sum.red || 0;
+    if (byId("dsa-cnt-excluded")) byId("dsa-cnt-excluded").textContent = sum.excluded || 0;
+
+    if (byId("v2-home-dsa-g")) byId("v2-home-dsa-g").textContent = "🟢 " + (sum.green || 0);
+    if (byId("v2-home-dsa-y")) byId("v2-home-dsa-y").textContent = "🟡 " + (sum.yellow || 0);
+    if (byId("v2-home-dsa-r")) byId("v2-home-dsa-r").textContent = "🔴 " + (sum.red || 0);
+
+    var homeDateEl = byId("v2-home-dsa-date");
+    if (state.dsaStatus === "missing") {
+      if (metaEl) metaEl.textContent = "尚未偵測到 data/daily_signals.json";
+      if (homeDateEl) homeDateEl.textContent = "等待 daily-twse.yml 執行";
+      box.innerHTML = '<div class="v2-empty" style="grid-column:1/-1;">尚未偵測到 data/daily_signals.json；請在 GitHub Actions 執行一次 <b>Daily TWSE Decision Dashboard (DSA 21:30 CST)</b>。</div>';
+      if (exclEl) exclEl.hidden = true;
+      return;
+    }
+
+    var signals = Array.isArray(d && d.signals) ? d.signals : [];
+    if (d && d.status === "awaiting_first_run" && signals.length === 0) {
+      if (metaEl) metaEl.textContent = "已初始化，等待首次排程計算";
+      if (homeDateEl) homeDateEl.textContent = "待首次執行 daily-twse.yml";
+      box.innerHTML = '<div class="v2-empty" style="grid-column:1/-1;">決策資料檔已就緒，請前往 GitHub <b>Actions → Daily TWSE Decision Dashboard (DSA 21:30 CST) → Run workflow</b> 產生最新紅黃綠燈決策卡。</div>';
+      if (exclEl) exclEl.hidden = true;
+      return;
+    }
+
+    if (metaEl) {
+      metaEl.textContent = "資料日：" + (d.trade_date || "-") + "｜更新：" + (d.updated_at || "-") + "｜共 " + signals.length + " 檔";
+    }
+    if (homeDateEl) homeDateEl.textContent = d.trade_date ? ("資料日 " + d.trade_date) : "已更新";
+
+    var q = state.dsaQuery.trim().toUpperCase();
+    var filtered = signals.filter(function (it) {
+      if (state.dsaFilter === "green" && it.light !== "green") return false;
+      if (state.dsaFilter === "yellow" && it.light !== "yellow") return false;
+      if (state.dsaFilter === "red" && it.light !== "red") return false;
+      if (state.dsaFilter === "watch" && state.watchlist.indexOf(String(it.code)) === -1) return false;
+      if (q) {
+        var hay = (String(it.code || "") + " " + String(it.name || "")).toUpperCase();
+        if (hay.indexOf(q) === -1) return false;
+      }
+      return true;
+    });
+
+    if (filtered.length === 0) {
+      box.innerHTML = '<div class="v2-empty" style="grid-column:1/-1;">目前篩選條件下沒有符合的決策訊號，請切換燈號或清除搜尋字詞。</div>';
+    } else {
+      box.innerHTML = filtered.map(function (it) {
+        var sc = esc(it.code);
+        var watched = state.watchlist.indexOf(String(it.code)) !== -1;
+        var lightCls = it.light === "green" ? "dsa-card-green" : it.light === "yellow" ? "dsa-card-yellow" : "dsa-card-red";
+        var badgeCls = it.light === "green" ? "v2-badge-green" : it.light === "yellow" ? "v2-badge-amber" : "v2-badge-red";
+        var emoji = it.light === "green" ? "🟢 " : it.light === "yellow" ? "🟡 " : "🔴 ";
+        var lv = it.levels || {};
+        var ch = it.chips || { total: 0 };
+        var instCls = Number(ch.total || 0) > 0 ? "v2-up" : Number(ch.total || 0) < 0 ? "v2-down" : "v2-flat";
+        var warns = (Array.isArray(it.warnings) ? it.warnings : []).map(function (w) {
+          return '<span class="v2-badge v2-badge-red">⚠ ' + esc(w) + '</span>';
+        }).join("");
+        var commentText = it.ai_comment || it.comment || "暫無備註";
+        var commentTag = it.ai_comment ? '<span class="v2-badge v2-badge-blue">AI 解讀</span> ' : '<span class="v2-badge">規則結論</span> ';
+
+        return (
+          '<div class="v2-stock-card dsa-card ' + lightCls + '">' +
+            '<div class="v2-stock-top">' +
+              '<div>' +
+                '<div class="v2-chips" style="margin-bottom:4px;">' +
+                  '<span class="v2-badge ' + badgeCls + '">' + emoji + esc(it.light_label || it.light) + '</span>' +
+                  '<span class="v2-badge v2-badge-navy">' + esc(it.score) + ' 分</span>' +
+                '</div>' +
+                '<span class="v2-stock-name">' + esc(it.name || it.code) + '</span>' +
+                '<span class="v2-stock-code">' + sc + '</span>' +
+                '<div class="v2-note" style="margin-top:2px;">收盤 <b>' + esc(it.close) + '</b> ' + pctHtml(null, it.pct) + '</div>' +
+              '</div>' +
+              '<button type="button" class="v2-btn ' + (watched ? "v2-btn-primary" : "") + '" data-v2-toggle="' + sc + '">' +
+                (watched ? "✓ 已在自選" : "+ 加入自選") +
+              '</button>' +
+            '</div>' +
+            '<div class="dsa-action-bar"><span><b>建議節奏：</b>' + esc(it.action || "-") + '</span><span class="v2-note">量比 ' + esc(it.vol_ratio) + 'x</span></div>' +
+            '<div class="v2-mini-4">' +
+              '<div><span class="v2-mini-k">MA5 / MA20</span><span class="v2-mini-v">' + esc(it.ma5) + ' / ' + esc(it.ma20) + '</span></div>' +
+              '<div><span class="v2-mini-k">BIAS5</span><span class="v2-mini-v">' + esc(it.bias5) + '%</span></div>' +
+              '<div><span class="v2-mini-k">BIAS20</span><span class="v2-mini-v">' + esc(it.bias20) + '%</span></div>' +
+              '<div><span class="v2-mini-k">三大法人(張)</span><span class="v2-mini-v ' + instCls + '">' + esc(ch.total || 0) + '</span></div>' +
+            '</div>' +
+            '<div class="v2-mini-4" style="background:#ffffff;">' +
+              '<div><span class="v2-mini-k">理想買點</span><span class="v2-mini-v">' + esc(lv.ideal_buy) + '</span></div>' +
+              '<div><span class="v2-mini-k">回檔支撐</span><span class="v2-mini-v">' + esc(lv.secondary_buy) + '</span></div>' +
+              '<div><span class="v2-mini-k">停損參考</span><span class="v2-mini-v v2-down">' + esc(lv.stop_loss) + '</span></div>' +
+              '<div><span class="v2-mini-k">目標參考</span><span class="v2-mini-v v2-up">' + esc(lv.target_price) + '</span></div>' +
+            '</div>' +
+            (warns ? ('<div class="v2-chips">' + warns + '</div>') : '') +
+            '<div class="dsa-comment">' + commentTag + esc(commentText) + '</div>' +
+          '</div>'
+        );
+      }).join("");
+    }
+
+    var exclList = Array.isArray(d && d.excluded) ? d.excluded : [];
+    if (exclEl) {
+      if (exclList.length > 0) {
+        exclEl.hidden = false;
+        exclEl.textContent = "本次自動排除（" + exclList.length + " 檔）：" + exclList.map(function (x) {
+          return x.code + (x.name ? (" " + x.name) : "") + "（" + x.reason + "）";
+        }).join("、");
+      } else {
+        exclEl.hidden = true;
+      }
+    }
   }
 
   function renderNews() {
@@ -941,6 +1097,7 @@
     if (inp) inp.value = "";
     renderWatchlist();
     renderNews();
+    renderDSA();
   }
 
   function removeWatch(code) {
@@ -949,6 +1106,12 @@
     showToast("已取消追蹤 " + code);
     renderWatchlist();
     renderNews();
+    renderDSA();
+  }
+
+  function toggleWatch(code) {
+    if (state.watchlist.indexOf(code) !== -1) removeWatch(code);
+    else addWatch(code);
   }
 
   function openModal(title, html) {
@@ -1020,9 +1183,10 @@
     closeModal();
     renderWatchlist();
     renderNews();
+    renderDSA();
   }
 
-  function loadV2Data(isManual) {
+  function loadAllV2Data(isManual) {
     var ts = Date.now();
     var pMarket = fetch("./data/market_v2.json?t=" + ts).then(function (r) {
       if (!r.ok) throw new Error("HTTP " + r.status);
@@ -1049,13 +1213,24 @@
       state.newsStatus = "missing";
     });
 
-    Promise.all([pMarket, pNews]).then(function () {
+    var pDsa = fetch("./data/daily_signals.json?t=" + ts).then(function (r) {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    }).then(function (data) {
+      state.dsa = data;
+      state.dsaStatus = "loaded";
+    }).catch(function () {
+      state.dsaStatus = "missing";
+    });
+
+    Promise.all([pMarket, pNews, pDsa]).then(function () {
+      renderDSA();
       renderNews();
       renderIndices();
       renderRiskAndMacro();
       renderWatchlist();
       renderETFs();
-      if (isManual) showToast("已重新載入 V2.0 行情與新聞哨兵");
+      if (isManual) showToast("已重新載入決策儀表盤、V2.0 行情與新聞哨兵");
     });
   }
 
@@ -1065,11 +1240,12 @@
       tabsNav.addEventListener("click", function (e) {
         var btn = e.target.closest ? e.target.closest(".tab") : null;
         if (!btn) return;
-        if (btn.getAttribute("data-view") === "etf") {
+        var viewName = btn.getAttribute("data-view");
+        if (CUSTOM_VIEWS[viewName]) {
           e.stopPropagation();
-          activateEtfTab();
+          activateCustomTab(viewName);
         } else {
-          deactivateEtfTab();
+          deactivateCustomTabs();
         }
       }, true);
     }
@@ -1077,9 +1253,17 @@
     document.addEventListener("click", function (e) {
       var t = e.target;
       if (!t || !t.closest) return;
-      if (t.closest("[data-v2-goto='etf']")) { activateEtfTab(); return; }
-      if (t.closest("[data-goto]")) { deactivateEtfTab(); return; }
-      if (t.closest("#v2-refresh-btn") || t.closest("#v2-etf-refresh")) { loadV2Data(true); return; }
+
+      var gotoV2 = t.closest("[data-v2-goto]");
+      if (gotoV2) {
+        activateCustomTab(gotoV2.getAttribute("data-v2-goto"));
+        return;
+      }
+      if (t.closest("[data-goto]")) { deactivateCustomTabs(); return; }
+      if (t.closest("#v2-refresh-btn") || t.closest("#v2-etf-refresh") || t.closest("#dsa-refresh-btn")) {
+        loadAllV2Data(true);
+        return;
+      }
       if (t.closest("#v2-news-expand")) { state.newsExpanded = !state.newsExpanded; renderNews(); return; }
       if (t.closest("#v2-watch-add")) { var inp = byId("v2-watch-input"); addWatch(inp ? inp.value : ""); return; }
       if (t.closest("#v2-watch-export")) { exportCodes(); return; }
@@ -1089,6 +1273,7 @@
         saveWatchlist();
         renderWatchlist();
         renderNews();
+        renderDSA();
         showToast("已還原預設 V2.0 自選股清單");
         return;
       }
@@ -1106,6 +1291,16 @@
       }
       if (t.closest("#v2-import-merge")) { applyImport("merge"); return; }
       if (t.closest("#v2-import-replace")) { applyImport("replace"); return; }
+
+      var dfBtn = t.closest("[data-dsa-filter]");
+      if (dfBtn) {
+        var df = dfBtn.getAttribute("data-dsa-filter");
+        state.dsaFilter = df;
+        var dbtns = document.querySelectorAll("#dsa-filter-bar .v2-btn");
+        for (var k = 0; k < dbtns.length; k++) dbtns[k].classList.toggle("v2-btn-active", dbtns[k].getAttribute("data-dsa-filter") === df);
+        renderDSA();
+        return;
+      }
 
       var nfBtn = t.closest("[data-v2-nfilter]");
       if (nfBtn) {
@@ -1144,6 +1339,9 @@
         return;
       }
 
+      var tgBtn = t.closest("[data-v2-toggle]");
+      if (tgBtn) { toggleWatch(tgBtn.getAttribute("data-v2-toggle")); return; }
+
       var rmBtn = t.closest("[data-v2-remove]");
       if (rmBtn) { removeWatch(rmBtn.getAttribute("data-v2-remove")); return; }
     });
@@ -1152,6 +1350,14 @@
     if (inp) {
       inp.addEventListener("keydown", function (e) {
         if (e.key === "Enter") { e.preventDefault(); addWatch(inp.value); }
+      });
+    }
+
+    var dsaSearch = byId("dsa-search-input");
+    if (dsaSearch) {
+      dsaSearch.addEventListener("input", function () {
+        state.dsaQuery = dsaSearch.value || "";
+        renderDSA();
       });
     }
 
@@ -1165,119 +1371,7 @@
   }
 
   bindEvents();
-  loadV2Data(false);
+  loadAllV2Data(false);
 })();
 </script>
-
-<script id="dsa-decision-script">
-(function () {
-  var dsaState = { signals: [], filter: "all", excludeLimitUp: true, tradeDate: "", regime: "" };
-
-  function renderDsaCards() {
-    var grid = document.getElementById("dsaCardGrid");
-    var sub = document.getElementById("dsaDateSub");
-    if (!grid) return;
-    if (sub) {
-      sub.textContent = (dsaState.tradeDate ? dsaState.tradeDate + " 收盤報告（繁體中文）" : "最新報告")
-        + (dsaState.regime ? " ｜ 大盤盤勢：" + dsaState.regime : "")
-        + " ｜ 點擊卡片展開狙擊價位與摘要";
-    }
-    var list = dsaState.signals.filter(function (s) {
-      if (dsaState.excludeLimitUp && s.is_limit_up) return false;
-      if (dsaState.filter === "watchlist") return !!s.is_watchlist;
-      if (dsaState.filter === "buy") return s.light === "green";
-      return true;
-    });
-    if (!list.length) {
-      grid.innerHTML = '<div style="color:#94a3b8;padding:20px;">目前篩選條件下無符合標的。</div>';
-      return;
-    }
-    grid.innerHTML = list.map(function (s) {
-      var chgNum = Number(s.change_pct || 0);
-      var chgCls = chgNum >= 0 ? "up" : "down";
-      var chgTxt = (chgNum >= 0 ? "+" : "") + chgNum.toFixed(2) + "%";
-      var tags = (s.warnings || []).map(function (w) { return '<span class="dsa-tag">' + w + '</span>'; }).join("");
-      var wlBadge = s.is_watchlist ? '<span class="dsa-tag" style="color:#38bdf8;">核心追蹤</span>' : '';
-      return '<div class="dsa-card" onclick="this.classList.toggle(\'open\')">'
-        + '<div class="dsa-card-top">'
-        +   '<div class="dsa-left">'
-        +     '<div class="dsa-dot ' + (s.light || "yellow") + '"></div>'
-        +     '<div>'
-        +       '<div class="dsa-name">' + s.code + ' ' + s.name + '</div>'
-        +       '<div class="dsa-meta">' + s.signal + ' ｜ 評分 ' + s.score + ' ｜ ' + s.regime + '</div>'
-        +     '</div>'
-        +   '</div>'
-        +   '<div class="dsa-price">'
-        +     '<div class="dsa-close">' + Number(s.close || 0).toFixed(2) + '</div>'
-        +     '<div class="dsa-chg ' + chgCls + '">' + chgTxt + '</div>'
-        +   '</div>'
-        + '</div>'
-        + '<div class="dsa-detail">'
-        +   '<div>' + (s.summary || '') + '</div>'
-        +   '<div class="dsa-levels">'
-        +     '<div class="dsa-lv"><span>參考買入區間</span><strong>' + (s.buy_zone || '-') + '</strong></div>'
-        +     '<div class="dsa-lv"><span>防守止損</span><strong style="color:#4ade80;">' + (s.stop_loss || '-') + '</strong></div>'
-        +     '<div class="dsa-lv"><span>目標價位</span><strong style="color:#f87171;">' + (s.target_price || '-') + '</strong></div>'
-        +   '</div>'
-        +   '<div>' + wlBadge + tags + '</div>'
-        + '</div>'
-        + '</div>';
-    }).join("");
-  }
-
-  function loadDsaSignals() {
-    fetch("data/daily_signals.json?t=" + Date.now())
-      .then(function (r) { if (!r.ok) throw new Error("no daily_signals"); return r.json(); })
-      .then(function (data) {
-        dsaState.tradeDate = data.trade_date || "";
-        dsaState.regime = data.market_regime || "";
-        dsaState.signals = data.signals || [];
-        renderDsaCards();
-      })
-      .catch(function () {
-        // Fallback to ranking.json if daily_signals.json not found
-        fetch("data/ranking.json?t=" + Date.now())
-          .then(function (r) { return r.json(); })
-          .then(function (rk) {
-            dsaState.tradeDate = rk.trade_date || "";
-            dsaState.signals = (rk.top10 || []).map(function (it) {
-              var sc = Math.round((it.short_score || 50) * 0.55 + (it.swing_score || 50) * 0.45);
-              return {
-                code: it.stock_id, name: it.stock_name, close: it.close, change_pct: it.change_pct,
-                score: sc, signal: sc >= 70 ? "買入" : "觀望", light: sc >= 70 ? "green" : "yellow",
-                regime: (it.bias20 || 0) >= 12 ? "高檔過熱" : "震盪",
-                is_limit_up: (it.change_pct || 0) >= 9.5,
-                buy_zone: (it.support20 || "-") + " ~ " + it.close,
-                stop_loss: it.support20 || "-", target_price: it.resistance20 || "-",
-                warnings: it.hot_flags || [], summary: it.breakout || "依據現有 ranking.json 自動轉換。"
-              };
-            });
-            renderDsaCards();
-          });
-      });
-  }
-
-  document.addEventListener("click", function (e) {
-    var fBtn = e.target.closest("[data-dsa-filter]");
-    if (fBtn) {
-      dsaState.filter = fBtn.getAttribute("data-dsa-filter");
-      document.querySelectorAll("[data-dsa-filter]").forEach(function (b) {
-        b.classList.toggle("active", b === fBtn);
-      });
-      renderDsaCards();
-      return;
-    }
-    var exBtn = e.target.closest("#dsaExcludeLimitBtn");
-    if (exBtn) {
-      dsaState.excludeLimitUp = !dsaState.excludeLimitUp;
-      exBtn.textContent = "排除漲停：" + (dsaState.excludeLimitUp ? "開" : "關");
-      exBtn.classList.toggle("active", dsaState.excludeLimitUp);
-      renderDsaCards();
-    }
-  });
-
-  loadDsaSignals();
-})();
-</script>
-
 </body></html>

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tw-stock-monitor-v2.0.2';
+const CACHE_NAME = 'tw-stock-monitor-v2.1.0';
 
 self.addEventListener('install', () => {
   self.skipWaiting();
