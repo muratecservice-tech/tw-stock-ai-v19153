@@ -1,48 +1,48 @@
-# 台股 AI 智慧投資｜V1.9.17 ＋ V2.0 ＋ 紅黃綠燈決策儀表盤（完整整合包）
+# 台股 AI 智慧投資｜V1.9.17 ＋ V2.0 完整整合檔案包
 
 目標 GitHub 儲存庫：
 https://github.com/muratecservice-tech/tw-stock-ai-v19153
 
-## 壓縮包內容與 GitHub 對應路徑（共 11 檔）
+## 壓縮包內含檔案與上傳對應路徑
 
-| 壓縮包內路徑 | GitHub 儲存庫放置路徑 | 說明 |
+| 壓縮包內路徑 | GitHub 儲存庫目標路徑 | 說明 |
 | :--- | :--- | :--- |
-| `index.html` | `index.html`（根目錄） | 保留原 V1.9.17 全部 9 個分頁與 153 個原始 DOM ID，新增 **`決策儀表盤`**（紅黃綠燈＋狙擊點位）與 **`ETF 追蹤`** 共 **11 個分頁**，並整合新聞哨兵、指數／夜盤、風險儀表、融資維持率／三大法人與自選股三面向（含匯出／匯入同步代碼） |
-| `manifest.webmanifest` | `manifest.webmanifest`（根目錄） | 保留原本 PWA 名稱、主題色 `#14243a` 與圖示路徑 |
-| `sw.js` | `sw.js`（根目錄） | 升級快取版號至 `tw-stock-monitor-v2.1.0`，網路優先並自動淘汰舊快取 |
-| `data/daily_signals.json` | `data/daily_signals.json` | 決策儀表盤初始結構檔（無假股價；執行 `daily-twse.yml` 後自動寫入最新收盤決策） |
-| `scripts/build_daily_decision.py` | `scripts/build_daily_decision.py` | 每日紅黃綠燈決策模型（乖離防追高、漲停不追、自動排除 ETN／DR、買點／停損／目標計算、支援 Telegram／Discord／Email 推播與選填 Gemini AI 解讀） |
-| `scripts/fetch_market_v2.py` | `scripts/fetch_market_v2.py` | 每日 22:00 CST 抓取大盤／櫃買／台指夜盤、三大法人、融資維持率（MA20 乖離估算）、個股三面向與 ETF 市價 |
-| `scripts/news_sentinel.py` | `scripts/news_sentinel.py` | 平日每小時掃描 Google News RSS 重大事件、去重、寫入 `data/news_alerts.json` 並推播 |
-| `.github/workflows/daily-twse.yml` | `.github/workflows/daily-twse.yml` | 週一至週五 **21:30 CST**（UTC `13:30`）自動執行每日紅黃綠燈決策與推播 |
-| `.github/workflows/update_market.yml` | `.github/workflows/update_market.yml` | 週一至週五 **22:00 CST**（UTC `14:00`）自動更新 V2.0 大盤／個股／ETF 數據 |
-| `.github/workflows/news_sentinel.yml` | `.github/workflows/news_sentinel.yml` | 週一至週五 **08:05–23:05 CST** 每小時第 5 分鐘執行新聞哨兵 |
-| `README_更新說明.md` | 不用上傳（本機對照用） | 安裝路徑、Secrets 與啟用步驟說明 |
+| `index.html` | `index.html`（根目錄） | 以你原本 V1.9.17 為底稿整合：保留全部 9 個舊分頁與 153 個原始 DOM ID，新增 `ETF 追蹤`（共 10 分頁），嵌入新聞哨兵、指數／夜盤、風險儀表、融資維持率（估算）與三大法人、自選股三面向（含匯出／匯入同步代碼） |
+| `manifest.webmanifest` | `manifest.webmanifest`（根目錄） | 保留你原本的 PWA 名稱、主題色 `#14243a` 與圖示路徑 |
+| `sw.js` | `sw.js`（根目錄） | 快取版本更新為 `tw-stock-monitor-v2.0.2`，採網路優先並自動清除舊快取，且略過含 `?t=` 的動態查詢請求以免快取膨脹 |
+| `scripts/fetch_market_v2.py` | `scripts/fetch_market_v2.py` | 每日 22:00 CST 抓取加權／櫃買／台指夜盤、三大法人、融資維持率（MA20 乖離估算）、個股基本面／籌碼／技術線型與 ETF 市價（淨值尚未串接投信 PCF 端點） |
+| `scripts/news_sentinel.py` | `scripts/news_sentinel.py` | 平日每小時掃描 Google News RSS 重大事件、去重、寫入 `data/news_alerts.json`，並透過 Telegram / Discord 推播 |
+| `.github/workflows/update_market.yml` | `.github/workflows/update_market.yml` | 週一至週五 22:00 CST（UTC 14:00）自動執行更新排程 |
+| `.github/workflows/news_sentinel.yml` | `.github/workflows/news_sentinel.yml` | 週一至週五 08:05–23:05 CST（UTC 00:05–15:05）每小時第 5 分鐘巡檢排程（內建 `test_notify` 與 `dry_run` 開關） |
 
 ## 必須保留在 GitHub、不要刪除的原有檔案
 
-- `app.js`、`styles.css`、`supabase-config.js`
+本壓縮包不包含以下原始專案檔案（請保留儲存庫內既有的版本，不要刪除）：
+- `app.js`
+- `styles.css`
+- `supabase-config.js`
 - `icons/icon-192.png`、`icons/icon-512.png`
-- `data/` 內原本既有的排行與歷史資料檔
+- `data/` 資料夾與原本既有的排程／腳本
 
 ## 上傳與啟用步驟
 
-1. **先在電腦解壓縮**：GitHub 網頁版不會自動解壓 `.zip`；確認 `scripts`、`data`、`.github` 資料夾維持全小寫。
-2. **依路徑上傳並 `Commit changes`**：
-   - 根目錄覆蓋上傳 `index.html`、`manifest.webmanifest`、`sw.js`。
-   - `scripts/` 拖曳上傳 `build_daily_decision.py`、`fetch_market_v2.py`、`news_sentinel.py`。
-   - `data/` 上傳 `daily_signals.json`。
-   - `.github/workflows/` 上傳或建立 `daily-twse.yml`、`update_market.yml`、`news_sentinel.yml`。
-3. **設定推播與選填 Secrets**（`Settings → Secrets and variables → Actions`）：
+1. **先解壓縮**：GitHub 網頁版不會自動解壓 `.zip`，請先在電腦解壓縮（請確認 `scripts` 與 `.github` 資料夾名稱維持全小寫）。
+2. **依路徑上傳**：前往儲存庫 `Code` 頁面，覆蓋或新增上表 7 個檔案，再點 `Commit changes`。
+   - 若網頁端拖曳看不到隱藏資料夾 `.github`，請點 `Add file → Create new file`，直接輸入 `.github/workflows/news_sentinel.yml` 與 `.github/workflows/update_market.yml` 貼上內容儲存。
+3. **設定推播 Secrets（選填）**：到 `Settings → Secrets and variables → Actions → New repository secret` 新增：
    - Telegram：`TELEGRAM_BOT_TOKEN`、`TELEGRAM_CHAT_ID`
-   - Discord：`DISCORD_WEBHOOK_URL`
-   - Email（選填）：`SMTP_HOST`、`SMTP_PORT`、`SMTP_USER`、`SMTP_PASS`、`ALERT_EMAIL_TO`
-   - AI 一句話解讀（選填）：`GEMINI_API_KEY`、`GEMINI_MODEL`
-   - 自訂排除代號（選填，設於 Variables）：`DSA_EXCLUDED_CODES`（逗號分隔）
-4. **手動執行一次排程**：到 `Actions` 分頁依序對以下三個工作流程各按一次 `Run workflow`：
-   - `Daily TWSE Decision Dashboard (DSA 21:30 CST)`
-   - `Update Stock Monitor V2.0 (22:00 CST)`
-   - `Hourly News Sentinel & Push Alert`
+   - 或 Discord：`DISCORD_WEBHOOK_URL`
+   - 選填 AI 摘要：`GEMINI_API_KEY`、`GEMINI_MODEL`
+4. **手動執行一次排程產生資料**：到 `Actions` 分頁分別執行：
+   - `Update Stock Monitor V2.0 (22:00 CST)` → `Run workflow`
+   - `Hourly News Sentinel & Push Alert` → `Run workflow`（建議先勾選 `test_notify` 測推播，再取消勾選跑一次初始化 `data/news_alerts.json`）
 5. **重新整理看盤網址**（電腦與手機共用）：
    https://muratecservice-tech.github.io/tw-stock-ai-v19153/
-   （手機 Chrome 若仍見舊畫面，點網址列左側設定圖示 →「網站設定」→「清除並重設」後重整。）
+   - 若手機 Chrome 仍顯示舊畫面，點網址列左側設定圖示 →「網站設定」→「清除並重設」後重整。
+
+## 數據限制提醒
+
+- 融資維持率為依加權指數 MA20 乖離率動態估算水位，非交易所官方維持率。
+- ETF 淨值與折溢價尚未串接投信官方 PCF 端點，會顯示「待串接」與 `--`；配息與成分股權重為靜態參考值。
+- V2.0 自選股三面向清單獨立存於瀏覽器 `localStorage`（支援匯出／匯入代碼同步），不影響原本 `我的追蹤` 分頁的 IndexedDB／Supabase 資料。
+- 原有 `TWSE historical backfill` 若持續失敗，需另外到 `Actions` 查看錯誤紀錄，此壓縮包未修改原本的回補流程。
