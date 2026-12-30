@@ -1,7 +1,85 @@
 {
-  "updated_at": "2026-12-30 16:08 CST",
-  "last_checked_at": "2026-12-30 16:08 CST",
+  "updated_at": "2026-12-30 17:49 CST",
+  "last_checked_at": "2026-12-30 17:49 CST",
   "alerts": [
+    {
+      "id": "35f774171f296d64",
+      "label": "總經／出口管制／關稅",
+      "title": "輝達RTX 5090經南韓流入深圳華強北 首爾憂遭美國制裁報復",
+      "source": "UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4OS05bEsyeU43QndJVFd0MVRIRG11NW5XeENPbXRUME5DaGh2M2JDa29UNWxSS0FEemRpdEpCa19aXzdZdUJkbFZxdTVHV0pI0gFWQVVfeXFMTzlsVW1zRjc4VUVWUGstNzBaVTZoMFRtaXFWSGtfMlgtbkkyT3g0N0hoOHFsUVBNdmdxZ2o5cXg5d1U0b1lhdEtTN3c4Mk1Cd3I3dmRlUmc?oc=5",
+      "pub_time": "2026-12-30T17:29:55+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "626bd3a33ec5c239",
+      "label": "2330 台積電",
+      "title": "美股異動︱台積電盤前升1.8% 機構稱其全年營收可望達1760億美元，同比增長約44%",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YT3padUtnM0hIRFpYam1NS0stbkF0VlJQUGhNdS1URTZXVWVxSVhvbEp3a1pKdmVIZUI2NEhrLXFWc3ZnRFVkeFJJY25peWRlREVFRVF0TFhlSXh1cE9iSFVtTks3dmRNZnc?oc=5",
+      "pub_time": "2026-12-30T17:08:46+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "172bea2aef66cb0a",
+      "label": "5388 中磊",
+      "title": "《期交所》中磊列處置股 期貨保證金31日起調高至1.5倍",
+      "source": "富聯網",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNy1fanR4Rm9oZ2prZmp1N1dXZVlCcFMzVjBMTjd3eVVQMlhodXJLd2dpVkd6VldSYVVJajU3c1VmSHMxaTN5V09SSzZac2VJLVY0YWFuMHl4ZzFaV0RaakhaUUlld2JDTUZrdEMydmdjbURIMnBzdkx0RXdrOUg3MFhzWFJ0eWxs?oc=5",
+      "pub_time": "2026-12-30T17:08:00+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "499fe21e8a7ea5e5",
+      "label": "2330 台積電",
+      "title": "台積電撐起台股301點，外資卻反手賣超164億！2檔資安股逆勢亮燈-起漲K線",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRWtHbFBJWXpuUVZPZjNXSF8xamFNT29FUWlRY2dpanNVZVdSZERCVktiSDZ1Tk1VUXNjemNiUndMX2FfWE1QSmdKanhaT1FmQmhCSV84UmpFazJlbm5SUVhqeTZwSXJMNGc3Rk42YWlQQ1lwdnBXYnVuaXZoRHV3OW8yenk?oc=5",
+      "pub_time": "2026-12-30T16:44:26+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "9507429cfe822eb0",
+      "label": "2330 台積電",
+      "title": "台股漲301點、台積電占278點，尾盤卻是其他股票出力更多",
+      "source": "玩股網",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sUnVldzlPbV9hb1FrZUFJVXFVU2pxTU5FWVFpanhNRF9jcDJJWUdsZ2ZBWnJaM09xVkV6UFRyQVdiMnY3dHBkZWFoYVlJNWZxazQ1cw?oc=5",
+      "pub_time": "2026-12-30T15:52:04+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "dc8e4818ad7c2419",
+      "label": "2330 台積電",
+      "title": "台積電股價季線重挫25% 大摩逆勢喊加碼、目標價3,088元",
+      "source": "BigGo 財經",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lMFZTMHM3akN0ODhkX000NDJlRm04UWk4ek01SjBjWEdUb2VTWlEyX0hhdzRTbjdhVkp6NUFJRllYVHo1djJQQ0hzRFV0MFFYY2RzbU9maEYtZlNmT1NMQllQdUk0eDNqelVxZnRfUG5VOXU5MUtOWGpR?oc=5",
+      "pub_time": "2026-12-30T15:05:00+08:00",
+      "tags": [
+        "評級/目標價"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "9721642b8c83aa6e",
       "label": "2317 鴻海",
@@ -574,84 +652,6 @@
       "pub_time": "2026-12-29T23:06:53+08:00",
       "tags": [
         "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "228576ed6159fae3",
-      "label": "2330 台積電",
-      "title": "台指期夜盤崩跌近300點！美股4大指數開低狹幅震盪 費半跌1%、台積電ADR下滑0.46%",
-      "source": "Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQNDRSWVlYSHhOY0NCX2pUemlVUWluaC02cUdIN0tJeFMwT01pc0N0N0NEekdCMDZaUmtGaWNxMDZJQTZSRnh4eXVsaWl4M1pEelpvMWR3N0RRRnRibE1TQm14TldDTlVHR1Jlb0ZWdm5jVElZaXpCdVdZWEVQQ3dYZmttTkxPbXl1djhHQ21aRk9KTk9kUXhuMmc2RkUwX1FvNW9VX2pQQkNreGkzMDFLRnhJT3VVem1ld21wVmhlbnhhZnpDYzZuSGkzXzR4LW1rTlVmdnNxUEw2LXZQX0FLSVVZSHlwQUdIMnM2UEJpdUFZeU9pNXpkN0ZvUVJHdXpTblNURUY4LTJQcl92YWRTSF90NnVtcW84Tmc0R1ZzNm5iLTdpd29SbjE2Qy1nT3RnRjdCN3VsMzkwdUVnaVdJb2x0T0syUU1wdE5GWVlYVVdpOTNhSVZlS09Ed29aUUtqTmlhZXhtcHJxZGo0U3VmUUYzWVVDdXYyTUlJQnBDZVJXOWI0Qy1aU24wTFNkdGQ0bktWbkd2VHVfQXJLdHRQU3NKcE5JR1hFM1M0Vk01eXJHNU12T2x4ZlA5WEVwdGc?oc=5",
-      "pub_time": "2026-12-29T22:50:00+08:00",
-      "tags": [
-        "股利/資本"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "2cf98d9eef040404",
-      "label": "2330 台積電",
-      "title": "快訊／美股開盤費半、那指、台積電ADR小跌 台指期夜盤39K拉鋸戰",
-      "source": "三立新聞",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEZkd0VnF5dlFpZUUzZTN4Q0ozYjRBTEd6NVowWko5S21LX3ZqQnlBaDYtNFh5Z3JrTzNZZ012SC1rUVZkTmw0Q1BuYw?oc=5",
-      "pub_time": "2026-12-29T22:43:19+08:00",
-      "tags": [
-        "股利/資本"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "e9019352dd3ea3b6",
-      "label": "總經／出口管制／關稅",
-      "title": "南韓淪中國走私輝達RTX5090轉運站 首爾憂遭美國制裁報復",
-      "source": "自由時報",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9TRGRiRGswZGVWOUhFSmlnVUpYZWNZcGtvY0NTVUllUW5xbTlxSXA0WmhOcWdjRWlKWVFLdHE2dUwzVGJNQnNyeDdwN1gxaU1qNGNMekU3N0g?oc=5",
-      "pub_time": "2026-12-29T22:27:04+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "ecaa8bc7d62389b3",
-      "label": "總經／出口管制／關稅",
-      "title": "【即時新聞】輝達(NVDA)破除2500億美元晶片折價傳聞，地緣衝突與AI禁令壓抑美股",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbDNQV2ptSU5GTG9CZ0t5N3BzWWdQd05RSFplNEJ5TWNuNTFPU2FfSG5TZjZaNzJYQ1RJbHhaNzMwUTNBRTR0SkY1MW5iNHNQU2VvZ1V2S3JRczFLb3V5UVpRSHA4MWJsTV93WXJOR0ptRmJ2NlotVll0SVA2THJDd1ZRX3d1dEJJemVFeFJjWmo?oc=5",
-      "pub_time": "2026-12-29T22:10:43+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "010427c0c29edcd0",
-      "label": "2382 廣達",
-      "title": "廣達量子運算夥伴Rigetti印度訂單完成驗收 全年營收估達去年2.8倍",
-      "source": "優分析 UAnalyze",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EbHRtd2REcmVpRUZUbDRaejN5ZW13eXBpSWpUcll2NFFwRG1IVUNtR2JsUDc5V20xRTJvbWNJd1ZicGFYdW5ISkxOZ3lCdndzZENWSWVn?oc=5",
-      "pub_time": "2026-12-29T21:44:00+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "a1fd801fd679bc3c",
-      "label": "2317 鴻海",
-      "title": "鴻海股價229元外資買1.17萬張！鴻華法說拚2028損益兩平，封關衝230嗎？",
-      "source": "vocus.cc",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84cXVjMVdDUHVhTTF0d1gyaGN2c3FlcHIzRWxoZld2NW1xdW15RHNpd19PVzAzeW5ocXpmVThBMERwdG4wWUZ4RGhWRllyS2pSZUhWekdISlBnQ2ZGelHSAWNBVV95cUxPQTVnVnpOUUVZcEZWVWV2RGxkWDdlVHFZemt4bnE1LXJKdmRpaW1uMEhQRW8tQ2JjVE85dlRSU0hCbVFfSE5kZHViWHdidFZIcXRYcVZNcjRIbGJnX2tLWmFvSUk?oc=5",
-      "pub_time": "2026-12-29T20:22:39+08:00",
-      "tags": [
-        "財報/營收"
       ],
       "impact": "",
       "summary": ""
