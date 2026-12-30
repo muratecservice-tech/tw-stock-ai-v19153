@@ -2,7 +2,7 @@
 const $=id=>document.getElementById(id), DB_NAME='tw_stock_ai_v165_phone', DB_VER=1;
 let db, scanRows=[], cloudRank=null, rankMode='short', updateStop=false, updateCursor=0, installPrompt=null, watchRowsCache=[];
 const FIN='https://api.finmindtrade.com/api/v4/data', SAFE_HOURLY=500, LIQ=30000000;
-const CLOUD_DATA='./data/latest.json', MARKET_STATUS='./data/status.json', HISTORY_MANIFEST='./data/history/manifest.json'; let cloudPollTimer=null, cloudSyncBusy=false, historySyncBusy=false;
+const CLOUD_DATA='./data/latest.json', EMERGING_DATA='./data/emerging_latest.json', MARKET_STATUS='./data/status.json', HISTORY_MANIFEST='./data/history/manifest.json'; let cloudPollTimer=null, cloudSyncBusy=false, historySyncBusy=false;
 const STORES=['kv','universe','prices','scan','backtests','dataset'];
 let toastTimer=null;
 function toast(s){const t=$('toast');if(!t)return;t.textContent=s;t.classList.add('show');if(toastTimer)clearTimeout(toastTimer);toastTimer=setTimeout(()=>{t.classList.remove('show');toastTimer=null;},2800)}
@@ -222,8 +222,17 @@ async function syncCloudData({silent=false}={}){
   if(prevDate&&tradeDate<prevDate)throw Error(`雲端資料日期 ${tradeDate} 早於本機已保存日期 ${prevDate}，拒絕舊資料覆蓋`);
   const univ=Array.isArray(pack.universe)?pack.universe:[];
   const twseUniv=univ.filter(x=>x&&x.market_type==='twse'&&/^\d{4,6}$/.test(String(x.stock_id||'')));
-  if(twseUniv.length){await delAll('universe');await bulkPut('universe',twseUniv)}
-  await bulkPut('prices',rows);
+  let emergingUniv=[], emergingRows=[];
+  try{
+    const eres=await fetch(EMERGING_DATA+'?v='+Date.now(),{cache:'no-store'});
+    if(eres.ok){
+      const epack=await eres.json();
+      emergingUniv=(Array.isArray(epack.universe)?epack.universe:[]).filter(x=>x&&x.market_type==='emerging'&&/^\d{4,6}$/.test(String(x.stock_id||'')));
+      emergingRows=(Array.isArray(epack.rows)?epack.rows:[]).map(r=>normRow(r)).filter(r=>r.stock_id&&r.date&&[r.open,r.high,r.low,r.close].every(v=>Number.isFinite(v)&&v>0));
+    }
+  }catch{}
+  if(twseUniv.length){await delAll('universe');await bulkPut('universe',[...twseUniv,...emergingUniv])}
+  await bulkPut('prices',[...rows,...emergingRows]);
   await setKV('cloud_trade_date',tradeDate);
   await setKV('cloud_updated_at',pack.updated_at||new Date().toISOString());
   await refreshUI();
@@ -296,9 +305,9 @@ async function writeWatchLocal(rows){await setKV('personal_watchlist',rows);rend
 function supaCfg(){const saved=window.__SUPABASE_CONFIG__||{};let local={};try{local=JSON.parse(localStorage.getItem('twstock_supa_config')||'{}')}catch{};return {url:(saved.url||local.url||$('supabaseUrlInput')?.value||'').trim().replace(/\/$/,''),key:(saved.anonKey||local.anonKey||$('supabaseAnonInput')?.value||'').trim()}}
 async function supaToken(){const x=await getOne('kv','supabase_session');return x?.value?.access_token||''}
 async function supaRequest(path,opts={}){const c=supaCfg();if(!c.url||!c.key)throw Error('尚未設定 Supabase URL／anon key');const token=await supaToken();const headers={apikey:c.key,'Content-Type':'application/json',...(opts.headers||{})};if(token)headers.Authorization='Bearer '+token;const r=await fetch(c.url+path,{...opts,headers});const t=await r.text();let j;try{j=t?JSON.parse(t):null}catch{j=t}if(!r.ok)throw Error(j?.message||j?.msg||j?.error_description||`Supabase HTTP ${r.status}`);return j}
-async function renderWatchlist(){const rows=await readWatchLocal();watchRowsCache=Array.isArray(rows)?rows:[];refreshChartOptions();const el=$('watchListRows');if(!el)return;if(!rows.length){el.innerHTML='<div class="empty">尚未加入追蹤股票。可輸入上市股票代號新增。</div>';return}el.innerHTML=rows.map(x=>`<div class="watch-row"><div><strong>${escapeHtml(x.stock_name||x.stock_id)}（${escapeHtml(x.stock_id)}）</strong><small>${escapeHtml(x.category||'觀察')}｜${escapeHtml(x.note||'')}</small></div><div class="watch-actions"><button data-watch-eval="${escapeHtml(x.stock_id)}">評估</button><button data-watch-chart="${escapeHtml(x.stock_id)}">K線</button><button data-watch-del="${escapeHtml(x.stock_id)}" class="danger">移除</button></div></div>`).join('');el.querySelectorAll('[data-watch-del]').forEach(b=>b.onclick=async()=>{const sid=b.dataset.watchDel;await writeWatchLocal((await readWatchLocal()).filter(x=>x.stock_id!==sid));try{if(await supaToken())await supaRequest('/rest/v1/personal_watchlist?stock_id=eq.'+encodeURIComponent(sid),{method:'DELETE',headers:{Prefer:'return=minimal'}})}catch(e){$('watchSyncStatus').textContent='雲端刪除尚未同步：'+e.message} });el.querySelectorAll('[data-watch-eval]').forEach(b=>b.onclick=()=>openWatchEvaluation(b.dataset.watchEval));/* K-line buttons are handled by capture-phase delegation above. */}
+async function renderWatchlist(){const rows=await readWatchLocal();watchRowsCache=Array.isArray(rows)?rows:[];refreshChartOptions();const el=$('watchListRows');if(!el)return;if(!rows.length){el.innerHTML='<div class="empty">尚未加入追蹤股票。可輸入上市或興櫃股票代號新增。</div>';return}el.innerHTML=rows.map(x=>`<div class="watch-row"><div><strong>${escapeHtml(x.stock_name||x.stock_id)}（${escapeHtml(x.stock_id)}）${x.market_type==='emerging'?' <span class="badge">興櫃</span>':''}</strong><small>${escapeHtml(x.category||'觀察')}｜${escapeHtml(x.note||'')}</small></div><div class="watch-actions"><button data-watch-eval="${escapeHtml(x.stock_id)}">評估</button><button data-watch-chart="${escapeHtml(x.stock_id)}">K線</button><button data-watch-del="${escapeHtml(x.stock_id)}" class="danger">移除</button></div></div>`).join('');el.querySelectorAll('[data-watch-del]').forEach(b=>b.onclick=async()=>{const sid=b.dataset.watchDel;await writeWatchLocal((await readWatchLocal()).filter(x=>x.stock_id!==sid));try{if(await supaToken())await supaRequest('/rest/v1/personal_watchlist?stock_id=eq.'+encodeURIComponent(sid),{method:'DELETE',headers:{Prefer:'return=minimal'}})}catch(e){$('watchSyncStatus').textContent='雲端刪除尚未同步：'+e.message} });el.querySelectorAll('[data-watch-eval]').forEach(b=>b.onclick=()=>openWatchEvaluation(b.dataset.watchEval));/* K-line buttons are handled by capture-phase delegation above. */}
 function escapeHtml(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-async function addWatchStock(){const raw=$('watchStockInput').value.trim(),sid=stockId(raw),u=(await getAll('universe')).find(x=>String(x.stock_id)===sid);if(!/^\d{4,6}$/.test(sid)||!u||u.market_type!=='twse'){toast('請輸入目前上市股票清單中的有效代號');return}const rows=await readWatchLocal();if(rows.some(x=>x.stock_id===sid)){toast('這檔股票已在追蹤清單');return}rows.push({stock_id:sid,stock_name:u.stock_name,category:$('watchCategory').value,note:$('watchNoteInput').value.trim(),created_at:new Date().toISOString(),updated_at:new Date().toISOString()});await writeWatchLocal(rows);$('watchStockInput').value='';$('watchNoteInput').value='';await syncWatchToCloudIfReady();toast('已加入個人追蹤清單')}
+async function addWatchStock(){const raw=$('watchStockInput').value.trim(),sid=stockId(raw),u=(await getAll('universe')).find(x=>String(x.stock_id)===sid);if(!/^\d{4,6}$/.test(sid)||!u||!['twse','emerging'].includes(u.market_type)){toast('請輸入目前上市或興櫃股票清單中的有效代號');return}const rows=await readWatchLocal();if(rows.some(x=>x.stock_id===sid)){toast('這檔股票已在追蹤清單');return}rows.push({stock_id:sid,stock_name:u.stock_name,market_type:u.market_type||'twse',category:$('watchCategory').value,note:$('watchNoteInput').value.trim(),created_at:new Date().toISOString(),updated_at:new Date().toISOString()});await writeWatchLocal(rows);$('watchStockInput').value='';$('watchNoteInput').value='';await syncWatchToCloudIfReady();toast('已加入個人追蹤清單')}
 async function getIntradayQuote(sid){
   // V1.9.6: TWSE MIS first, Yahoo Finance chart as a browser-CORS fallback.
   // Quote data is display-only; never writes to daily OHLC or scoring inputs.
@@ -322,7 +331,8 @@ async function getIntradayQuote(sid){
   }catch(e){errors.push(`TWSE：${e.message||'連線失敗'}`)}
   // Fallback: Yahoo Finance chart endpoint. Validate the timestamp is Taiwan today.
   try{
-    const url=`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sid)}.TW?range=1d&interval=1m&_=${Date.now()}`;
+    const isEmerging=(watchRowsCache||[]).some(x=>String(x.stock_id)===String(sid)&&x.market_type==='emerging');
+    const url=`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sid)}.${isEmerging?'TWO':'TW'}?range=1d&interval=1m&_=${Date.now()}`;
     const j=await requestJson(url,{Accept:'application/json'});
     const result=j?.chart?.result?.[0],meta=result?.meta;
     if(j?.chart?.error)throw Error(j.chart.error.description||'Yahoo 回傳錯誤');
