@@ -1,7 +1,85 @@
 {
-  "updated_at": "2026-12-30 18:46 CST",
-  "last_checked_at": "2026-12-30 18:46 CST",
+  "updated_at": "2026-12-30 19:41 CST",
+  "last_checked_at": "2026-12-30 19:41 CST",
   "alerts": [
+    {
+      "id": "30266466fcc731b8",
+      "label": "總經／出口管制／關稅",
+      "title": "美對中晶片禁令將殃及台灣？北京警告半導體供應鏈難逃衝擊",
+      "source": "鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HWnJyQ1pONHQ5ek1sbUM5Q3liVlRnY3pjY2F0amdBMWZMWTdtc0ZoV2xqMEVhdnhScEJjdml2V2h0dGFpMUdLVTYxd1JfbW8?oc=5",
+      "pub_time": "2026-12-30T19:38:37+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "a3e09aad87a37915",
+      "label": "總經／出口管制／關稅",
+      "title": "歐盟禁令生效在即！俄羅斯2026年液化天然氣出口逆勢成長12.5%",
+      "source": "民視財經網",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DNEpBR1BzTHhzbGFMV1EwN2p3OE9KZUtFYnVSNG01RmVObkgwUXI0ZW55UjE0MGxRSkp1ZUhxcWNxQnFPSXpwbFVvOXNPdkJDcnRfaUs0Sk5USmlTZG5raWIyQTBfZw?oc=5",
+      "pub_time": "2026-12-30T19:24:55+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "67da1c84bcf5b89d",
+      "label": "2330 台積電",
+      "title": "2330 台積電 - 租倉庫也躺槍！智邦捲美晶片管制風暴連2天跌停台廠苦喊「現在是KYCCC，C不完」 - 股市爆料同學會",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDcVpCUGppajdBaEpVajlyY0pBalRvRGVKLXNBa21mLVNjaHF1b20tLVlwbjYtODRXMHg4RW1BOENYTk5KR2tBZFA5TGR1R0liTy1pVEhtdDc?oc=5",
+      "pub_time": "2026-12-30T19:07:37+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "e4903a295f7b2566",
+      "label": "2330 台積電",
+      "title": "台積電先進製程「2027年漲定了？」 大摩最新「目標價」曝：本益比超驚人| 財經焦點",
+      "source": "太報 TaiSounds",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xa2tfZ2w0ZDNXT0FKb3d1RG5nWHJtVXBaTVV3TFJzcW1mOHpXV3lvV0wtOGFDN0M0UGg0MkNFX1FEdUZ1Q0NOLXM4QUNzT0t0dVI1dkE5THh3SzR0?oc=5",
+      "pub_time": "2026-12-30T19:04:43+08:00",
+      "tags": [
+        "評級/目標價"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "6b2bf7552a2903e6",
+      "label": "2317 鴻海",
+      "title": "經部：核准輝達增資台灣15億開發商辦鴻海布局美國越南| 產經",
+      "source": "中央社 CNA",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91V1RzcXZQZGpSeTM1MjNXYVN5aF94NVBSN201UkxUTVNsankydTI2d1VEMUxvbXp5QmhHOWVsSTdUOGoxZFg2U3pSNDR1LUFxZTIzQmNqdWt4S2dlclE?oc=5",
+      "pub_time": "2026-12-30T18:35:00+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "f68298ac154a9a7f",
+      "label": "2330 台積電",
+      "title": "台股尾盤急拉301點收復3萬9！台積電漲35元收2175元",
+      "source": "Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOekJOZWVacjEyaHNPZFJ0cUxFbGdaZ2NqQzAyWGstR3dJNnVFQjU4T1NOc2NUdHk3N0NKaHd5MWlmTUREOGEwTkJzYUhQUERXaE5mYk5aQzY2QlFFT2s1Ynl1TDlLMFI1LTR5dFo5dE5VZkdxc3hmaHB1YlFmQm41Nk9lNFRESGZNOUdsc1dILXhfd2VZQlhjYkU1Q0RtODUxaHdGT0lkeHl4Q2twYXhPdWJETWlLMTlCellyNi03QU4zVDl6cUcwU2ctNlhsYzhYUWJLMEtPbmsxSG9leUl5SE5Sc0ZtSWlMT1d5SG5nbVdLV05ic0NaRE56LThvY210M19tWkZPZFJraHM5aVBJdW53bVlsa0d2c0ZTbkc0LWVIUnVNOE50VzJGbjNjNTQ?oc=5",
+      "pub_time": "2026-12-30T18:33:00+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "51280d44bce6e35b",
       "label": "2330 台積電",
@@ -572,86 +650,6 @@
       "pub_time": "2026-12-30T10:32:16+08:00",
       "tags": [
         "股利/資本"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "2e55e8d92f6f028c",
-      "label": "2330 台積電",
-      "title": "【法說會研究觀察】台積電法說最重要三個問題-阮慕驊",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORl9rcWhueWFJUElUQWhidm50RDg3NFBYV29tNjF2cU1yYy1ZaE0yY1Vob1E3TnhxTU1RaF9CNUI5WDBYa1RHdTZTWEZoMXEwNWw0Xy1IRTE0YzY5WF9mRVVtb0dLS0ZudTN2YnVRUGFmendLREt0NVczdE12ZlBERnc5VQ?oc=5",
-      "pub_time": "2026-12-30T10:08:42+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "5c02d45385f27af6",
-      "label": "2330 台積電",
-      "title": "台積電(2330)傳先進製程漲價，毛利率能否跟上獲利想像？-黃勢週期經濟學",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU29JME56RWtnRWNBYV83dHBJR1hIYUY4RF81bWFBOXRkcmFCRlI4QnIyNkpVMEFzTWhPb0ZpZUZuZzJGLXRteklCWjdBRTIxekR6ZFhpeE8xNjVJbVNMQkVEcXRvZFRZQS1mV21sYWtweVpXeks3OGRtNkQtSEhWQkJYT3NaVjA?oc=5",
-      "pub_time": "2026-12-30T10:02:43+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "4364f3e04337d5bc",
-      "label": "2330 台積電",
-      "title": "2330 台積電 - 正文漲停準備秒鎖- 股市爆料同學會",
-      "source": "CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9TM1k1aV9wU2E0UnlycXJLeGo1aVFDZUpiNzlOb2RVQ0prTUdrNmZXRkVnM2FvRC1ZaS1DMGU5dWtYUWxJRmZKeGpxbjFMR3NjRWJSLUpoLS0?oc=5",
-      "pub_time": "2026-12-30T09:52:21+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "72cc6e1c760449fe",
-      "label": "2330 台積電",
-      "title": "營收年增34％低預期？台積電法說1月14日登場大摩搶拋「4大問」：3情境目標價同步曝光- 上市櫃",
-      "source": "旺得富理財網",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80S1FPZHhEc21tX19YcjdpTlc3MV9McEhmOHg3Wm1CNmlBa0xRNldDTzZ1eENBbEhUUE1IRmlXSzg4N3Qxajg3R0VQdzFaZnJydkRTUU1xd1lSOEcwR3F2NzRna2N6aFlSdVE?oc=5",
-      "pub_time": "2026-12-30T09:51:21+08:00",
-      "tags": [
-        "財報/營收",
-        "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "fe5dcc5c179cd680",
-      "label": "2330 台積電",
-      "title": "台積電法說穩軍心? 外資：資本支出維持但營收或低於共識、聚焦三重點| 財經焦點",
-      "source": "太報 TaiSounds",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5Y3dDYVU5R3h5c1BEaF8wN0JzMFJkN2NDajZRaS1zTExBWnRDVFVGQm1wSzlwY1JveWJwYk4xVDktay1Jc0ozZThPZWJVRTBqQjVvaUllRDhydmpl?oc=5",
-      "pub_time": "2026-12-30T08:39:52+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "77b6ce3b72bc0ceb",
-      "label": "2330 台積電",
-      "title": "外資大摩MS看2330台積電2026年第四季財報與2027年財測前瞻；重申「優於大盤」（OW）評等",
-      "source": "vocus.cc",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13ZFp3WlN6eWJ5RWpQeDVDZUx0el9pMHlDTVQwVWNFQ3lMMjNBeEM3azlQOE1VbVdGMDJBdm1VZFpLTDBrWGktaG1CYUN5djBDeWFJaEV2bWI3MVd6WkHSAWNBVV95cUxOb3FqWDdvYzBQTUVkSTlVRlBiWGRiTW91LUVFc1FiQ010azE3VERNLTdKLUZUZ0YzNWgxRGUzdnpJMmhvdXA2T0pMVjZMb1NOVG5OSE9JNHVNY1daNjV2SzFMOUE?oc=5",
-      "pub_time": "2026-12-30T08:16:08+08:00",
-      "tags": [
-        "財報/營收",
-        "評級/目標價"
       ],
       "impact": "",
       "summary": ""
