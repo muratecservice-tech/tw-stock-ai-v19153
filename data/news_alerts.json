@@ -1,7 +1,85 @@
 {
-  "updated_at": "2026-12-31 15:04 CST",
-  "last_checked_at": "2026-12-31 15:04 CST",
+  "updated_at": "2026-12-31 16:14 CST",
+  "last_checked_at": "2026-12-31 16:14 CST",
   "alerts": [
+    {
+      "id": "1ed516cdae8a8f18",
+      "label": "2308 台達電",
+      "title": "【即時新聞】台達電受大盤跌勢拖累早盤小跌約0.5%，後續營收動能成關注焦點",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQak9qWU1oeTBwY3RqbEpuMXpBLUlBc25SUEc3dFJmd3BnR3l2LWxDVXcyaWs1MnpNdnpCTXA2Mnk1clF5TWNhOHdNTFZTN0FLVmlRWGpWQ092RWVwVmVCRUxPNkQ1WXlrNmVTQVJXdlhqM3RCWFZMN3NVN0VkLU83eHdLZW5KcF9BVzU4c1BWWVU?oc=5",
+      "pub_time": "2026-12-31T15:44:26+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "28e1813cae4bd230",
+      "label": "總經／出口管制／關稅",
+      "title": "美禁令破防？深圳驚現輝達「旗艦顯卡RTX 5090」疑南韓流出",
+      "source": "Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQOXF6ZkkxaV9YTVg2S2FUbkNEYnY0MHJ6OHVEakZ6ZWg2MDhNaU5MeDdhNWV1NTBQb2hQd3FraWsxOEtSa1lKaTNEWWFlcjlMT1hPSHZKbUVrcGx3b1JMOXRMZDJxSEM0SWpYWTRlM3c3QUhCOHpmeUpER3MyNEpYQXlYMjg1Vk80WGhBaTM3bjc3d1RfdUJsV3JCcFRFOHVlSmlaa2N3TmVhWllXZzRLUUFQNFl3YTJYdERhZmpSYmRBZTN6ZFRPSmFhbHpaRUtUY3pFdmRHc0daeGZ4MkItQVk2aDZYWlRKcVNNUTdfWUZPRnBFaGgzYzJYcW9XOG1zNUlXOE5vYk5lQmFIUVY4RW5iVEJObVBCdFlJX3YtdU9oWFVlNWtGdjNKelNvcjVLNHJsRk9Bc1RSSmV4UHdHNDdxQU5GRlE1aWx3Y2xxdmJtZw?oc=5",
+      "pub_time": "2026-12-31T15:37:33+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "8a25135e34e15ebe",
+      "label": "2308 台達電",
+      "title": "台達電發布重訊 92歲創辦人鄭崇華辭世、30萬創業傳奇成絕響",
+      "source": "Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQTzRfb0pMUFJadWZNLUhVZG5LTlZIN3R0TWs5VUdTV3RvUWNmZWdYc3ZINUNxWDBSbzJxUWxKdEJYNHptNmwzTkc5d0ZjZmJWQzFWLTBuSmRlS0E3WmwxYmtSaWFuc2J4SzVRY2VBb1JUaTJUNlZ1ZzVFMzNOSTZ5NHdFQ1ppZ2FraGpxWjFtQnVaTlJjZ0tRTkRzWFpJclE0VVRWTHEwLURHT2JBZ3c0V01qcV9aekgxSUh5ckItRmFtb1BUdnlyMkRVc2lCUXFsR2Nxb0hFYWh6MFNoQzRyeW9hdk1USHJlV0Z4SXRteEtZQVIzOS1mNWtpdG1VRGRxUUd6LTBFd0lXaHZYbTlRY1praHNkeWJUWnN0U1VzTkhFV2FmSmNUSGJSMUw2WmJUdGo1bGw5bm44TVlnTHFLX3JvLXo3WVYzZU5NMnRCTWJXZWpfSEpEUkZENTY3VzVBNzdhanpGY25vWWY5Q1dqWHg4OGc2djhyYlBn?oc=5",
+      "pub_time": "2026-12-31T15:08:40+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "8333cc02193683e9",
+      "label": "5388 中磊",
+      "title": "5388 中磊- 三大法人，一樣通網的智易，漲停板已鎖住二個小時多，一樣的族群... - 股市爆料同學會",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPVlNKNnVLUzVtZHNwWERiNXhxVmpTWGo1TmFoZFpTS1otX1VsYUJia1hab3p5bXEyaU0yOGJsTk5YOXhrYkRLTTZLWFJiRk1tUDBPRC00Vzg?oc=5",
+      "pub_time": "2026-12-31T12:37:45+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "ee3c6f92f0bbb608",
+      "label": "總經／出口管制／關稅",
+      "title": "智邦出口管制誤列風波解套！美國BIS一致同意移除名稱，華運限制不適用！",
+      "source": "JUKSY 街星",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8wUTVoZjNTQUZwNDZOUEtZdUpOYWFKckVERTlaRzVVNG83X3RPUVAtSllyalAxc2F5SEdJWkxWYkdQcEl2YmdWMFB0YmM?oc=5",
+      "pub_time": "2026-12-31T12:05:55+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "aed4c56c6278816b",
+      "label": "總經／出口管制／關稅",
+      "title": "〈焦點股〉川普拍板精煉銅關稅推升銅價大漲 線纜族群急拉走揚",
+      "source": "鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44R1hFM1BUZXZFRWoxUzdIUndxbjZVWkZSdmtJbWpQQjA5bXBTSEEtRmdOQUFFSjVlWWY0X0F3VUFkMVE2RzBtWTRhSkNTVW8?oc=5",
+      "pub_time": "2026-12-31T12:03:39+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "18bf1c193f74c72d",
       "label": "2330 台積電",
@@ -573,84 +651,6 @@
       "source": "vocus.cc",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSMGF6RW43cDhRRFFWZkN0Ym9VVkJRb1VGV2Z1OWxodjBxcEo5UmdLdW9KWG5rblliVmpXcTBJcXAwN2pCRUdVWmkwSmhDS1lxbXFfck9kVk92aXBsTFHSAWNBVV95cUxNVDctWlpMdUlRMjFfaUdfMGsybWtoNGNjX2JBYzBFTVNERURfNm1Id09VTFhZNmUtdDdSczE1UlpYRF9xRDBjanQ3VEVtUkRlTUhSU0FUa3hya1hmY1hCNzJIUms?oc=5",
       "pub_time": "2026-12-24T13:53:36+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "38b08294d2010189",
-      "label": "2330 台積電",
-      "title": "2330 台積電 - 台積電營收5年拚3倍 - 股市爆料同學會",
-      "source": "CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9walBraGExWmxBRE1iZzdYY2U4bVhCbm85Z19taFl3NzJVamtyYVlkNlowdHJ2enBDMWZUc3RsVTlnbGoxYzQ0T3N1bjJKbi1JdnFLSUZBM04?oc=5",
-      "pub_time": "2026-12-24T13:50:32+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "d3c745a6d7b34ca4",
-      "label": "2330 台積電",
-      "title": "【即時新聞】美出口管制升級！法人指台積電可望豁免直接責任，留意A16生態系",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaFFpZ3FGXzFrdzRwYTBBS3VHcTZGVFBiNkFQX2I2V0NlZklmWWh4dzlVbVQybjJwMzV3bUxZUFRGN1AtODhzOTBxMVNDaWNkS1Rra3NFWm9OWENrUjdkckJ1ZmV3ZlIxaDNBTFFleUVDQkwwOWpGSVFHWDlVUlc0YlhSeVB2bWxYU2Z2cldaOFhZUDN5dVhxWDBtVUJFLXVBV0F6Uk9FUG9zbmVwZ0hzNE9xZ2c3eG5sZ1pwV2RkdjdnUWRxZjNscGJIVHB2M2FyN3c?oc=5",
-      "pub_time": "2026-12-24T13:44:43+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "3152f1558705808e",
-      "label": "2330 台積電",
-      "title": "2330 台積電 - AI禁令收緊台鏈走向分歧！台積電先進製程與散熱廠迎轉單紅利？ - 股市爆料同學會",
-      "source": "CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wR2FYYU54bEtnX1hIbTF5bEptWWpqUUhyTmhoZWgzMTVRcVFwVlh4QmxZYzhNYnZJVnhwZ3NWdGFJZElUUXItZmpPRkVuZThsblR3VXltMS0?oc=5",
-      "pub_time": "2026-12-24T13:39:55+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "9948fc6355b1008c",
-      "label": "總經／出口管制／關稅",
-      "title": "川普警告晶片出口管制恐引爆貿易戰 傳中國研議稀土反制",
-      "source": "TVBS新聞",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kOXFUZDZFdFhabTRiMXdKUDZ4WTQzN0NKV25CZTg2VE5qV1gxa2ZCN002X25udklEcGI2dTc4RzZmOTdPdEx6aWhKXzgwQQ?oc=5",
-      "pub_time": "2026-12-24T13:34:00+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "756e12635804871c",
-      "label": "總經／出口管制／關稅",
-      "title": "美出口管制引爆退單潮！ Nvidia二手AI晶片湧現過剩",
-      "source": "Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNYWJCUFprNU9lbG1rWVJtemI1M29NUGJGRERDam1Zc2JzXzh2THhPc0FKWGZ4UWc1cHVlNUNfV3J3cGFfZ0dvLVJmYm9URDRSOXlURmI4WUtiSDlvcVAtWlFCWEQyaExMMmJCakR5SG1BaVRoSE1yd19EUTJ3NXM5N1ctbko0djFMdnFXa29rVGFKOXp0czBaVmptTER5bXU5LVJkU3lGNDBtVUxpbHpRQ1F3NnRScXNSZWoyVGxkdlNsV3ZXZ2I2Y3ZXUUV4dkJ1Q1drQ2JRdjVjQ01Hbl9hTHJxY245SVFacW9JcGhnbEYtZm9XbzFsM0FEQjM2SzExRDFPamNXZlhxNE1JTmVrVkhqVzhsYllNV3kzc2ppRGFfbTNicW1QWnUzUDVEaWRURDZSQ3ZoRQ?oc=5",
-      "pub_time": "2026-12-24T13:15:54+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "4b0d10e7cefeac6a",
-      "label": "2330 台積電",
-      "title": "美出口管制現轉圜 台積電領軍台股強彈 年底封關前續量縮",
-      "source": "Rti 中央廣播電臺",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZNG81cTl0Z09MMExIMXdNeGpMMlA5RXBJMko5dUJWcWNkMFhidW1rNVRuMEdWY3J6ekw0SmlpZmotdHVIR3phLTQwakg1blFXRHhjSDR0cmU?oc=5",
-      "pub_time": "2026-12-24T11:49:58+08:00",
       "tags": [
         "關稅/監管"
       ],
