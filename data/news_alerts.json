@@ -1,7 +1,34 @@
 {
-  "updated_at": "2026-12-31 11:51 CST",
-  "last_checked_at": "2026-12-31 11:51 CST",
+  "updated_at": "2026-12-31 12:54 CST",
+  "last_checked_at": "2026-12-31 12:54 CST",
   "alerts": [
+    {
+      "id": "5343a5b7bd9ef00a",
+      "label": "2330 台積電",
+      "title": "台積電（2330）法說前瞻｜大摩目標價 3,088 元與樂觀價 3,720 元差在哪？",
+      "source": "口袋證券",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HcnhrZWhPLUZZV2x5R01tYzRWQkJKNU9vTDB3S3NGbTRKSTh6UWJHdHo1cmJhODlKSTdZT0JFZXg3cjU5bTNSdGx2MzdxMXU0MHNXenlQNnFjUENSSy1IS1g1Y25XUQ?oc=5",
+      "pub_time": "2026-12-31T12:14:45+08:00",
+      "tags": [
+        "財報/營收",
+        "評級/目標價"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "22522bb01e25a127",
+      "label": "2317 鴻海",
+      "title": "鴻海、緯創美國AI投資案過關 NVIDIA獲准在台增資15億",
+      "source": "DIGITIMES",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CMkhDYnk2Y0FzckdnbkI1bGlJUEtLelBWS09TVm1WVTlmdVlhVkJGT1Zwc21wRE5ILUNvZmN1ZXJjOERFSlhTTTVRZXVmcW9ZcFdrUjdTNG5FUnZvaGxaNjMyTWZDcVZOSXY0?oc=5",
+      "pub_time": "2026-12-31T11:47:00+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "da9462d79cc0bf0d",
       "label": "2330 台積電",
@@ -626,32 +653,6 @@
       "pub_time": "2026-12-24T11:37:00+08:00",
       "tags": [
         "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "65caf423c0b2db91",
-      "label": "2317 鴻海",
-      "title": "CSP資本支出下修也不怕？高盛揭鴻海抗震實力喊出400元目標價- 證券",
-      "source": "工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10QlZMZm9VVUM4RzU3SEZMRDBpUXZwMTVUdHV5ZU1MS09uNFJteVRteFdQclQ1blJPWHE2eGdqYUpHMWt5ZWNQSXJ3M0tfaVJHZ2Jsa2Z3ekhMWXRHWU1j?oc=5",
-      "pub_time": "2026-12-24T11:33:00+08:00",
-      "tags": [
-        "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "fc8ffb558e48f1e2",
-      "label": "2382 廣達",
-      "title": "廣達推Rubin伺服器，明年首季營收續增",
-      "source": "台視全球資訊網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOei15eDF2eGV2WjVVR2hza0VfcU5VNXIzeDlycmRUQkJDMzNGNnBBaWRxTmIxTExrUkhGN1EzRXF5NVE2Wkc4QnN4eEdfSDhwMDJHSEJwX1ZBWUE1U21lVnFiX3BBOTk1NHBxM3BuZ19WaG5wN0p6ZWpWZkxXRXUwUUVNS3dvR0NqYzhSSU1wX3N0UQ?oc=5",
-      "pub_time": "2026-12-24T11:32:13+08:00",
-      "tags": [
-        "財報/營收"
       ],
       "impact": "",
       "summary": ""
