@@ -1,7 +1,33 @@
 {
-  "updated_at": "2026-12-31 19:43 CST",
-  "last_checked_at": "2026-12-31 19:43 CST",
+  "updated_at": "2026-12-31 20:52 CST",
+  "last_checked_at": "2026-12-31 20:52 CST",
   "alerts": [
+    {
+      "id": "41ac6d36c7faed63",
+      "label": "2330 台積電",
+      "title": "台積電封關日跌240點後，1月14日法說會將成台股5萬點關鍵",
+      "source": "BigGo 財經",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wLVkxUDFSQUhpUTN3bmJ2endCemNCT2txYVY1bmpaYWxiSTZDcjgyZUxJRlk4cXNyMFRNQTBpaVFieU15Z2dTdmVaOENSMm1YY0lkbGFCeHdaWWNfd0dMNDhMVXR0djZlSUUtZUNNRGw0dll3VEg4cGRB?oc=5",
+      "pub_time": "2026-12-31T18:35:00+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "96b8327e1b432f23",
+      "label": "2308 台達電",
+      "title": "當年台灣輪流停電，鄭崇華看見什麼商機？台達電創辦人親述50年成長之路",
+      "source": "財訊",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5raG9UTzlhQzJ4VXN3U0lSOWhKMXRESV8tZXo3dWRGaVdzQk9TVFFkbWtlb085a1RuZk5hMVh3eDNMSF9YOTVKbDNobGxDTmdoZzhEMjZaVE12bFpvTlMxNzVqLXd3R1FCa2ZNUnZTeUlxczBZLVVzVUVBaw?oc=5",
+      "pub_time": "2026-12-31T17:57:20+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "4bdf172536075772",
       "label": "2317 鴻海",
@@ -627,32 +653,6 @@
       "pub_time": "2026-12-31T07:58:00+08:00",
       "tags": [
         "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "cddcc36577a4475f",
-      "label": "2330 台積電",
-      "title": "台積電2026年漲40%、ADR只漲12%，溢價只剩不到4%",
-      "source": "玩股網",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80TklRLU44aEd6R1hqbk9wRU12Tl9WLUpCMThEV3RWTUVhTnF4YlEwRlNCOUd1cm9iY2dpeElsRVlnMUh0ZWdfUmdlYy0tZk9BRXJkYw?oc=5",
-      "pub_time": "2026-12-31T07:47:46+08:00",
-      "tags": [
-        "股利/資本"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "22402a89abc76d02",
-      "label": "2317 鴻海",
-      "title": "鴻海越南增資3.7億美元，供應機會待用途明朗",
-      "source": "索引新聞",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wTzdMZF80NlNDdXlDeU5RT2dHYVJKU2JNS3JBcnVtSWZBRTdFX29pOWxHanhGUGNMZU4zNjBJR1BOYWtKYTlTNF9FeW94U1I5S0hkNTg0ZEVUUi1CYmJUa2Z3UDJFTnZ4a3pXS3kzZ2RkTkxKUncxb1BhdEw?oc=5",
-      "pub_time": "2026-12-31T07:23:00+08:00",
-      "tags": [
-        "重訊/異動"
       ],
       "impact": "",
       "summary": ""
