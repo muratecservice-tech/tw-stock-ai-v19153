@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-31 18:49 CST",
-  "last_checked_at": "2026-12-31 18:49 CST",
+  "updated_at": "2026-12-31 19:43 CST",
+  "last_checked_at": "2026-12-31 19:43 CST",
   "alerts": [
+    {
+      "id": "4bdf172536075772",
+      "label": "2317 鴻海",
+      "title": "鴻海以 4% 股利率作買入依據，這種長期持有策略的核心是什麼?",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGLW5nYjRYR3FZejlEMXFqaUVxS1RpWFdDYzdNdEhZNnBIei1oMzJjNHFIMVdncE1ZTXNlbjJmTFF3S1dHYVpGNGJCS3RPYzRnMS1wMzFsWlFOMXJxTF9IRUVPYkszRjhvVGNvbVZ6cTc2NmRIUTk3LUtVcw?oc=5",
+      "pub_time": "2026-12-31T16:29:44+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "6d2bb185ee06170b",
       "label": "2330 台積電",
@@ -640,19 +653,6 @@
       "pub_time": "2026-12-31T07:23:00+08:00",
       "tags": [
         "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "1da08a4c823c3b89",
-      "label": "2330 台積電",
-      "title": "AI疑慮升溫！美股週三收黑 台積電ADR續挫",
-      "source": "Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcTl1M3hETjJ1RW9pVHNuM2tHVjZNeFMxbUZ5dFhYaHZXUnFyN1lHWEJHczN6b090WVAxa2FEQU1aTzUyQ2hNZ0g0d0pNTko2OUs5Q3pjMHB6TU9LNmZGZUVDQlpVQlZoY05iWXdPamZjcHd1ektmTDdKUUNIR0d6Q0twRURtamd4TGZrRlZZb0pYWXRoQWRBRDN1c29qVUpZbnduWHR5Wk4ycEtuZkdveWtHUWs4MXVfVk5VUllUa25Sa1ZwaHRSMjM4RFR0Z2ZUVkp1bGJxYWVrdzRyUGJRT0oyaDh6VExFYWJZb0ZDV0puN2Itc18wR2Q2WWxYaXRxbWxDbU05cnVFbHh4UzNmVg?oc=5",
-      "pub_time": "2026-12-31T07:00:01+08:00",
-      "tags": [
-        "股利/資本"
       ],
       "impact": "",
       "summary": ""
