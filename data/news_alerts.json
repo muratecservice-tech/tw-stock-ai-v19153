@@ -1,7 +1,72 @@
 {
-  "updated_at": "2026-12-31 17:50 CST",
-  "last_checked_at": "2026-12-31 17:50 CST",
+  "updated_at": "2026-12-31 18:49 CST",
+  "last_checked_at": "2026-12-31 18:49 CST",
   "alerts": [
+    {
+      "id": "6d2bb185ee06170b",
+      "label": "2330 台積電",
+      "title": "晶圓代工全球市佔9成是台積電！研調估2026年營收狂飆44%",
+      "source": "PChome Online 新聞",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNWxWQ2FVanJiMEc4VTJmd3hGQVdlNXV5aHNYWnJPOWRiUWhMbEtaVkpwQUViYjdnRUhSMGV4TlZPa2NZNW9XaUhkVFcyb2Y1SV9RdWZjMnNDTDFlRU0wVER4clp0Q0dWd3plQTFLaGRsSDlxVzdrV3Y0R3pSaHZBVDM4US14S0EwRVd1Vw?oc=5",
+      "pub_time": "2026-12-31T18:03:17+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "25448b716e7a510d",
+      "label": "2308 台達電",
+      "title": "台股盤中重挫近2,000點！台達電、奇鋐逼近跌停 AI供應鏈賣壓沉重",
+      "source": "聚財網",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5aYlF0RVJKbE11eUtrdzE4SHBQUFFjNk1LRk9TY1E3QUlKZm1fcE5WNGJzMWxLQkZWYng5eFU1MkFlc1AzeEk0REY5aFA?oc=5",
+      "pub_time": "2026-12-31T17:22:04+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "b00e529b2d1c329b",
+      "label": "2308 台達電",
+      "title": "台達電創辦人鄭崇華辭世享壽92歲：30萬元起家到2.9兆市值，AI營收估占5成｜股市話題｜豐雲學堂2026 年 12 月",
+      "source": "永豐金證券",
+      "link": "https://news.google.com/rss/articles/CBMiggRBVV95cUxORE1pTTVPZXFtWnNPNldJVzlmajNXTnUteld0QnRBemg2U3k2cnVkVmNzSzZzOHZydkJRMm5jTzIxS3RfN2h4XzRMTmdVUEJIOHh4NVVTTEY4UDFveWw5akRyeTNNTXVubnFjYm45em9fUHI5ZFBpZjlBSEw1MzRCZ09ZQi1EYXlsSndrbzRqVkw3VWtNRFpYanJsX0pXYmd6VUVGekl6X0lQVWxyS2RWdGNONkhFM09QNlJUaWlpVVFKdUljUHpBZXVQckgxeVJMcGdlS2tlM2pJY09kVVZreVN5TUVNbHlWVXRRcG1xczdSamNrS2lodDlBVk9EbW5hcUdkd3VESzcwamtzdV9QWFRXbTlzMEpVZUxXaTVYU2dETjRucVJxREk5Z1ludGY5ZG5XdWJBVWVnRnhSZFM3ZGZXQjl2dVlKXzVaYUQ3bkhGaUNLeEd2bUZBaUVUc3lGY0RtZGM2a3BBcFk5eWFOd0RSMHlMOWxBUVQ3UlZoY0oxdkRjM0w3Ul8xU05EQVJHMnFjWjBXNmxWVDlJQm95M0tCQmpDMFhTTGNudGlOQ1cwSURRbmRQUjVSdGtDaFhvUThjY19ra1dkS25fNGNLLVJuQl9kM3ZGTXlwYVphZzhtc3dLT19VZHNVVmFCX3MzNmdENGNvY2lXX1JabzkxeXB3?oc=5",
+      "pub_time": "2026-12-31T16:17:55+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "cdb74299a2f7a2b8",
+      "label": "2330 台積電",
+      "title": "台股封關留下黑色句點！台積電獲大摩喊3088元目標價湧366億奪成交王AI晶片新商機再點名「這檔」逆勢飆揚",
+      "source": "Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi2ARBVV95cUxNbDVLLWFlbHc2cHJURWxJV0R5SS1wTG9teExQZWRLdzhNZ1FDNV9qcHRNc0pqa1JWckZ1MEtjeE5sNzFXUXJxaEhFY3g5NXlnQm1seU9xSHI0YVB5NC1mdzJjMmlDWXYxcGQyNFZ6a0hnS1pzcVdXcnFTZnZtbHMyazBIY2NEWVE2WEc0X0stRjZIV3FJZVdLOF9yZHhzUUU0WktEWDViMjJVMTlIWWoteFNCLUdBblAzLVdjQ3JfNURaeUNZaE0wNmh2NzAzU2V3bmU2V3I1RlVUd1VPbmtUWnhnODJMckpsYm5PM2lTX3BKa2Z0VExnMnM1YXRIb3NOY1RNQmxJN1FlOG5GMk5nT1pPQ0xZVHNLZ0Y5VTM5MlJkYXpzb1pKNWp1VTRCZ2gtNkVmb3Q3bTB2WmY4RGtDVGcxOFF3MENhLTAtaHNEWmdXRFZIaUZTN2FFQjgwRXhlZ3FOTFFvbi11MEE4R2FJOHhtLVpFNy1fX0YyRXR6VXV2QW1qVkwyNk5xWmZ0Vy0zMmJOeTkxWW9xeHV3dlFTcHIwTFBXdnlNd0xwbFAxR21va1htenNrMzRINXhneS12S001WDRDSXFsWVcwbUFDSXZjQkZhRFRHU1Y1Q01xNFRhaWoxSzIzbjI5eGZId1Q0UEYyNnBzb09FXzdCWkVXTzVMbFVmRkI0RUYwSno4TlZZSS1qb3NLRWV3ekJpeUF3OVJZVDlwUUNsd241Sy13WXpCazVjcVlvU0FiYjNBRU9lMC05SmtRMVNyOXd4dkJwLTd3SmNCeWU?oc=5",
+      "pub_time": "2026-12-31T16:15:00+08:00",
+      "tags": [
+        "評級/目標價"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "b0a84eb2275b7698",
+      "label": "2330 台積電",
+      "title": "2330 台積電 - 度過驚濤駭浪的2026，主要的獲利都來自於2025年買的台積... - 股市爆料同學會",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KWk9aYWtBaHVMcThmbjZ2U1ItRlJsdXdJVEJwaFEwNUlURzVkdFF2dzlkZy11WjYtZ0V6cUFvc3NXSjNWV3l5dVRvZExmbU1ZQWJ3Q0theUo?oc=5",
+      "pub_time": "2026-12-31T16:03:55+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "129669eec8f2c7f5",
       "label": "2330 台積電",
@@ -588,72 +653,6 @@
       "pub_time": "2026-12-31T07:00:01+08:00",
       "tags": [
         "股利/資本"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "d3368d322dcf9a1d",
-      "label": "2330 台積電",
-      "title": "台積電ADR收盤再跌0.4% 台指期跌720點",
-      "source": "UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BNVYxS3VoWUY1anpVTno4U0w3MXpLNThVVTFZcW83OUkwN1puZzdPNU52N1kzc0MtelgtakQzVGtVNElKUHYwQVA2SnZVV2Jv?oc=5",
-      "pub_time": "2026-12-31T06:52:26+08:00",
-      "tags": [
-        "股利/資本"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "adb0d2ea7cf41ab0",
-      "label": "2330 台積電",
-      "title": "【即時新聞】台積電獲國家隊尾盤點火奇襲拉抬，帶動大盤狂飆301點！",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaDQwMmR0eWF3eFQ1S2VWYTN0dk9OX18tVkZjN1N2akl2NmU3U01aX2xWNGN5MlJaUmhfUjdIWmhuVG9lU19OVXRTWm55MmRhaUFOb0dsTjg1aW4ySElvWUZlTy02SDJfYTI2Y0tsczNWaGI3dzNJbk1ZZXZzQ1pWM0tMWUs1NGN3X0lZUU85bXM?oc=5",
-      "pub_time": "2026-12-31T06:49:43+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "e9fe742938f4a59a",
-      "label": "5388 中磊",
-      "title": "【即時新聞】中磊受惠北美網通訂單滿載急出貨，法人上修獲利調高目標價逾三成！",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRWlUX2FHWlZGLVkyYlcyRFdjVG1hcDAxTG01RnFEWTZob1NrRkZvZ1pkVmtGVmtmTldDYmJDNkRjaHg5ZzhvQW1oSkhDN2FCb3M4eTZ4Tnl3b2NWaVlQTWZsRWdVTTZieDNrSkdGVlAzakhybkY1Q3FIa2VGTE9aT1VYMExlcS1CMUhSQ3RRQ04?oc=5",
-      "pub_time": "2026-12-24T15:47:22+08:00",
-      "tags": [
-        "財報/營收",
-        "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "2083a3b0501a30a2",
-      "label": "2330 台積電",
-      "title": "台積電、SpaceX成轉型商機！　台中精機曝新興產業營收占6成",
-      "source": "ETtoday財經雲",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TR0ZwZUZlNURVWE41TXhDNmRMSk1SUV9vSU4wSGtJblRubG5PeVBhU0ZZZ3oxMDBYelZwZ2ZfWDAxbXYwOHhDaXFzVzdGWlloNXfSAVBBVV95cUxQbTMtMHh6TkxkbkdmTlNTcmREbFFtb3JDNTRHYm0xNjAxUDB1cUFqZTRXMHZCekd5VmNWNVZZbmtMOHE0SmNKRTZPUGV0Y0V1Qg?oc=5",
-      "pub_time": "2026-12-24T15:27:00+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "1042c52344cec701",
-      "label": "5388 中磊",
-      "title": "中磊逆勢盤中衝破百元大關！投顧目標價從106上修至120元！",
-      "source": "JUKSY 街星",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1pbDhJVjhGN216WFZsV1VNREc0Nm42SE5SYlhWLUdzRzJocWhVVk1aTE9kX2J0T3BobEFQNmpDRGVOZ2ZLTnJ2M2Zhc0s?oc=5",
-      "pub_time": "2026-12-24T15:17:28+08:00",
-      "tags": [
-        "評級/目標價"
       ],
       "impact": "",
       "summary": ""
