@@ -1,7 +1,85 @@
 {
-  "updated_at": "2026-12-31 08:54 CST",
-  "last_checked_at": "2026-12-31 08:54 CST",
+  "updated_at": "2026-12-31 09:57 CST",
+  "last_checked_at": "2026-12-31 09:57 CST",
   "alerts": [
+    {
+      "id": "c77d26f6335cdd42",
+      "label": "2330 台積電",
+      "title": "井友倫：芯片禁令、台積電赴美與台海局勢",
+      "source": "大紀元",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRZmV4T1JCRGp6b3R1bG9LRHRvaGM1SU5CZWVyRlE4UXFzbzFNcXBMTzlUNGFsRm50cUN4cDIxdWMtS2NPVE5KUmx0WXVMOWxuOEpTaG1DeVdzZnA3OGlJc1F30gFnQVVfeXFMUEFjMU1QcXVXLWg1TF81VEduTURQTkNmM21VU1hXcFpJeEdHY0R5ZEpGMDg2ZEx6V2daWFpBeEZKRWZJajh0VEh5eGlvZS10SndfR1A2Qnlicm5pZ1RlblJ5eEJpZ0RLcw?oc=5",
+      "pub_time": "2026-12-31T09:43:00+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "52c2a7fdbca0a49f",
+      "label": "總經／出口管制／關稅",
+      "title": "〈焦點股〉智邦美國出口管制警報解除 股價跳空大漲重返1800元",
+      "source": "鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54RVEwRS1FVEphN0RScXVuaWFyamNYUnlVSHFnbi1aM18yc29Zdm1KYS0weFYxMTlRVHNjalpfUXZiWDk5Z2tDUmE2aVFXY1U?oc=5",
+      "pub_time": "2026-12-31T09:37:40+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "eb28682cf5a45afb",
+      "label": "2330 台積電",
+      "title": "台股早盤跌逾300點 台積電守住5日、10日線 資安股持續掀漲停潮",
+      "source": "UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZNVdLVTBIWVJ2bGpuTWZNU2txUTRvWE1KbVE0V1RfMGNXdHZyVV8yYnpwSUFKbmpIWmkwVXd3WE45bkllanRuRkc3NTZkeXp40gFWQVVfeXFMTjIyc0U4SXN6aW44d3dweXFWU21PaEJBaDZEQ1pVbjZvM3RHYmJIQ1pWWEZKMGd5VFQ4ZkpJVWItLWFBcldqRDIyWmF3LVpvMk4yVFk4Rmc?oc=5",
+      "pub_time": "2026-12-31T09:20:03+08:00",
+      "tags": [
+        "重訊/異動"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "daa5ad6265aecc0d",
+      "label": "2330 台積電",
+      "title": "AI疑慮升溫！ 美股道瓊跌493點連3跌破5千點大關、台積電ADR續挫0.35%",
+      "source": "Newtalk新聞",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wSWpXYmU3R1JYOEVianl5akRia0xYd0tyMVVyQjFpWDBRNzVUUVJfTzZ0UjVVMS1pNVFjVFVoQ0ktaUVlbGtETzVoMjJ6OXpQRzNWOXdXbTlsazA?oc=5",
+      "pub_time": "2026-12-31T09:15:14+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "474bbdd0d5686f3c",
+      "label": "5388 中磊",
+      "title": "中磊11月EPS大幅成長，背後主要驅動因素是什麼？",
+      "source": "UDN",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WNlU3UWVINEhBQWVfUHNBa3drYm92cG5Cd0cwZ1hBZ3cyRVR2c3E1d0N3b2Z0bGR2a2d1TDhhcmJlMHZkZnpOSFpadFZDc0NBRDBGN1VrTHBPZHUydVQzbzdQUUE3VEs4UkxNbVhBeVpza1BpSEtydkpB?oc=5",
+      "pub_time": "2026-12-31T07:30:45+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "d5c39d12f516fcc2",
+      "label": "2330 台積電",
+      "title": "【即時新聞】封關備戰！台積電1月14日法說會即將登場，牽動供應鏈與台股4萬點大關",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOclFJSUd6czNzQlUxeEd0RTR6RHpEOW15R3BHTEh4a1RUb2NsMDF5NzZGX2pyMjlXMFRlQWhycGRDNk5tR29kelJkQTdBMjBucXhFcm96VXllQVMwQzV0TXlDWUdMYmRrblNTYmlhclpycHpzMk4zRm1LUXRBd3pMUW9sbXFFMFV2REc5UWFybXM?oc=5",
+      "pub_time": "2026-12-31T06:48:39+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "2bb9f2f13954ec5c",
       "label": "總經／出口管制／關稅",
@@ -573,84 +651,6 @@
       "pub_time": "2026-12-24T09:22:00+08:00",
       "tags": [
         "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "633305b5b4a64410",
-      "label": "2330 台積電",
-      "title": "全台股ETF明年登場！不配息成亮點、台積電仍占逾4成 網反問：幹嘛不買0050？",
-      "source": "UDN",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YRUZ3YUFTaXhDaTYxdHNwRXhha2tGWGYwVzdrRlNmczc2Q29TdXlWcWJtRkp5eVJNRmZvamo0MlFhRmxiZVNQSkUxNjJ2c3FiZTRB0gFYQVVfeXFMT0JmdVpzSXFFLUxVWHBoQXc1S25UUXB2d0ZGc2gtT25YWjJ6MmVKdnNlTGpEMmNHcl9ZZk1CRnM0OFp3aWRCazRMVUpBSDNZUGZlODZCakdHYQ?oc=5",
-      "pub_time": "2026-12-24T09:20:46+08:00",
-      "tags": [
-        "股利/資本"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "05960b2872def771",
-      "label": "2317 鴻海",
-      "title": "外資高盛GS看鴻海 (2317.TW)：全球領導者穩健度過產業週期；AI伺服器受惠於GPU與ASIC雙引擎；維持買進評等",
-      "source": "vocus.cc",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jUDJUUTlwdUFFVnZaMzlMOGhvLUZpazNUN045MDcxSTg5Y2taU2l6aFVyV2hHMFN2eXJNbXdyYkVDclVqOGZWd3ZtTHFLLUpKc0plNVBHLWhjbWQ0d0HSAWNBVV95cUxNR0ZfalJyY0tnSk4yOUUwb2YxQ3FRY2hoVmdoSnZTT2VLZUh6SnllX0NZanR0SXptRThBZllUR21hY1dFTGVfRnpTN01EMzdMSDlsOGJYdFVwTkdpXzlOU25jMjg?oc=5",
-      "pub_time": "2026-12-24T08:16:45+08:00",
-      "tags": [
-        "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "d893a2e935ef5e90",
-      "label": "總經／出口管制／關稅",
-      "title": "美國「史上最強」AI晶片出口管制法案在東南亞的三個「不可能」",
-      "source": "BBC",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pWnJDM05TUU9XazhsRjVPYjktUVlzLUxjSGNzMXBYU2xNZkFSak5NcHUxcjZkZnZqcUpvcHVhOWlBT0RLZXBQdTlaeWZHM196b0djc0hFdWJEQ005dkVVaElrS3VRYXPSAWxBVV95cUxPWWlYTnBFS3Q1NmtLdE91SlloaThxVjJRMWd4QlQ2eWJFSXhjd1RPcFZJVEFIVXpGY19DR2N4SmZQZ2UybzQ4TGhCenZXLWdiYmpuMkVXOHUxUmlaaVNJSXBibXJ1Mi1uMTJNVVE?oc=5",
-      "pub_time": "2026-12-24T08:22:35+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "05ab49d9adf12dd2",
-      "label": "2330 台積電",
-      "title": "美國晶片出口管制法案通過，對台積電的影響有多大？",
-      "source": "UDN",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZUR1Qzdhb2NVQnUyQ1RuMXZ3RFNlTXpDbXY0THFpM196Q0xHVzJWeF9qMFRZV25WbnM0LU56d2U3YnRfMVYwU2gteHFWMUxDMWpOMC1HazJHdk44RUdsNWFURFBoaEF3Y0tZWk5uNnBJa0F6VHlrSTVfd01iUHZETElFWWJyb0x3ek9waGtPb0tiXzBEbnlkbFRR?oc=5",
-      "pub_time": "2026-12-24T08:18:39+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "d8f0519a37834995",
-      "label": "2308 台達電",
-      "title": "美中貿易戰休半年＋川普打槍晶片管制法！台指期夜盤暴衝798點 台積電、聯發科、台達電、奇鋐、南亞科、國巨...誰錯殺誰該殺？老手總盤點",
-      "source": "旺得富理財網",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wWThsZWV1VjhTNlgydFowQTdIOUp0ZHVLWlFMVE1oV1RWZXBwR0JRclNJUnlNZDl4LVRxcWNzcWtlejZqM0pYaDgyS3lzUlM1dmgxWWN0eXpOaEd3MlhNNS04N0l1UEVEX2c?oc=5",
-      "pub_time": "2026-12-24T08:17:21+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "b2dab2d3a37e07ed",
-      "label": "2330 台積電",
-      "title": "台積電ADR週三收349.85美元，上漲2.76美元或0.8%，折合台幣每股約2,315.72元",
-      "source": "富聯網",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS3ZrNmJtZkxRQnREa012VE1pMkQ3N045cnpRU2dZVWFEemVTXzNzMnZJckRHNFBwN3FDb1h1UkpIQlBtLThUTkJQMXZZZ2RpVWVGbTlveXVxTW5mRDdDbUJwUElhVHg1NV85T28zTk9TaHRBRlNOTDJIRU9kUTNoYjNVVVVqajY4?oc=5",
-      "pub_time": "2026-12-24T08:15:00+08:00",
-      "tags": [
-        "股利/資本"
       ],
       "impact": "",
       "summary": ""
