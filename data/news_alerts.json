@@ -1,7 +1,20 @@
 {
-  "updated_at": "2026-12-31 22:51 CST",
-  "last_checked_at": "2026-12-31 22:51 CST",
+  "updated_at": "2026-12-31 23:46 CST",
+  "last_checked_at": "2026-12-31 23:46 CST",
   "alerts": [
+    {
+      "id": "9b61fa1c3409c3a0",
+      "label": "2330 台積電",
+      "title": "2330 台積電 - 揮別2026震盪，2027帶著韌性出發！祝大家獲利長紅！ - 股市爆料同學會",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1GVHdpNFhBOHRxTy1PSmpDQmd2Vk1VOGlkaGlYYk55bU5MMjQ4SmtHSTJjVEhLWWd1UDM0R19UcDNFZklGUklaaHNUR0VxdVZBZm42dGNkMmg?oc=5",
+      "pub_time": "2026-12-31T21:57:36+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "05dda3eea8bbc72a",
       "label": "2330 台積電",
@@ -640,19 +653,6 @@
       "pub_time": "2026-12-31T09:37:40+08:00",
       "tags": [
         "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "eb28682cf5a45afb",
-      "label": "2330 台積電",
-      "title": "台股早盤跌逾300點 台積電守住5日、10日線 資安股持續掀漲停潮",
-      "source": "UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZNVdLVTBIWVJ2bGpuTWZNU2txUTRvWE1KbVE0V1RfMGNXdHZyVV8yYnpwSUFKbmpIWmkwVXd3WE45bkllanRuRkc3NTZkeXp40gFWQVVfeXFMTjIyc0U4SXN6aW44d3dweXFWU21PaEJBaDZEQ1pVbjZvM3RHYmJIQ1pWWEZKMGd5VFQ4ZkpJVWItLWFBcldqRDIyWmF3LVpvMk4yVFk4Rmc?oc=5",
-      "pub_time": "2026-12-31T09:20:03+08:00",
-      "tags": [
-        "重訊/異動"
       ],
       "impact": "",
       "summary": ""
