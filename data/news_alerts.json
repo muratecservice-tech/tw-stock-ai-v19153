@@ -1,7 +1,47 @@
 {
-  "updated_at": "2026-12-31 12:54 CST",
-  "last_checked_at": "2026-12-31 12:54 CST",
+  "updated_at": "2026-12-31 13:52 CST",
+  "last_checked_at": "2026-12-31 13:52 CST",
   "alerts": [
+    {
+      "id": "546aace0edd8ef1f",
+      "label": "總經／出口管制／關稅",
+      "title": "林修民推動晶片出口管制修法，1月5日立法院舉行國安公聽會，四個立委辦公室協辦，力堵高階晶片走私中國的法律漏洞",
+      "source": "放言Fount Media",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtUG5RYllHQWEtVkdWbGh6dVZYc0VQTlEtLTZJTkh3UDdnOEY0MU9WTjhuU2pnOGs0aXRYU2hGSFFubGZnRml5YXRaQzdES1M1RGc?oc=5",
+      "pub_time": "2026-12-31T13:31:41+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "cd22b0604972ab33",
+      "label": "總經／出口管制／關稅",
+      "title": "中企遭控走私4億美元輝達晶片 轉售受管制B200獲利擴張AI業務",
+      "source": "蕃新聞",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oT2w3OHlRY1pLMWlWS2ZfYnBFY2ZDN1pxYjRiTkRoMEtKbi03b09za2hvNVVNajNjZTBhVXl2cG9aMms3bVZXaEVuNWFKNnBheEE?oc=5",
+      "pub_time": "2026-12-31T13:21:40+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "ce7bb890c004edd3",
+      "label": "2330 台積電",
+      "title": "焦點股／大摩看好台積電明年營收年增38%、目標價3088元封關日卻熄火回檔| 產經",
+      "source": "非凡新聞台",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9McTBVNExJYVJqQkNkOE5hMm1CSVpGV0U0Y0tFQXJycW9vQ2tpejdlaFlIVXA3MWhTeVphOHpJcnloNkJDbWt0ZU5xZVVjbWhpRldSQmlKOVU3X3MzX2RpdQ?oc=5",
+      "pub_time": "2026-12-31T11:21:21+08:00",
+      "tags": [
+        "財報/營收",
+        "評級/目標價"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "5343a5b7bd9ef00a",
       "label": "2330 台積電",
@@ -612,47 +652,6 @@
       "pub_time": "2026-12-24T07:45:30+08:00",
       "tags": [
         "股利/資本"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "59b2fd88a38af5f7",
-      "label": "2330 台積電",
-      "title": "台積電ADR只漲0.8%，溢價怎麼從7%跳到12%？",
-      "source": "玩股網",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwWnU1NEp3c1VuWU10NFNKcWtSbHI4MFlpNnJTY3E0N3FOVkw3UUllb1NOYmZyZk83bmM0eFNNWm9ZbUtHZmtIMTJPNi04LXZvc18wNw?oc=5",
-      "pub_time": "2026-12-24T07:40:56+08:00",
-      "tags": [
-        "股利/資本"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "628eeaf07ad1b3de",
-      "label": "5388 中磊",
-      "title": "網通雙雄驚天反差！中磊連拉3根漲停、智邦市值蒸發18.75％ 投顧揭AWS、1.6T、光交換機3大救援王牌 EPS目標價全說了",
-      "source": "旺得富理財網",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yTXpQdGk4X01KSHp2dGJmQ3RfQ0Z4SmNQOXllaUVtLWVaZ3JzRmd5RXdXQjRERGg2eVRWNzJoZGM0RUFQQy0xZ2RhT1JoNkF3NFNZODktS2ZMUTBxYkVnb3U5R2w5dlExZnc?oc=5",
-      "pub_time": "2026-12-24T11:43:20+08:00",
-      "tags": [
-        "財報/營收",
-        "重訊/異動",
-        "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "1582c22ac7ec4ef9",
-      "label": "2317 鴻海",
-      "title": "鴻海、廣達、緯創、技嘉…它為何被降評還砍股價？外資獨鍾「這檔」喊到4字頭，最新目標價一次看",
-      "source": "今周刊",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM0xueTI5aFFBNUgzLWIzQzBxQ1pPaDRscTZQRVpsdjZpc1E0MklGejYwNk0tZVFSSTEyMVc5X01yT0xoNllfeHNEMW5kTFZkQlA2bUVmR0xXS3lqVThJX1doX3JNT3ZZM2Q5cC1XOGVsU1pYY0RvOTdWRHVDUHFPag?oc=5",
-      "pub_time": "2026-12-24T11:37:00+08:00",
-      "tags": [
-        "評級/目標價"
       ],
       "impact": "",
       "summary": ""
