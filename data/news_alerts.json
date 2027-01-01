@@ -1,7 +1,20 @@
 {
-  "updated_at": "2027-01-01 15:08 CST",
-  "last_checked_at": "2027-01-01 15:08 CST",
+  "updated_at": "2027-01-01 16:50 CST",
+  "last_checked_at": "2027-01-01 16:50 CST",
   "alerts": [
+    {
+      "id": "2e887ffffaedac47",
+      "label": "2330 台積電",
+      "title": "2330 台積電 - 七年台股上漲26,838點、2026年股民平均獲利222萬 - 股市爆料同學會",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9CNndCdlpWY3pMeXcyREpaN0liWUVKNUpDckw4M1JIR3hRNjlHY0RmWmUteElDTmlxYXZMaHRTcEotaFItX2FJeTE3NHJMYVlta0syN0Y0Z3c?oc=5",
+      "pub_time": "2027-01-01T15:37:19+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "ea27d52d64b76cde",
       "label": "2330 台積電",
@@ -636,19 +649,6 @@
       "pub_time": "2026-12-31T15:37:33+08:00",
       "tags": [
         "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "8a25135e34e15ebe",
-      "label": "2308 台達電",
-      "title": "台達電發布重訊 92歲創辦人鄭崇華辭世、30萬創業傳奇成絕響",
-      "source": "Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQTzRfb0pMUFJadWZNLUhVZG5LTlZIN3R0TWs5VUdTV3RvUWNmZWdYc3ZINUNxWDBSbzJxUWxKdEJYNHptNmwzTkc5d0ZjZmJWQzFWLTBuSmRlS0E3WmwxYmtSaWFuc2J4SzVRY2VBb1JUaTJUNlZ1ZzVFMzNOSTZ5NHdFQ1ppZ2FraGpxWjFtQnVaTlJjZ0tRTkRzWFpJclE0VVRWTHEwLURHT2JBZ3c0V01qcV9aekgxSUh5ckItRmFtb1BUdnlyMkRVc2lCUXFsR2Nxb0hFYWh6MFNoQzRyeW9hdk1USHJlV0Z4SXRteEtZQVIzOS1mNWtpdG1VRGRxUUd6LTBFd0lXaHZYbTlRY1praHNkeWJUWnN0U1VzTkhFV2FmSmNUSGJSMUw2WmJUdGo1bGw5bm44TVlnTHFLX3JvLXo3WVYzZU5NMnRCTWJXZWpfSEpEUkZENTY3VzVBNzdhanpGY25vWWY5Q1dqWHg4OGc2djhyYlBn?oc=5",
-      "pub_time": "2026-12-31T15:08:40+08:00",
-      "tags": [
-        "重訊/異動"
       ],
       "impact": "",
       "summary": ""
