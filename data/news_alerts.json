@@ -1,7 +1,72 @@
 {
-  "updated_at": "2027-01-01 10:03 CST",
-  "last_checked_at": "2027-01-01 10:03 CST",
+  "updated_at": "2027-01-01 10:53 CST",
+  "last_checked_at": "2027-01-01 10:53 CST",
   "alerts": [
+    {
+      "id": "8cff3e6d5b75e518",
+      "label": "2330 台積電",
+      "title": "台積電法說會1/14登場　聚焦營運展望與資本支出",
+      "source": "經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaGUtaVFCZXVwZjJfay11UExneHJ2WWdwT0Z0OC1zWURHQUpMVWhDRUkyMWJ6b3duVUdRbU1fekRaMXp6Rml0eTZSdUp3Z1hxbE13ZmRNdHFuT0JKN3Y1cUdxZ252amk1aHVWYzhuaFkxZHlibDNXWTM1TnF5U3N4edIBX0FVX3lxTFBPSkd5ZlhNUGl1YVk0UzV3V0xrWndOV2thR1U0NFp4aU9wOEx1OFBHT3JNc2s3akhSU05IS2J0NXNwSllrb2JoZnJCaXpYcUg0SlpxNDhPNnlyQ0d5ZGpB?oc=5",
+      "pub_time": "2027-01-01T10:45:28+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "f18208ab96bdadfc",
+      "label": "2330 台積電",
+      "title": "台積電傳漲先進製程，輝達毛利率指引會先鬆動嗎？-林彥廷看盤室",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcFAxOXZEWHVPVHpSaG9BaU5CaW9tTFBvX1ZmZFBGZ0xtLUlkaEViemtGUGNHMm1GUHBmSndlbWcwNG5OcVROMXNjaUF2R0F4T2o4cjR5ZHl5d2NkT05xWnBVU0gzZWtaVGVPWWx5QW14SC1BdnM0b043WktXUWdjVlRnQQ?oc=5",
+      "pub_time": "2027-01-01T10:43:14+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "b3015ef4d555cdb2",
+      "label": "2330 台積電",
+      "title": "【即時新聞】台積電最新營收飆63%，外資反手賣超3千張還能追？",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPelMzU2U3U0lMX1VyeUVPZV8xM21pQklkYUpBV3FzbnBPTkdKQVhxUzZpd2ZuOV9FN2xPZGJwaGI3ZkFrVkpNSjlqdUhucTVyaksySUR6NHZXVzR2YWgxcDVfX2pJaHA5b1NpeWJSVWQ2YW41bnlKQndlZmFfZk05UTZiRWhXbDFieEFpbjNRWHM?oc=5",
+      "pub_time": "2027-01-01T10:24:54+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "a7cf194f71e913a1",
+      "label": "總經／出口管制／關稅",
+      "title": "廚餘養豬禁令今上路 農業部連假突擊稽查57處高風險養豬場",
+      "source": "商傳媒 - SUN MEDIA",
+      "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQdW81OFliekhtR041c2c1UDljTGoyV2J5N3BvcG4wUkl4c28wbHUwSFA4TGVGVksxWVpRMk5iankyeVhVa1dwcElyRE1MWHZpbktwTWh6alQ2RDlmeDBTLXhYZDhtY2duM2JRalVza09Damk2anR2dWczVGtkeG9hWXoxNk5Ia1RLRXU1VVptR0c0VjRyQUppOFFHZnA4VGlocHJhdGs5ZDJycloxVkxLUjV1ZUcwNVhENjJZd0RzVG5JWjR1aTZ6bXJfbEdfWnJEa3dQaTNRc1FmaEYzb3RaRlNGeVlFT3kzc3RuMTJRMGdTeEk5c3hNb1FmUW9SUWZvendoUWpSOU0xZ2lMWl9weGItZVkzVjQzVHh5MzZrMWpTTzVJZ3g4aW51UmJlWXV5NzVJUS1OVFN5UGZkZklUUEhLTDJCNHYxUmFNSXY2MVdxUzZ2UUkxUUttY3pxS2NHVWZkdm93TmktOVlMUGJTVnVEcXpMT1haUjdBOHROT1N6ay1BNUlwQUpLMHdST0E2MEVZMGNZOElFY1FPYlk4M0JmQQ?oc=5",
+      "pub_time": "2027-01-01T10:04:31+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "3d6e8481e477a200",
+      "label": "2317 鴻海",
+      "title": "鴻海法說會重點是什麼- 股市爆料同學會",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJVWpzcUl1TEVwcUZsYUdKSWgwWldCVzc0UnhJQUJjbmgyd1VxckhCem8xS0djZW9Za09LbjdMNVBPZmF0dVBzOVJOa0JPSkRZaWcxa01vVk8zc1A2MnJtSW5fQkJ5WWZjUTR6VkxBSTdhLWNsc3dlU1FoUQ?oc=5",
+      "pub_time": "2027-01-01T06:53:56+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "106f76ff39c05a4e",
       "label": "2330 台積電",
@@ -586,72 +651,6 @@
       "tags": [
         "財報/營收",
         "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "5343a5b7bd9ef00a",
-      "label": "2330 台積電",
-      "title": "台積電（2330）法說前瞻｜大摩目標價 3,088 元與樂觀價 3,720 元差在哪？",
-      "source": "口袋證券",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HcnhrZWhPLUZZV2x5R01tYzRWQkJKNU9vTDB3S3NGbTRKSTh6UWJHdHo1cmJhODlKSTdZT0JFZXg3cjU5bTNSdGx2MzdxMXU0MHNXenlQNnFjUENSSy1IS1g1Y25XUQ?oc=5",
-      "pub_time": "2026-12-31T12:14:45+08:00",
-      "tags": [
-        "財報/營收",
-        "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "22522bb01e25a127",
-      "label": "2317 鴻海",
-      "title": "鴻海、緯創美國AI投資案過關 NVIDIA獲准在台增資15億",
-      "source": "DIGITIMES",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CMkhDYnk2Y0FzckdnbkI1bGlJUEtLelBWS09TVm1WVTlmdVlhVkJGT1Zwc21wRE5ILUNvZmN1ZXJjOERFSlhTTTVRZXVmcW9ZcFdrUjdTNG5FUnZvaGxaNjMyTWZDcVZOSXY0?oc=5",
-      "pub_time": "2026-12-31T11:47:00+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "da9462d79cc0bf0d",
-      "label": "2330 台積電",
-      "title": "台積電盤中漲0.7%貢獻大盤118點撐住台股，大摩重申目標價3088元、維持加碼評等！",
-      "source": "JUKSY 街星",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1yZ0hvOXllNGhQeEVvOFNvQzczLTRfT1lKRWYwOWZWc25TMmZnck9nbkdZRkR3cEEtaDhXYVBRTWlFNHRjZ0JEcE5XX18?oc=5",
-      "pub_time": "2026-12-31T11:22:12+08:00",
-      "tags": [
-        "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "bfdc2dd85782c9a4",
-      "label": "2454 聯發科",
-      "title": "台股封關力守年漲萬點 聯發科較去年狂飆161%、半導體三雄迎財報考驗",
-      "source": "經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DSDhiM3VGOXVDcmZ6cnZJZEF6MFVIUlJrUjd3RnRMVHJtRzAtTUhGYUhqeXhhMHN5TEljbzdBcEpjVUM5MURfcWZhUnJaekFfX2RGZkY5T1RxQdIBX0FVX3lxTE9Oa0dQQTcxcGFYNmJIYTJ5X2dJbVNkUDVtZ0lqMmJxbjB5dzhOTWl1dllIakROU3FXMnhteGtRNFRzRURUa0pkWTRzZlZ4bUt0VGNYSGdYMXQ4S09nNnh3?oc=5",
-      "pub_time": "2026-12-31T11:10:56+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "5aa00c9e78bb0522",
-      "label": "總經／出口管制／關稅",
-      "title": "輝達獲准增資台灣子公司15億元 北士科海外總部投資拚破400億",
-      "source": "品傳媒",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QdjQyUVZqUkpXbmNBQlZwUS1wVlotLWVDS0g0NUdYOC10UFBwMjFhS1lrckhCVVhjX1BrcDBNaXFLVm1kUS16UlY3cFJ3VkU?oc=5",
-      "pub_time": "2026-12-31T11:03:01+08:00",
-      "tags": [
-        "重訊/異動"
       ],
       "impact": "",
       "summary": ""
