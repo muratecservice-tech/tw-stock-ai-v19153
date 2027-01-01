@@ -1,7 +1,46 @@
 {
-  "updated_at": "2027-01-01 16:50 CST",
-  "last_checked_at": "2027-01-01 16:50 CST",
+  "updated_at": "2027-01-01 17:48 CST",
+  "last_checked_at": "2027-01-01 17:48 CST",
   "alerts": [
+    {
+      "id": "1acead94f3d45cc0",
+      "label": "2330 台積電",
+      "title": "台積電稱霸晶圓代工市場！研調估2026年Q4全球每增10美元營收 就有9美元進帳台積電",
+      "source": "鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SNW9vRFlDYXoxWUJYZlc2S05SeGhIekZ2SG50MmVmT05QR1NtaF9RekNJdVYtcXlpdk91U1VFckdpdXVjVVNfTjhEVVo5LTQ?oc=5",
+      "pub_time": "2027-01-01T16:50:14+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "b68fa80d4462eed3",
+      "label": "2330 台積電",
+      "title": "台積電法說會 1/14 怎麼看？一張筆記表，抓住會前、會中、會後重點",
+      "source": "vocus",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80dmM5TW1oRlpqVGtVeEVSY3VucEFfYUJSc2JUdUh6aTR6eEZ3V2ZFNzdIZzR3b1RwTF9XSVpvZWtQSnhHX2hiaUpvaEY5MjBwMUtjM2tYbVpRY0w4QlHSAWNBVV95cUxNZnhiTFJsd2FDRWROb0gwSzlNRVZnb19JN2puUXliaUFxUmhxQlNrUWM1c05QcXlpMVZUVTg4SFlyX2FVQTd2RVBqdVgzVUV0TkctVXVaOGhzdGUwSTFmRlZ3TzQ?oc=5",
+      "pub_time": "2027-01-01T16:34:18+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "14d5fbecd03a810f",
+      "label": "2330 台積電",
+      "title": "2027 年 1 月財經行事曆：台積電法說會、CES、12 月營收、CPI、FOMC",
+      "source": "vocus",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZb0hLN05vSnNVdWFGOHp1dEV3Q3dvcjE0WmZhVDBxRmQ0em1SLXdxQUczWlBpRzdtWHJKemh1Z05oNjhIdFFDbU5Uazd0aFd5dTljR3QzQVJaclphOVHSAWNBVV95cUxPc1poUndnWDlKX1oxV2IyaFBIcnFXNE00bVFfV0txdDNQNmhBVktUMXpqV3kwbUdqbmJ1dXZvUENFeXNRcnVfdV81XzNQQnMzekdud29aa29RcGtmOVhfUWdkUU0?oc=5",
+      "pub_time": "2027-01-01T16:32:46+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "2e887ffffaedac47",
       "label": "2330 台積電",
@@ -610,45 +649,6 @@
       "pub_time": "2026-12-31T16:30:03+08:00",
       "tags": [
         "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "8c7ac571278a05b5",
-      "label": "2330 台積電",
-      "title": "看好台積電營收續揚！ 陳重銘揭「3大利多」：有望年增38%",
-      "source": "Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOeXVIMk9UWjJ3cjJVQkhtMl9uQVhQWjNScC04UTNCUjdqOFZoOXg2cUp2SmZkMk5QQ3NnVVI0MDFMd0d6VUpBMWFlajVaTGF1SG5Qbk5mb1BHYXZaUWh4X3lhcFZHWFJnQ1ZnLUhuWm8zYy14MHBlZGF4TXF1cTJCaVA3SVdlR1hCV1NpdXNGa0VfSTZvWkJDODdxV0xwMDZVcWF1dmJFN1N3REc4RU8xSUJlbzRpR0RFRjZzMkhFN05INk55Y3pYUGJhRjNpZ2tNc2hVMGVPWDFudU5qdExxbUYxZjdMMGZ4aXhRWUN1VmVrV0RkWXJCRUtMMGJGaGdnZVVDVHNpQzA1Umxpak9NN2ZmZUsyZzQ2ekhzaHd3TzJRNDlLWHM1bTN4T2ZwQVpPN2lxRFNpbnY0SlZQT3JuX0tINXMzVXBQSXl4MHBzLXROUlU?oc=5",
-      "pub_time": "2026-12-31T16:29:00+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "1ed516cdae8a8f18",
-      "label": "2308 台達電",
-      "title": "【即時新聞】台達電受大盤跌勢拖累早盤小跌約0.5%，後續營收動能成關注焦點",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQak9qWU1oeTBwY3RqbEpuMXpBLUlBc25SUEc3dFJmd3BnR3l2LWxDVXcyaWs1MnpNdnpCTXA2Mnk1clF5TWNhOHdNTFZTN0FLVmlRWGpWQ092RWVwVmVCRUxPNkQ1WXlrNmVTQVJXdlhqM3RCWFZMN3NVN0VkLU83eHdLZW5KcF9BVzU4c1BWWVU?oc=5",
-      "pub_time": "2026-12-31T15:44:26+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "28e1813cae4bd230",
-      "label": "總經／出口管制／關稅",
-      "title": "美禁令破防？深圳驚現輝達「旗艦顯卡RTX 5090」疑南韓流出",
-      "source": "Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQOXF6ZkkxaV9YTVg2S2FUbkNEYnY0MHJ6OHVEakZ6ZWg2MDhNaU5MeDdhNWV1NTBQb2hQd3FraWsxOEtSa1lKaTNEWWFlcjlMT1hPSHZKbUVrcGx3b1JMOXRMZDJxSEM0SWpYWTRlM3c3QUhCOHpmeUpER3MyNEpYQXlYMjg1Vk80WGhBaTM3bjc3d1RfdUJsV3JCcFRFOHVlSmlaa2N3TmVhWllXZzRLUUFQNFl3YTJYdERhZmpSYmRBZTN6ZFRPSmFhbHpaRUtUY3pFdmRHc0daeGZ4MkItQVk2aDZYWlRKcVNNUTdfWUZPRnBFaGgzYzJYcW9XOG1zNUlXOE5vYk5lQmFIUVY4RW5iVEJObVBCdFlJX3YtdU9oWFVlNWtGdjNKelNvcjVLNHJsRk9Bc1RSSmV4UHdHNDdxQU5GRlE1aWx3Y2xxdmJtZw?oc=5",
-      "pub_time": "2026-12-31T15:37:33+08:00",
-      "tags": [
-        "關稅/監管"
       ],
       "impact": "",
       "summary": ""
