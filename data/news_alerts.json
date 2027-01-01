@@ -1,7 +1,72 @@
 {
-  "updated_at": "2027-01-01 11:54 CST",
-  "last_checked_at": "2027-01-01 11:54 CST",
+  "updated_at": "2027-01-01 12:58 CST",
+  "last_checked_at": "2027-01-01 12:58 CST",
   "alerts": [
+    {
+      "id": "09ed2295e08f8b49",
+      "label": "2330 台積電",
+      "title": "半導體出口管制將上路，台積電與聯發科先看會議紀要-林彥廷看盤室",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcVFUa2pyUmRmbVVjUk1EZEV1RHFoLUw5OThsemNEbVB5OVMwVW5MQWdGQWlUcEh2S19NaUFzc1F4Y25Mbno1bjVOOVhoZGdFY3Nfa3FJdE0wOVlvWVpralMtWXRSUmg4aFBZVnVnVG9zQ2EwWklzbkRqXzAwNHY3ZW84Zw?oc=5",
+      "pub_time": "2027-01-01T12:03:15+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "216537fcbcec55f7",
+      "label": "總經／出口管制／關稅",
+      "title": "輝達只租不賣擋得住走私嗎？從最嚴出口管制看全球算力版圖重組",
+      "source": "Rti 中央廣播電臺",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KMmczYkxSWHBSVnJVM21Pc2w2UnZKUW1ZR2JvSTZNOTI3dlR0VjViSnNOSEFFSEhiTi1ha3FnWGNLYXphcDhidzRVYzNsakR2Wmc1UGJpVnBqcWhxVmdUcg?oc=5",
+      "pub_time": "2027-01-01T12:00:00+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "96e4e246f3135336",
+      "label": "總經／出口管制／關稅",
+      "title": "美晶片出口管制法案生效在即 中國半導體產業界如何因應？",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15M09QV2ZwQTRjQkJNd291eW5FQjdhYkQtUXMwMUpNSGswb1BlRl9IWS1ocnhsRHFtUHNCWE9hMG0wWWhiMnd4YXlPLUNLRS1tU1gtYlNIbktpbXlUMVVTMi15OGQ?oc=5",
+      "pub_time": "2027-01-01T11:54:25+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "4f504955ae0162d5",
+      "label": "2317 鴻海",
+      "title": "鴻海前十一個月營收突破10兆元，這波成長動能主要來自哪些業務？",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WazFVVXZiTDBJSlpITGRURDdGNGRLQnVJQzBaNmNOOVdvX1dQd2tDTEdNVUdWT3ByLWRwbEpyT3FQS3ZkSkVUSzV1a0c2X2ZBUnMwTmFnUVFIeTBncUxUZlRyeU1nV0gxQzVWa213ZnlJbGFBRkdxUy1WOA?oc=5",
+      "pub_time": "2027-01-01T10:02:57+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "9e3aa017497da86d",
+      "label": "2330 台積電",
+      "title": "《台股ADR》31日台股ADR：台積電收盤價為339.09美元，跌0.67%",
+      "source": "富聯網",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOTNIUDRRXzhwNEQ5NjVIUzlrS2hQLVFmUDc1endGcHY0aDBRdGt6Ym9SdWoxVjhMY2lrQ2wzWVg0S014d1hjTVU3RHRMVUZpbUtIdktpanJ1T0hWc0ZnU3BWMDNCaXdGT2VocFJvS2RRdkJGenh1VkUyNnk4eTRYVDJKSTIxUmMz?oc=5",
+      "pub_time": "2027-01-01T09:04:00+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "50d5e874b08b25a7",
       "label": "2330 台積電",
@@ -582,72 +647,6 @@
       "source": "FTNN 新聞網",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PeUNBOTRmWXJoQ3hDZDk2TmtVTXNOOTN2QUUzdVEwbzJHVWdoOVYwem44eG45bS1IbGp4NjVicXM4R3lVU2ZfZ0pUaw?oc=5",
       "pub_time": "2026-12-31T15:00:00+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "264571a98c112536",
-      "label": "2308 台達電",
-      "title": "台達電突發重訊！創辦人暨榮譽董座鄭崇華過世 享耆壽92歲",
-      "source": "Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxObi1DOVZvMk12WkN4V2pkemVDSXhDRkNvZHRWTjNiOVFOdlNPTVp4dGhfZ0hQR2hxZGIyUmNyQlMtUGl3WXRET2RVcWZVYmh5cUNkMFE1UWdORkVMTVVRNFd4eU1CeE1JUWg4N3NiclNPRGl5WkNDYVY1X2RRbjZsODM0RzNncmhHdHAyYVM0OEVMR2U1aGczdVdtT2ZHZVAwQjNXODBMTEFxd0hINjJXWC1VVUVWY1FCNnp0T3g0eG00UFlJVHpmTUg1Q3lIMHhDUjRVcjBqN19ndURFTjVYbGUxclNSYy0zUUVEejFvemdBNVl2Q2NpTE5fdEhSSUUzQ1UyQ2JTN3BOSVZ6dDFMcXRrOHZGS0huWlROSnBUUElZaGhrNFhwQmk1VG84TFNXelBBVVh4TGxLalRpZzVOMi05cm9rWmVKVU0tRzBaZmZiZ0dDeWpEOG43UFVfRF9tRXVPSmo5VzFwNU5lYUlKb0RlYmp2Qi10?oc=5",
-      "pub_time": "2026-12-31T14:55:32+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "9a80ed5e311cad63",
-      "label": "2308 台達電",
-      "title": "新／台達電創辦人鄭崇華逝世 公司發布重訊",
-      "source": "東森新聞",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OeEZnVktfUmZaYXpkcDJ4UXFwY1QxaVNKQ3ZreWVRVnNWeGduYTR3bmFUdWZva2JYY3R6dE1mdGpfQUVHN1NaS25HTTlqUWJNcDl5ZFBYSQ?oc=5",
-      "pub_time": "2026-12-31T14:26:00+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "fc5a09205dc658af",
-      "label": "總經／出口管制／關稅",
-      "title": "美方認了誤列！智邦出口管制危機解除 滿血復活重返1800大關收漲停",
-      "source": "鏡週刊Mirror Media",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyT3dGMHVVTmNMSnYxdTdyMFZOWmtBRjZHZ2daa3VUU1J6dnNoTmw1ZjA2SkVWZ1ZVTGpiVTZndGs1eEVyb2FvaU8tczJ2OHdTUFJ3Q2toM1VSemM?oc=5",
-      "pub_time": "2026-12-31T14:11:00+08:00",
-      "tags": [
-        "關稅/監管",
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "73b6b688ce7acb6f",
-      "label": "2330 台積電",
-      "title": "反制美晶片禁令不只靠稀土？中國學者揭4招 台積電遭點名",
-      "source": "Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOOE5LOU5PQnZicGpwbW11Z2IyZjJ5R25tT1VfOV8tUkZiRy1JcHRsMnNBMFhIbjlBSVlSUTNiT1FVdjNWMEhwdnBYVkJlZUFpS2RxVUU1Vy15N1B6cXVsN05xVUF2WVE2emFHT3pZbzBrSDVySGdKSG1xbEUyNXUxdUFMVnVWQUpTTnN5T3BzSkdwWUpVZXdjZWtrcldPZVFjZWxWVzJvNEhySFhJQVV3SGxSemVqWmliVnpvcmluNjlXSmJFR0g5Ykp4VkpZSkF2NTQ3UXFWOHk3WUVwdEhhamRFV0FlY1huSC1SRnN5em1hZkZnVllSUjd4SkJtM214M2wwVzhIZkVRNUlBNWVvTEhoaEZBdlJCcDhnQ1BqMkptUkkzdWpma0tOdGtQN2NnbzVBYmhWX0JGakNWM3VmRXZhMzVTalUwdjl1RXV0R1B2NmhxZ25VeXFUZUNnM3pGQndid21nQ1dYSVlVNDdkUm9vRy1GTTA?oc=5",
-      "pub_time": "2026-12-31T14:08:00+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "30875ce217c88b4d",
-      "label": "2317 鴻海",
-      "title": "3050 鈺德 - 叫ai試算光來自於鴻海租金收入貢獻eps一年約0.39元 大... - 股市爆料同學會",
-      "source": "CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rdUZIblpja2NmVTZvNmo4ZlZsb1EtNU1QOG0zMGNVNzV0ekRyckU0LVI2bkFBMnRyc2dYU0FDNnY3N29nVk14c2F2Tk1nc2RURTBmUkpGQU8?oc=5",
-      "pub_time": "2026-12-31T13:08:18+08:00",
       "tags": [
         "財報/營收"
       ],
