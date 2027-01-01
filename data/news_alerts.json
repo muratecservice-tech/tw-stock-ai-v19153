@@ -1,7 +1,85 @@
 {
-  "updated_at": "2026-12-31 23:46 CST",
-  "last_checked_at": "2026-12-31 23:46 CST",
+  "updated_at": "2027-01-01 08:58 CST",
+  "last_checked_at": "2027-01-01 08:58 CST",
   "alerts": [
+    {
+      "id": "53cf64f9ddd02713",
+      "label": "2330 台積電",
+      "title": "1分鐘讀財經》台積電法說倒數！魏哲家直球對決4大考題13檔供應鏈點火- 要聞",
+      "source": "中時新聞網",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJdExaU0RmZE1TeEx3S2tuME1vUmQ3MVdQMElwZVpkQ3kxMXVRT2Vjcm1ieUFCWi1ab0d0eVhCc200c2p5Z2ZfVUhLUDlQTWJDT3ZHTkppWmZPejBBWXp1cDU0THRyM0pWUkpJeTNR?oc=5",
+      "pub_time": "2027-01-01T08:35:59+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "1d03eff81a1282f3",
+      "label": "總經／出口管制／關稅",
+      "title": "川普揚言對加拿大汽車加徵50%關稅 美加連假緊急協商防關稅戰",
+      "source": "品傳媒",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFZ3Q0NDNZT2FnTndrOVZUOEhtOUQ2aUg0czNFblo4eGFvZ0FzOWc2MFhHeUxva1BHT01Xc3NHVVRuTndSYllHQk9ULW9YczQ?oc=5",
+      "pub_time": "2027-01-01T07:10:22+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "cb271a7321df2693",
+      "label": "總經／出口管制／關稅",
+      "title": "【美股盤勢】關稅炸銅價，科技股殺尾盤，美股連四跌（2027.01.01）",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcU8yX2x2NnllOFM3RGlWRW5rM09tZlN4bTh2WmZUUkItVEhBSEU2bDFHZTdRNGJUYzBfNEdmaFp1Y2VjQXFTbnFsRVRVWHdkYllZdV9ZZEpkMmpEQmI2VkxKSHJfeG5jaWlTVmhOYkNoektwelo5c1FVYWVMdjVfNUtVTDJoaFItMVpLLWp3?oc=5",
+      "pub_time": "2027-01-01T07:02:34+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "9d123fe8ea09a94b",
+      "label": "總經／出口管制／關稅",
+      "title": "美對加拿大加徵汽車關稅至35% 兩國貿易戰再升級",
+      "source": "民視財經網",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGTGF0aGhmc2JKSTEtcVhUZFpxaGpRaHRQZUhLUzh5ekUwemV5MzlHN2JQSmJGZGNkejJpMUtDYTd1SDFxSV9qTlpkd0l3cTR5Wl9kMkJPNno0WWYtZDJVRlZnUHBIQQ?oc=5",
+      "pub_time": "2027-01-01T06:57:42+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "1255d69bbffa5389",
+      "label": "總經／出口管制／關稅",
+      "title": "白宮加強限制汽車進口 對加拿大客車與零件課35%關稅",
+      "source": "民視財經網",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvMktidmkyR1dFSzZQNlhIWlRGcUhqYjF2ZFBtMVlKZ25Qb3hUdFVLeFZ5ekszOUd3NEFlZ0JQVF8tNmxMZG9jV3RUZ1k2RjlGX3BkT19uMVo0b1dHQTBMekJydHFsdw?oc=5",
+      "pub_time": "2027-01-01T06:42:40+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "87184c53cdb29cf3",
+      "label": "2330 台積電",
+      "title": "2027台股新局2／大摩喊台積電3,088元！兆豐投顧老董嫌保守 2大獲利底氣曝光",
+      "source": "鏡新聞",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jY2x3UFRXSUJsejE0dERYT2htUlFObFpLQUhnWS03R0ItQkJoYUtKNDliZ2F3aHZybmRQWlh1UGNIZ0NyVUVzTkp1OUhHVlBnQ1liOE40b2c1bV9lQnhsd0dR?oc=5",
+      "pub_time": "2027-01-01T06:40:00+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "9b61fa1c3409c3a0",
       "label": "2330 台積電",
@@ -573,84 +651,6 @@
       "source": "UDN",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvMmYxRnZVSExiVXE3SEYyTWVWX2lnd2ZfQVUtS0J0TUo0VGluS0FNMGxyekpCMkd2WDBWeTRFYWF2djYwNWpkejloR1lRdFRO0gFWQVVfeXFMUFdyNWxqTU1CU05HTU53MHRpQ0FPaVppVlBCUzVua3h4MS13Q0Y2WEk5LXVrUjl5REh3SDdZcEYwTzZiZVpyYld2WnRDeWdFLU43bXVyRFE?oc=5",
       "pub_time": "2026-12-31T10:26:05+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "4551c3dae100bac6",
-      "label": "2330 台積電",
-      "title": "台積電「神山」穩台股！美系外資喊3088元　1／14法說市場期待",
-      "source": "ETtoday財經雲",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92R3dhNnhNWG5xSU5EVmpSUnRUbGtVT1lXWTcteFhjSWtaWEx6RkU1Ykk5aEw5T2hpUzlVYjN6dDFVdkRMeTZhaHBUZ0FYdXlIQ3fSAVBBVV95cUxPeHdRWjNMV0Q1YXZZeHlFZGNwQTNGZkZUVTdPd2ZSRDZ0dElqOW5hay1hNGtaM2pKbmczY3hCQ3VjN3ZEb3BFeG94TGN2YTA4WQ?oc=5",
-      "pub_time": "2026-12-31T10:17:00+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "fd3772dbd0e9655c",
-      "label": "2382 廣達",
-      "title": "2382 廣達- 📝 AI 伺服器新舊機櫃交替，目標價給到350 元 - 股市爆料同學會",
-      "source": "CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80clVZQU5nTVBROG9Ga3ptY0w4RkdTX0pmRUNlZG4xaXpnRkd4ZlUwSkRsbTR2THVnUnVvOFpNUmc0MUFSX3FDblBVaFlwS1pBclppSlpaRHc?oc=5",
-      "pub_time": "2026-12-31T09:05:52+08:00",
-      "tags": [
-        "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "3b74d265417aaea6",
-      "label": "2330 台積電",
-      "title": "【即時新聞】台積電獲大摩喊出3088元目標價，預期明年資本支出達850億美元！",
-      "source": "CMoney投資網誌",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS3I0R3ZsTnhFSEZWZmNHbHJTemRRUkNheG9GZ0UyT01yVEdiaXJGVWJIUVFfSTVqZWJCb25RZ25rd1djQ21Hamc2clEyb0twZjRlQklJOUV2enMxXzRZOFJ3MUpOYkJmSmlmeEdldUdIZjZrazdnUngtM1VGOVBYNFdiTDNPZW55c055MXJoSks?oc=5",
-      "pub_time": "2026-12-31T06:47:13+08:00",
-      "tags": [
-        "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "2a81c11f65083409",
-      "label": "2330 台積電",
-      "title": "台積電 ADR 週三盤前漲逾 2% 大摩估 2027 年資本支出衝 850 億美元",
-      "source": "Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORldOS0tVcXIybGhKMEpjYmR4VURjVzZRelRaNFZtOU9zX2lNRGFrMFIzNUYwaVJudng0Z0JVWldRdGRNLXdHX2x4elEtTkpLcXhuRnJzRWc5aVI0TVJJbzcxWjM2akxULXZ1S1REUW5Gb2lOeUVzREcwZXVzUTRtdkxPRmNuc1pSWlZmclh6ckhaWFZVckZpNWphcXkyU2tDN3dzbkIybUVhY2NtSGpESjdzMnFrdTRyQUtxX3ZvY0huZk1sWnE5MEU5SUhja0hpckY0RWxFeFRQbDBnSkMyaWl3MTljc0RiMDM3X0xvd1A2WDBCWVE?oc=5",
-      "pub_time": "2026-12-31T06:33:54+08:00",
-      "tags": [
-        "股利/資本"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "c77d26f6335cdd42",
-      "label": "2330 台積電",
-      "title": "井友倫：芯片禁令、台積電赴美與台海局勢",
-      "source": "大紀元",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRZmV4T1JCRGp6b3R1bG9LRHRvaGM1SU5CZWVyRlE4UXFzbzFNcXBMTzlUNGFsRm50cUN4cDIxdWMtS2NPVE5KUmx0WXVMOWxuOEpTaG1DeVdzZnA3OGlJc1F30gFnQVVfeXFMUEFjMU1QcXVXLWg1TF81VEduTURQTkNmM21VU1hXcFpJeEdHY0R5ZEpGMDg2ZEx6V2daWFpBeEZKRWZJajh0VEh5eGlvZS10SndfR1A2Qnlicm5pZ1RlblJ5eEJpZ0RLcw?oc=5",
-      "pub_time": "2026-12-31T09:43:00+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "52c2a7fdbca0a49f",
-      "label": "總經／出口管制／關稅",
-      "title": "〈焦點股〉智邦美國出口管制警報解除 股價跳空大漲重返1800元",
-      "source": "鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54RVEwRS1FVEphN0RScXVuaWFyamNYUnlVSHFnbi1aM18yc29Zdm1KYS0weFYxMTlRVHNjalpfUXZiWDk5Z2tDUmE2aVFXY1U?oc=5",
-      "pub_time": "2026-12-31T09:37:40+08:00",
       "tags": [
         "關稅/監管"
       ],
