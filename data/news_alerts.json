@@ -1,7 +1,20 @@
 {
-  "updated_at": "2027-01-01 18:46 CST",
-  "last_checked_at": "2027-01-01 18:46 CST",
+  "updated_at": "2027-01-01 19:41 CST",
+  "last_checked_at": "2027-01-01 19:41 CST",
   "alerts": [
+    {
+      "id": "f9f7b382e27c3548",
+      "label": "總經／出口管制／關稅",
+      "title": "川普送2027年關稅禮！ 加總理：理由不正當將反擊",
+      "source": "鏡新聞",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82OFlpbzRGOUZxeHhfcTN2NlZlelM1Xy04RGI0aEVESWtON0hZcXQ4dUZGaXYzVHgwYnIyUXBicGExRmJlZnpybWpNUkZPM0ZNLTd3aE81NVM?oc=5",
+      "pub_time": "2027-01-01T19:00:00+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "5421863454e3d796",
       "label": "2317 鴻海",
@@ -636,19 +649,6 @@
       "pub_time": "2026-12-31T16:54:44+08:00",
       "tags": [
         "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "abcca2918af841f6",
-      "label": "總經／出口管制／關稅",
-      "title": "川普拍板精煉銅關稅！ 2027元旦起課15%2028翻倍",
-      "source": "鏡新聞",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzZ3VUaWt2OWhrNzl4RTZ1WWQ2QlZSZC1QMHl3Q2dHb3c3bURucElhRkVpbkF1VEUtTHlfd3BySGNnT1NkajNnYVU0SnRRMnFsdllVbHBtczk?oc=5",
-      "pub_time": "2026-12-31T16:37:00+08:00",
-      "tags": [
-        "關稅/監管"
       ],
       "impact": "",
       "summary": ""
