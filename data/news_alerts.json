@@ -1,7 +1,46 @@
 {
-  "updated_at": "2027-01-01 10:53 CST",
-  "last_checked_at": "2027-01-01 10:53 CST",
+  "updated_at": "2027-01-01 11:54 CST",
+  "last_checked_at": "2027-01-01 11:54 CST",
   "alerts": [
+    {
+      "id": "50d5e874b08b25a7",
+      "label": "2330 台積電",
+      "title": "台積電ADR月跌7% 年終溢價4.4%",
+      "source": "Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUDZEcC1UTjRrU1laLTJsV2lmb0VlQzlPWUVCSVc2YktHY0hrUUZVOHBjNVl3UVZ1YUxUbVhYZU5NVlE2RHdOOW9GbklRa1Y2UGhHZXhpVHBxZENvT1BXTGwwTlVVZ3RWeEJ4UTNURGItOWpTQ2tnT0lDakpFV0hZemJqMDROenh0dVBFYVI5dVdCaExmaUQ5Y3pOeFlUTzNWdDk5MDd2aFZjUVFGVFJJX0podEdQNmpoeXh2aEtFZnBpUFdNeTEwMUZR?oc=5",
+      "pub_time": "2027-01-01T11:40:20+08:00",
+      "tags": [
+        "股利/資本"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "1152203bc6d9b176",
+      "label": "2330 台積電",
+      "title": "TWA00 加權指數- 台積電法說將登場，牽動半導體供應鏈產能布局- 股市爆料同學會",
+      "source": "CMoney",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tWDJFX3BOZ204OXJuZGVaSzNjYml5NHh2VExxUE9meE9Xc2xhV2NlRzFsRUwxcXZjUXl1Tm15X0U0T0R1NnUxbFRQbWdIOXFsZFRkbU0xVWY?oc=5",
+      "pub_time": "2027-01-01T11:33:16+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "679635e3b2b1af07",
+      "label": "2330 台積電",
+      "title": "台積電法說會1月14日登場聚焦營運展望與資本支出| 科技產業| 產經",
+      "source": "UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KV0hGeTY5dkd1c3R5a2ctQUdCRHhKOGJ5djU1LWtvMlhRNmlLNnFVSHlieGJCS2wwYmNjeFhtdFVxaUVsSG1sT2stanlJWFlq?oc=5",
+      "pub_time": "2027-01-01T11:08:20+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "8cff3e6d5b75e518",
       "label": "2330 台積電",
@@ -611,46 +650,6 @@
       "pub_time": "2026-12-31T13:08:18+08:00",
       "tags": [
         "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "546aace0edd8ef1f",
-      "label": "總經／出口管制／關稅",
-      "title": "林修民推動晶片出口管制修法，1月5日立法院舉行國安公聽會，四個立委辦公室協辦，力堵高階晶片走私中國的法律漏洞",
-      "source": "放言Fount Media",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtUG5RYllHQWEtVkdWbGh6dVZYc0VQTlEtLTZJTkh3UDdnOEY0MU9WTjhuU2pnOGs0aXRYU2hGSFFubGZnRml5YXRaQzdES1M1RGc?oc=5",
-      "pub_time": "2026-12-31T13:31:41+08:00",
-      "tags": [
-        "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "cd22b0604972ab33",
-      "label": "總經／出口管制／關稅",
-      "title": "中企遭控走私4億美元輝達晶片 轉售受管制B200獲利擴張AI業務",
-      "source": "蕃新聞",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oT2w3OHlRY1pLMWlWS2ZfYnBFY2ZDN1pxYjRiTkRoMEtKbi03b09za2hvNVVNajNjZTBhVXl2cG9aMms3bVZXaEVuNWFKNnBheEE?oc=5",
-      "pub_time": "2026-12-31T13:21:40+08:00",
-      "tags": [
-        "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "ce7bb890c004edd3",
-      "label": "2330 台積電",
-      "title": "焦點股／大摩看好台積電明年營收年增38%、目標價3088元封關日卻熄火回檔| 產經",
-      "source": "非凡新聞台",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9McTBVNExJYVJqQkNkOE5hMm1CSVpGV0U0Y0tFQXJycW9vQ2tpejdlaFlIVXA3MWhTeVphOHpJcnloNkJDbWt0ZU5xZVVjbWhpRldSQmlKOVU3X3MzX2RpdQ?oc=5",
-      "pub_time": "2026-12-31T11:21:21+08:00",
-      "tags": [
-        "財報/營收",
-        "評級/目標價"
       ],
       "impact": "",
       "summary": ""
