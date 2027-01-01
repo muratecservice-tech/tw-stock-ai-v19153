@@ -1,7 +1,20 @@
 {
-  "updated_at": "2027-01-01 20:51 CST",
-  "last_checked_at": "2027-01-01 21:55 CST",
+  "updated_at": "2027-01-01 22:49 CST",
+  "last_checked_at": "2027-01-01 22:49 CST",
   "alerts": [
+    {
+      "id": "a59286acaaccf7ea",
+      "label": "總經／出口管制／關稅",
+      "title": "元旦禁令來真的！台中抓包2豬場違規餵廚餘 首犯罰50萬屢犯「直接翻倍」",
+      "source": "鏡新聞",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VNUpPbVZZMU1qYXdfMWFaMFJfMFFycHhBTk1wbkZzRnByWHQxQnp0ZmU1ZWE3dTk3MmlJSXlKa1h1d3B1em5ZbkliZExpZHVoellKcDhvcno1VGs?oc=5",
+      "pub_time": "2027-01-01T21:48:00+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "da382ecdb3cd0c9d",
       "label": "總經／出口管制／關稅",
@@ -635,20 +648,6 @@
       "pub_time": "2026-12-31T16:03:55+08:00",
       "tags": [
         "財報/營收"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "129669eec8f2c7f5",
-      "label": "2330 台積電",
-      "title": "台積電封關日收黑外資送暖！重申優於大盤、目標價上看3088元 1/14法說受矚",
-      "source": "FTNN 新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tZjY1N0tMbmxhaDhQZ2NDOGlVdEZ2Tk11UEJMRWtHYWJmdmoyYVJ0TmxsQWNLcXVoM0g1c2xIUWtyYTlyd1hEaUZCOA?oc=5",
-      "pub_time": "2026-12-31T17:30:00+08:00",
-      "tags": [
-        "財報/營收",
-        "評級/目標價"
       ],
       "impact": "",
       "summary": ""
