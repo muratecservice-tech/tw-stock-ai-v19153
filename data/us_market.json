@@ -3,9 +3,9 @@
   "source": "Yahoo Finance chart endpoint (unofficial/free)",
   "trade_date": "2026-12-31",
   "trade_date_basis": "Most common date among major US equity indices",
-  "updated_at": "2026-12-31T22:59:31+00:00",
+  "updated_at": "2027-01-01T22:58:19+00:00",
   "freshness": {
-    "age_calendar_days": 0,
+    "age_calendar_days": 1,
     "label": "最新可用收盤",
     "core_index_date_agreement": "4/4",
     "core_index_dates_consistent": true
@@ -22,8 +22,8 @@
     },
     {
       "symbol": "^IXIC",
-      "last": 24493.168,
-      "pct_1d": -0.957,
+      "last": 24493.1699,
+      "pct_1d": -0.9569,
       "pct_5d": -2.1407,
       "pct_20d": -0.7932,
       "date": "2026-12-31",
@@ -40,7 +40,7 @@
     },
     {
       "symbol": "^NDX",
-      "last": 27264.3613,
+      "last": 27264.3594,
       "pct_1d": -1.0554,
       "pct_5d": -2.1557,
       "pct_20d": -0.3771,
@@ -49,16 +49,16 @@
     },
     {
       "symbol": "^RUT",
-      "last": 2621.4421,
-      "pct_1d": -0.8974,
-      "pct_5d": -2.5044,
+      "last": 2621.4399,
+      "pct_1d": -0.8975,
+      "pct_5d": -2.5045,
       "pct_20d": -5.7456,
       "date": "2026-12-31",
       "name": "Russell 2000"
     },
     {
       "symbol": "^SOX",
-      "last": 9339.9209,
+      "last": 9339.9199,
       "pct_1d": -1.5954,
       "pct_5d": -4.9978,
       "pct_20d": -2.98,
@@ -89,10 +89,10 @@
     },
     {
       "symbol": "DX-Y.NYB",
-      "last": 107.449,
-      "pct_1d": 0.4196,
-      "pct_5d": 1.0144,
-      "pct_20d": 2.4886,
+      "last": 107.44,
+      "pct_1d": 0.4112,
+      "pct_5d": 1.0059,
+      "pct_20d": 2.48,
       "date": "2026-12-31",
       "name": "美元指數",
       "unit": "指數點"
@@ -231,8 +231,8 @@
     },
     "^IXIC": {
       "symbol": "^IXIC",
-      "last": 24493.168,
-      "pct_1d": -0.957,
+      "last": 24493.1699,
+      "pct_1d": -0.9569,
       "pct_5d": -2.1407,
       "pct_20d": -0.7932,
       "date": "2026-12-31"
@@ -247,7 +247,7 @@
     },
     "^NDX": {
       "symbol": "^NDX",
-      "last": 27264.3613,
+      "last": 27264.3594,
       "pct_1d": -1.0554,
       "pct_5d": -2.1557,
       "pct_20d": -0.3771,
@@ -255,15 +255,15 @@
     },
     "^RUT": {
       "symbol": "^RUT",
-      "last": 2621.4421,
-      "pct_1d": -0.8974,
-      "pct_5d": -2.5044,
+      "last": 2621.4399,
+      "pct_1d": -0.8975,
+      "pct_5d": -2.5045,
       "pct_20d": -5.7456,
       "date": "2026-12-31"
     },
     "^SOX": {
       "symbol": "^SOX",
-      "last": 9339.9209,
+      "last": 9339.9199,
       "pct_1d": -1.5954,
       "pct_5d": -4.9978,
       "pct_20d": -2.98,
@@ -287,10 +287,10 @@
     },
     "DX-Y.NYB": {
       "symbol": "DX-Y.NYB",
-      "last": 107.449,
-      "pct_1d": 0.4196,
-      "pct_5d": 1.0144,
-      "pct_20d": 2.4886,
+      "last": 107.44,
+      "pct_1d": 0.4112,
+      "pct_5d": 1.0059,
+      "pct_20d": 2.48,
       "date": "2026-12-31"
     },
     "SOXX": {
