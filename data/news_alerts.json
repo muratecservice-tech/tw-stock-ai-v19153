@@ -1,7 +1,33 @@
 {
-  "updated_at": "2027-01-01 17:48 CST",
-  "last_checked_at": "2027-01-01 17:48 CST",
+  "updated_at": "2027-01-01 18:46 CST",
+  "last_checked_at": "2027-01-01 18:46 CST",
   "alerts": [
+    {
+      "id": "5421863454e3d796",
+      "label": "2317 鴻海",
+      "title": "【即時新聞】鴻海受惠AI伺服器需求與雙財報績優，獲法人重砸逾20億元卡位！",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc3hvMFJleE9WRGY0YjFRck9ZVXhYamkxVm9MT1JxdW1VenFWSl9vd3JzQzNVRTgwT3ZscWdxTzNpVEpBYS0tZjlPT2NuX1YzRHdQYW9TTUtLYVVUUFdYQ1NPX1BlUlQtN1dWWkh1dkIwTUd0TEdqYUh5SEdyRldocU5OMFp1U3pLYksxU29GRWk?oc=5",
+      "pub_time": "2027-01-01T18:42:10+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
+    {
+      "id": "04e007b94a00d4a6",
+      "label": "2330 台積電",
+      "title": "台積電1月14日下午法說，一般投資人可從這個入口看直播",
+      "source": "鉅聞天下",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4zTFQyWC1PME8tVXFSLW9LMGtNSUtGTXhldzBOb0Yyc1BQeUxMMV9ZWFU1eHNibV9zdVI5bng0NTltSHA1dWRuUEVsUFVyR2RPWnBlYzNscjVnNTFncXc?oc=5",
+      "pub_time": "2027-01-01T17:48:00+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "1acead94f3d45cc0",
       "label": "2330 台積電",
@@ -623,32 +649,6 @@
       "pub_time": "2026-12-31T16:37:00+08:00",
       "tags": [
         "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "6313e0005dde1342",
-      "label": "2308 台達電",
-      "title": "台達電發布重訊 創辦人鄭崇華辭世享耆壽92歲",
-      "source": "鏡新聞",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00TWpxSFdhZVNMMm95QzE2Y2gyTFZXRlVob0NvTTdrU0Q0TzJ6M3hZaTNORU1ZVXktaGNET0FWdE52MzQ0WUJCVEVISkxrZ19lNGRsQ2szdHk?oc=5",
-      "pub_time": "2026-12-31T16:32:00+08:00",
-      "tags": [
-        "重訊/異動"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "7594c3016b4c886e",
-      "label": "2330 台積電",
-      "title": "〈2026封關〉台積電獲利創高 股價先攻後守年漲38.7% 市值增約15.6兆元",
-      "source": "鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tTXJBa1NQYmdNNFJ1WjBVcXhJSHVHX2dtV09scmdmVU51MVhpMTE5ZG1KUXhXMG9Qemk1U2JJQUpEOUtfZ1Y0M1hHQ1FsNWM?oc=5",
-      "pub_time": "2026-12-31T16:30:03+08:00",
-      "tags": [
-        "財報/營收"
       ],
       "impact": "",
       "summary": ""
