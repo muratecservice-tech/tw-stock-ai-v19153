@@ -1,7 +1,20 @@
 {
-  "updated_at": "2027-01-01 19:41 CST",
-  "last_checked_at": "2027-01-01 19:41 CST",
+  "updated_at": "2027-01-01 20:51 CST",
+  "last_checked_at": "2027-01-01 20:51 CST",
   "alerts": [
+    {
+      "id": "da382ecdb3cd0c9d",
+      "label": "總經／出口管制／關稅",
+      "title": "英國無菸世代禁令元旦上路！ 2009年後出生者終身不能買菸",
+      "source": "鏡新聞",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15OV9QVnZMM1lPT1B1U2pLenllWXltN1NMT01ZUEhvemgxUWMxMXo2dERkdEpnS0pNLTd6enZLUXRXSmNVa3UwU3pmRkxUQlJmbVE?oc=5",
+      "pub_time": "2027-01-01T20:12:00+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "f9f7b382e27c3548",
       "label": "總經／出口管制／關稅",
@@ -636,19 +649,6 @@
       "tags": [
         "財報/營收",
         "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "9a2222e9f06abd81",
-      "label": "2317 鴻海",
-      "title": "鴻海、緯創AI伺服器布局續旺！一檔營收創高、一檔獲00713納入",
-      "source": "財訊",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85SGpuNGg2U0F2bkhfTkpXWU5FN1VvVmxTM0tQUEpQSGc5X3E4cDVFTmY2bTl6QlV2aFFyZzZTTUY3akVTU1otNXNpQmlNMC1XZV9neTVIUU9POEJBc2NNLXE1M3dUbl9fSW82OWV3X1AwVmJVdmQ0bWJYbw?oc=5",
-      "pub_time": "2026-12-31T16:54:44+08:00",
-      "tags": [
-        "財報/營收"
       ],
       "impact": "",
       "summary": ""
