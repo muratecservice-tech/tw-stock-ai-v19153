@@ -1,7 +1,20 @@
 {
-  "updated_at": "2027-01-01 22:49 CST",
-  "last_checked_at": "2027-01-01 22:49 CST",
+  "updated_at": "2027-01-01 23:47 CST",
+  "last_checked_at": "2027-01-01 23:47 CST",
   "alerts": [
+    {
+      "id": "820d499cd9492554",
+      "label": "總經／出口管制／關稅",
+      "title": "【即時新聞】美中晶片戰升溫！出口禁令將生效，恐衝擊輝達(NVDA)等4大半導體廠",
+      "source": "CMoney投資網誌",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZzBhelktLVdpbTV0UDhPa3UxN0UzNTl3YkNlV1RaUDVDc2d1R1liWUhBc1BwbDAzSDZweExSTXhacm95czNUVUluc1NLZG5VcS0xNUd1aThKRjBlWHFESlg1c0RWOE5kZWNYS2FVRW1BTTBZYnFRZGh1UGtjMDZmY1F1ekJVQndiS1FMZVBvbk0?oc=5",
+      "pub_time": "2027-01-01T23:06:57+08:00",
+      "tags": [
+        "關稅/監管"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "a59286acaaccf7ea",
       "label": "總經／出口管制／關稅",
@@ -635,19 +648,6 @@
       "pub_time": "2026-12-31T16:15:00+08:00",
       "tags": [
         "評級/目標價"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "b0a84eb2275b7698",
-      "label": "2330 台積電",
-      "title": "2330 台積電 - 度過驚濤駭浪的2026，主要的獲利都來自於2025年買的台積... - 股市爆料同學會",
-      "source": "CMoney",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KWk9aYWtBaHVMcThmbjZ2U1ItRlJsdXdJVEJwaFEwNUlURzVkdFF2dzlkZy11WjYtZ0V6cUFvc3NXSjNWV3l5dVRvZExmbU1ZQWJ3Q0theUo?oc=5",
-      "pub_time": "2026-12-31T16:03:55+08:00",
-      "tags": [
-        "財報/營收"
       ],
       "impact": "",
       "summary": ""
