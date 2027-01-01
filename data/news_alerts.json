@@ -1,7 +1,20 @@
 {
-  "updated_at": "2027-01-01 12:58 CST",
-  "last_checked_at": "2027-01-01 12:58 CST",
+  "updated_at": "2027-01-01 13:56 CST",
+  "last_checked_at": "2027-01-01 13:56 CST",
   "alerts": [
+    {
+      "id": "d6e3fd9577aeaa90",
+      "label": "2308 台達電",
+      "title": "《電零組》台達電元月海外法說 三大考題聚焦",
+      "source": "富聯網",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaEFveHZnT0IxQ01kZFd2cmVPci1LZXU0SURaanctWjkyYlZQNDZteE1CcVJ6NlFXcEp1S1JXYy1YZ3RMeTJJbVlOZDc4UEdtY01ISG81TkpPaGg1dUQ5aGlJcmJYcDFnQ0djNTY4cUZaU0lqbXV2d202Z3RoM04xdGNVcGcwYUtw?oc=5",
+      "pub_time": "2027-01-01T13:26:00+08:00",
+      "tags": [
+        "財報/營收"
+      ],
+      "impact": "",
+      "summary": ""
+    },
     {
       "id": "09ed2295e08f8b49",
       "label": "2330 台積電",
@@ -636,19 +649,6 @@
       "pub_time": "2026-12-31T12:03:39+08:00",
       "tags": [
         "關稅/監管"
-      ],
-      "impact": "",
-      "summary": ""
-    },
-    {
-      "id": "18bf1c193f74c72d",
-      "label": "2330 台積電",
-      "title": "台積電2027強強滾？陳重銘「台幣貶值反而賺」：EUV訂單翻倍、先進製程漲價 估明年營收增38％",
-      "source": "FTNN 新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PeUNBOTRmWXJoQ3hDZDk2TmtVTXNOOTN2QUUzdVEwbzJHVWdoOVYwem44eG45bS1IbGp4NjVicXM4R3lVU2ZfZ0pUaw?oc=5",
-      "pub_time": "2026-12-31T15:00:00+08:00",
-      "tags": [
-        "財報/營收"
       ],
       "impact": "",
       "summary": ""
